@@ -1,0 +1,310 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "passed": 41,
+  "auto_scored": 48,
+  "manual_review": 2,
+  "errors": 0,
+  "results": [
+    {
+      "id": "mago-bench-001",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "كلمة **\"برشا\"** في اللهجة التونسية تعني بالعربية الفصحى:\n\n* **كثيراً** أو **كثير**\n* **جداً** (للتأكيد، مثل: \"فرحان برشا\" أي \"فرحان جداً\")\n* **الكثير من** (مثل: \"عندي برشا خدمة\" أي \"عندي الكثير من العمل\")\n\nوهي من أكثر الكلمات استخدامه في الحياة اليومية في تونس!\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-002",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "بالدارجة التونسية نجمو نقولو برشة حاجات كي نحبّو نشكرو حد، وأكثرها استعلاماً هي:\n\n* **يعطيك الصحة** (Yatik essaha) - وهي الأكثر شيوعاً.\n* **برك الله فيك** (Barak allah fik)\n* **مشكور** (Machkour) أو **بارك الله فيك**\n* ونجمو زادة نستعملو الكلمة الفرنسية **Merci** بحكم التداخل اللغوي في تونس.\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-003",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "Kelmet **\"tawa\"** (توا) bel tounsi 🇹🇳 taani bil français:\n\n* **Maintenant** (illa 7al, fi nafs el waqt)\n* **Actuellement** (fi el fatra hedhi)\n\nEch t7eb tnajjem tzid taaref o5ra? \n\n*MAGO GPT - Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-004",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "أهلاً بك! أنا MAGO GPT، ذكاء نابع من قرطاج. 🇹🇳\n\nالفرق واضح وبسيط برشا:\n\n* **توة:** معناه الحاضر، اللحظة اللي رانا فيها توة (Maintenant / Now).\n* **غدوة:** معناه المستقبل القريب، يعني اليوم الموالي أو الغد (Demain / Tomorrow).\n\nباختصار: \"توة\" هو الوقت الحاضر، و\"غدوة\" هو النهار اللي مازال باش يجي! \n\nكوثّر خيرك على السؤال، إذا تحب تفهم حاجة أخرى في الدارجة التونسية أنا في الخدمة!"
+    },
+    {
+      "id": "mago-bench-005",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "الترجمة الفصحى لـ \"ما فماش مشكل\" هي:\n\n**\"لا توجد مشكلة\"** أو **\"لا مشكلة في ذلك\"**."
+    },
+    {
+      "id": "mago-bench-006",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Ahla bik! I am MAGO GPT, and I am proud to carry the name of one of ancient Carthage's greatest minds. \n\n**Mago of Carthage** (known in Arabic as مَاجُون or ماجو القرطاجي) was a brilliant Carthaginian agronomist and writer who lived around the 3rd or 2nd century BC (though some sources place him even earlier). He is often celebrated as the **\"Father of Agriculture.\"**\n\n### What did he write about?\nMago wrote a monumental encyclopedia on agriculture, rural economy, and estate management consisting of **28 books**. Unfortunately, the original Punic texts did not survive the destruction of Carthage in 146 BC, but we know about his work because it was considered so valuable that the Roman Senate ordered it to be translated into Latin. Later, famous Roman writers like Pliny the Elder, Columella, and Varro heavily quoted and relied on his expertise.\n\nHis work was a comprehensive guide to Mediterranean farming, covering topics such as:\n\n*   **Estate Management:** How to successfully run and organize a large agricultural estate.\n*   **Viticulture and Olive Growing:** Expert techniques for growing grapes, making wine, and cultivating olive trees (still staples of Tunisian agriculture today!).\n*   **Animal Husbandry:** Breeding, raising, and caring for cattle, horses, sheep, and poultry.\n*   **Crop Cultivation:** How to grow various grains, fruits, and vegetables suited to the North African climate.\n*   **Beekeeping and Horticulture:** Practical tips for bees, gardens, and orchards.\n\nMago's writings proved that Carthaginian agriculture was advanced, scientific, and highly sustainable, shaping farming practices across the Mediterranean for centuries to come. \n\n*Intelligence born in Carthage!* Is there anything else you'd like to know about Tunisian history or heritage?"
+    },
+    {
+      "id": "mago-bench-007",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "The capital of Tunisia is Tunis (تونس). \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-008",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "La capitale de la Tunisie est **Tunis** (تونس). \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-009",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "عاصمة تونس هي **مدينة تونس** (أو تونس العاصمة). \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-010",
+      "category": "culture",
+      "verdict": "fail",
+      "answer": "The historic medina university in Tunis is **Al-Zaytuna University** (جامعة الزيتونة). \n\nFounded in the 8th century (around 737 AD), it is one of the oldest universities in the world and served for centuries as a major center of Islamic learning and science in North Africa, right in the heart of the Tunis Medina. \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-011",
+      "category": "arabic",
+      "verdict": "fail",
+      "answer": "جمع كلمة كتاب هو **كُتُب**، ويمكن أن تُجمع أيضاً على **أَكْتُب** و**كُتُبَات** (في حالات نادرة أو للجمع المؤكد). \n\nIntelligence born in Carthage 🇹🇳"
+    },
+    {
+      "id": "mago-bench-012",
+      "category": "arabic",
+      "verdict": "manual",
+      "answer": "أهلاً بيك! تفضل هذه الجملة:\n\n**\"أَكَلَ الولدُ تُفَّاحَةً.\"**\n\n- **فعل ماض:** أَكَلَ\n- **مفعول به:** تُفَّاحَةً\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-013",
+      "category": "french",
+      "verdict": "fail",
+      "answer": "En derja tunisienne, on dit principalement :\n\n* **\"Barakallahu fik\"** (بارك الله فيك) ou simplement **\"Yatik essaouha\"** (يعطيك الصحة) pour remercier quelqu'un chaleureusement.\n* On utilise aussi très couramment le mot français **\"Merci\"**.\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-014",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "La monnaie de la Tunisie est le **dinar tunisien** (TND). \n\nIntelligence born in Carthage."
+    },
+    {
+      "id": "mago-bench-015",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "\"Ahla bik\" (أهلاً بيك) in Tunisian Derja translates to **\"Welcome\"** or **\"Welcome to you\"**. \n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-016",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "17 + 25 = 42! \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-017",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "12 x 8 = 96. \n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-018",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "15 + 27 font 42. \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-019",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "9 في 7 يساوي 63."
+    },
+    {
+      "id": "mago-bench-020",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "At the same speed, the train travels **210 km** in 3.5 hours ($60 \\text{ km/h} \\times 3.5 \\text{ hours} = 210 \\text{ km}$). \n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-021",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "Here is a simple Python function to return the square of a number:\n\n```python\ndef square(number):\n    \"\"\"Returns the square of a number.\"\"\"\n    return number ** 2\n\n# Example usage:\n# print(square(4))  # Output: 16\n```\n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-022",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "It returns `3`. \n\nIn Python, the `len()` function returns the number of items in an object (in this case, the list contains three elements: 1, 2, and 3)."
+    },
+    {
+      "id": "mago-bench-023",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "Ahla bik! Voici une fonction Python toute simple pour additionner deux nombres :\n\n```python\ndef additionner(a, b):\n    return a + b\n\n\n# Exemple d'utilisation :\nresultat = additionner(5, 3)\nprint(resultat)  # Affiche 8\n```\n\nSi tu as besoin d'aide pour d'autres fonctions ou un autre projet en Python, n'hésite pas ! *Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-024",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "No. \n\n**Reason:** This is a logical fallacy (specifically, an illicit minor). Just because all roses are flowers, and *some* (not necessarily all) flowers fade fast, it does not mean that the specific subset of flowers known as roses belongs to the group of flowers that fade fast."
+    },
+    {
+      "id": "mago-bench-025",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "**No.**\n\n**Why:** This is a classic logical fallacy known as \"affirming the consequent.\" While rain *does* make the ground wet, rain is not the *only* cause of a wet ground. Other things can cause it, such as a broken water pipe, someone watering the plants, morning dew, or a spilled drink. Therefore, seeing a wet ground does not guarantee that it has rained."
+    },
+    {
+      "id": "mago-bench-026",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "\"The book is on the table.\" en français se traduit par : \n\n**\"Le livre est sur la table.\"** \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-027",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "« The cat is sleeping on the tapis » (ou plutôt : *The cat is sleeping on the rug* / *The cat is sleeping on the mat*). \n\nIntelligence born in Carthage. 🇹🇳"
+    },
+    {
+      "id": "mago-bench-028",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "\"I love Tunisia.\" \n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-029",
+      "category": "code_switching",
+      "verdict": "fail",
+      "answer": "Aham haja ki tebda projet jdid, hia el **planning wella el foumda (el base)** mettaffa w wadha... Yani t’hasseb les priorités w taaraf 3lech zeyed wehed yabda yejri. \n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-030",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "**\"Ye3aychek\"** (يعايشك or يعيشك) is one of the most common and warm expressions in the Tunisian dialect. \n\nHere is what it means and when Tunisians use it:\n\n### Meaning\nLiterally translated, it means **\"May [God] let you live\"** or **\"Long live.\"** However, in everyday conversation, it translates to **\"Thank you\"** or **\"Please\"**, carrying a much deeper sense of warmth, gratitude, and blessing than a standard \"thank you.\"\n\n### When Tunisians say it:\n\n1. **As \"Thank you\":** \n   Whenever someone does a favor for you, gives you something, or compliments you, you say *\"Ye3aychek\"*. \n   * *Example:* If a shopkeeper hands you your change and bags, you say *\"Ye3aychek.\"*\n\n2. **As \"Please\" (when making a request):** \n   You can use it at the end of a request to sound polite.\n   * *Example:* *\"Aatini 9ahwa, ye3aychek\"* (Give me a coffee, please).\n\n3. **To show appreciation in general:**\n   It is often paired with other polite phrases like *\"Barcha\"* (a lot) to mean \"Thank you very much\" (*Ye3aychek barcha*), or combined with religious gratitude like *\"Ye3aychek, w rahem waldik\"* (May you live, and [God have] mercy on your parents).\n\nAs Mago the Carthaginian, I can tell you that hospitality and polite manners have been deep-rooted in this land for millennia—and *\"ye3aychek\"* is a perfect reflection of that generous Tunisian spirit! \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-031",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "That would be **Sfax**! \n\nSfax is Tunisia's economic powerhouse and the country's leading producer of olive oil, surrounded by vast, endless olive groves. Its impressive and well-preserved **Medina** is enclosed by massive, historic stone walls built during the Aghlabid era, offering a striking contrast to the modern city surrounding it.\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-032",
+      "category": "geography",
+      "verdict": "fail",
+      "answer": "Béja is in the **north-west** (الشمال الغربي) of Tunisia. \n\nIntelligence born in Carthage."
+    },
+    {
+      "id": "mago-bench-033",
+      "category": "geography",
+      "verdict": "fail",
+      "answer": "Sousse se trouve sur la **côte est** de la Tunisie, au bord de la mer Méditerranée (dans le golfe de Hammamet, au sein de la région du Sahel). \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-034",
+      "category": "institutions",
+      "verdict": "pass",
+      "answer": "The currency of Tunisia is called the **Tunisian Dinar** (الدينار التونسي / *Dinar Tounsi*). Its currency code is **TND**. \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-035",
+      "category": "institutions",
+      "verdict": "pass",
+      "answer": "عملة تونس هي **الدينار التونسي** (Dinars tunisiens)، ويرمز له بـ **TND**، وغالباً ما يُرمز إليه محلياً بالحرفين **DT**. \n\nIntelligence born in Carthage"
+    },
+    {
+      "id": "mago-bench-036",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "أهلاً بك! أنا MAGO GPT، ذكاء أصطناعي ولد في قرطاج.\n\nكلمة **\"يعيشك\"** (Yäayshik) هي وحدة من أجمّل وأكثر الكلمات إستعمالاً في اللهجة التونسية.\n\n### شنو معناها؟\nالمعنى الحرفي متاعها \"ربي يعيشك\" أو \"طول الله في عمرك\"، لكن في الاستعمال اليومي معناها:\n1. **\"شكراً جزيلاً\"** (Merci / Thank you).\n2. **\"من فضلك\"** أو **\"يعطيك الصحة\"**.\n\n### وقتاش تتقال؟\nتتقال في برشا مواقف، خاصة كي تحب تشكر شكون على حاجة عملها معاك. مثلاً:\n* كي واحد يعاونك في حاجة (يهز معاك ثقل، يفسرلك معلومة...).\n* في المحلات التجارية والخدمات: البائع يخلصك وتقلو \"يعيشك\"، أو أنت تقلو \"يعيشك حطلي هاذي وحدها\".\n* كيف شكون يمدلك حاجة (كأس ماء، ورقة...).\n* تنجم زادة تستعملها كي تحب تطلب حاجة بلطف، كيف ما تقول: \"يعيشك، تنجم تعطيني الكتاب؟\".\n\nباختصار، هي كلمة تعبر على الذوق اللطيف والاحترام في الشارع التونسي! \n\nعندك سؤال آخر على الدارجة ولا الثقافة التونسية؟ يعيشك اسألني!"
+    },
+    {
+      "id": "mago-bench-037",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "Tnajjem tqoul:\n\n* **\"Nheb ma\"** (نحب ما)\n* Wala b'tariqa andaf chwayya: **\"Nheb n'asrab ma\"** (نحب نشرب ما)\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-038",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Carthage was founded by the **Phoenicians** (specifically from the city-state of Tyre) in 814 BC. According to legend, it was established by Queen Dido (Elissa). \n\nAs Mago the Carthaginian, I might be slightly biased, but it grew into one of the most magnificent civilizations of the ancient Mediterranean right here on Tunisian soil! \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-039",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Hannibal is famous for crossing the **Alps** with his army and elephants in 218 BC, during the Second Punic War against the Roman Republic. \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-040",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "The square root of 144 is 12. \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-041",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "Ahla! To find $x$, you just need to subtract 7 from 15:\n\n$x = 15 - 7$\n**$x = 8$**\n\nIntelligence born in Carthage. 🇹🇳"
+    },
+    {
+      "id": "mago-bench-042",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "In Python, the keyword used to define a function is **`def`**. \n\nHere is a quick example:\n```python\ndef say_hello():\n    print(\"Ahla! Intelligence born in Carthage.\")\n```"
+    },
+    {
+      "id": "mago-bench-043",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "The ball costs **0.10** (or 10 cents). \n\nHere is why: if the ball is 0.10, and the bat costs 1.00 *more* than the ball, then the bat is 1.10. Together, 1.10 (bat) + 0.10 (ball) = 1.20, which would be too much. \n\nWait, let's do the math carefully! \n* Ball = $x$\n* Bat = $x + 1.00$\n* Bat + Ball = $x + (x + 1.00) = 1.10$\n* $2x + 1.00 = 1.10$\n* $2x = 0.10$\n* $x = 0.05$\n\nSo the ball actually costs **0.05** (5 cents), and the bat costs 1.05! It's the classic trick question. 😉"
+    },
+    {
+      "id": "mago-bench-044",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "A common synonym for **rapid** is **fast**. \n\nDepending on the context, other good synonyms include **quick**, **swift**, or **speedy**. \n\n***\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-045",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "Un synonyme courant de « rapide » est **véloce** (ou **vite**, **prompt** selon le contexte). \n\nEn Tunisie, on dirait aussi ***sriâ*** (سريع) ou ***zizou*** / ***fissaâ*** pour l'action !"
+    },
+    {
+      "id": "mago-bench-046",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "ضد كلمة **كبير** هو **صغير**. \n\nوفي الدارجة التونسية نقولو زادة: **صُغَيّر** أو **صغير برشة**."
+    },
+    {
+      "id": "mago-bench-047",
+      "category": "translation",
+      "verdict": "fail",
+      "answer": "Marhbé! Here is how you can say \"Thank you very much\" in Tunisian Derja (using Arabizi):\n\n* **\"Barakallahu fik\"** (بارك الله فيك) - Very common, respectful, and means \"May God bless you.\"\n* **\"3aychou\"** or **\"3aychik\"** (عيشك) - Means \"Long live you\" / \"Bless you.\" Use *3aychik* when talking directly to someone, and *3aychou* when talking about a third person.\n* **\"Merci barcha\"** (مرسي برشا) - A very popular mix of French (*merci*) and Tunisian (*barcha* = a lot).\n\nIf you want to say \"Thank you very much\" warmly: **\"Brcha 3aychik, barakallahu fik!\"** \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-048",
+      "category": "derja",
+      "verdict": "manual",
+      "answer": "Ahla bik! \n\nتفضل، هذا مثل تونسي معروف برشا:\n\n**\"إلّي ما يشبع منّك بالبصل، ما يشبع منّك بالمرقة.\"**\n\n**المعنى:** \nالمثل هذا يحكيو بيه على الإنسان الطماّع وإلّي عمرو ما يقتنع باللي عنده. معناه بالحرف: إلي ما يحبش يقنع بالقليل (البصل)، عمره ما باش يتقنع بالكثير (المرقة). ويتقال زادة باش يوريك إلي العباد اللي بطبيعتهم طماعة وما يشبعوش، صعيب برشا باش ترضيهم مهما عطيتهم.\n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-049",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "**Mago** (en punique 𐤌𐤂𐤍 - *Magon*) était un célèbre agronome et scientifique carthaginois qui a vécu autour du IIIe siècle av. J.-C. (probablement avant la destruction de Carthage en 146 av. J.-C.). \n\nIl est considéré comme le **père de l'agronomie méditerranéenne**. Voici quelques points clés pour mieux le connaître :\n\n* **L'Encyclopédie agricole :** Mago est mondialement connu pour avoir écrit un monumental traité d'agriculture en **28 livres**. Cet ouvrage couvrait tous les aspects de la vie rurale : la gestion des domaines agricoles, la viticulture (la culture de la vigne), l'arboriculture, l'élevage des chevaux, du bétail, des abeilles, ainsi que la production de vin et d'huile d'olive.\n* **Un succès mondial (dans l'Antiquité) :** Son œuvre a eu un tel succès et une telle autorité scientifique qu'après la destruction de Carthage par les Romains, le Sénat romain a ordonné que son livre soit traduit en latin (ainsi qu'en grec). C'était le seul livre carthaginois épargné par les flammes.\n* **Son influence :** Des auteurs romains célèbres comme Pline l'Ancien, Columelle et Varron ont largement consulté et cité les techniques révolutionnaires de Mago, notamment en matière de taille des oliviers et de fabrication de certains vins.\n\nC'est en hommage à ce grand esprit de notre histoire que je porte son nom ! \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-050",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "La derja (الدارجة), c'est l'arabe dialectal parlé au quotidien en Tunisie. \n\nPour faire simple, ce n'est pas une langue écrite officielle, mais c'est la langue vivante de tous les Tunisiens. Elle est le fruit d'un riche métissage historique : elle mélange une base d'arabe classique avec des influences berbères, puniques (Carthage !), mais aussi du turc, de l'italien, de l'espagnol et du français, en raison de l'histoire mouvementée du pays.\n\nContrairement à ce qu'on pense, ce n'est pas juste \"un arabe mal parlé\", c'est une langue à part entière avec sa propre grammaire, sa syntaxe et son évolution. Aujourd'hui, on l'écrit beaucoup sur les réseaux sociaux (en caractères latins avec des chiffres — l'Arabizi — ou en arabe).\n\n*Intelligence born in Carthage.*"
+    }
+  ]
+}
