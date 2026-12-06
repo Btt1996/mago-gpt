@@ -5,6 +5,13 @@
 text processed in this workstream is small samples of *already-published licensed
 datasets* (see §3). Actual pretraining is gated behind Ahmed's approval (§6).
 
+**Remediation update (2026-12-06):** an independent audit of this workstream
+raised six findings (classifier MSA-default, PII weakness, TSAC licence
+contradiction, toy toxicity lexicon, unpinned provenance, thin evaluation).
+All six were remediated and re-measured; the corrected numbers in §§2–4 below
+**replace** the original ones. Full evidence: `LAYER_S_AUDIT_REMEDIATION.md`
+(same directory). Source eligibility now lives in `eligibility_register.md`.
+
 Layer S (social register) is a **separate corpus** from Layer C (verified
 knowledge). Social text teaches *how people write*, never *what is true*.
 
@@ -36,24 +43,41 @@ Stages, in order:
 
 1. **Ingest (licensed datasets only)** — HF datasets-server samples in this
    mission; bulk runs would use the same datasets through the Hub.
-2. **PII scrub** — regex for emails, Tunisian phone numbers (+216 / local
-   8-digit), URLs, @handles; heuristic redaction after name-introduction
-   patterns ("اسمي…", "je m'appelle…", "my name is…").
-   **Honest limits:** regex cannot catch names in free text, addresses spelled
-   in words, or indirect identifiers (workplace + town + age). Layer S output
-   is *PII-reduced*, not *anonymised*; it must be stored and handled as
-   personal-data-adjacent, and a human spot-audit is required before any
-   training run.
-3. **Quality filter** — length bounds, spam markers, repetition ratio, and a
-   seed toxicity lexicon. **Limit:** the lexicon is a sample-code placeholder;
-   real social Derja is heavily toxic in places (see §3: 4.5–7% of the sample
-   tripped even this tiny lexicon) and a production run needs a trained
-   toxicity classifier plus a policy decision on profanity (Derja profanity is
-   also ordinary register — over-filtering destroys the signal).
-4. **Language/script classification** — `classify()` extends the project's
-   `apps/api/app/language.py` lexicon approach to six classes: `derja_arabic`,
-   `derja_arabizi`, `msa`, `french`, `english`, `mixed` (script-share +
-   marker lexicons).
+2. **PII scrub (v2, `pii-scrub-2.0.0`)** — span-based detectors: emails, URLs
+   (incl. user paths), @handles, Tunisian phones in all formats **including
+   Arabic-Indic digit spellings** (digits are normalised 1:1 before matching),
+   national-ID numbers in explicit ID context, address spans after address
+   keywords (نهج/شارع/حي/زنقة/طريق), postal codes adjacent to city names in
+   address context, and **multiword names** (introduction patterns capturing
+   up to 4 tokens + known-first-name/family-name sequences). Measured on a
+   63-case synthetic canary suite: **span recall 47/47 = 1.00, span precision
+   0.92, negative-control survival 22/22 = 1.00** (v1: recall 0.51).
+   **Honest limits:** names in arbitrary free text, indirect identifiers
+   (workplace + town + age) and keyword-less addresses still escape; the
+   scrubber cannot distinguish private individuals from public figures and
+   redacts both (conservative direction). Layer S output is *PII-reduced /
+   pseudonymised*, **never anonymised**; residual re-identification risk
+   remains, it must be stored and handled as personal-data-adjacent, and a
+   **human spot-audit of the exact output file is a mandatory gate** before
+   any use.
+3. **Quality filter (v2, `quality-filter-2.0.0`)** — contextual multi-signal
+   model (heuristic, not a trained classifier): profanity presence, target
+   (insult aimed at a person), friendly context (laughter/affection/banter),
+   threat patterns, group-hate patterns → three-way decision
+   **keep / flag-for-review / drop**, with profanity, harassment and harmful
+   content counted separately. Profanity alone never drops a record — Derja
+   profanity is ordinary register. Measured on a 42-item authored suite:
+   **3-way accuracy 42/42** (v1 binary lexicon: 15/42 mapped, and it dropped
+   10 friendly-profanity items while keeping 7 of 8 harmful ones). Flagged
+   records leave the corpus file and enter a human-review queue.
+4. **Language/script classification (v2, `lang-classifier-2.0.0`)** —
+   evidence-based rules over seven classes: `derja_arabic`, `derja_arabizi`,
+   `msa`, `french`, `english`, `mixed`, **`unknown_arabic`**. Arabic-script
+   text is labelled MSA only on positive MSA evidence and Derja only on
+   positive Derja evidence; otherwise it is `unknown_arabic` — the v1
+   default-to-MSA behaviour (which labelled 90.1% of retained records "MSA")
+   is removed. ⚠ Labels remain **experimental** (lexicon heuristic) and must
+   **never** be used to exclude records from training data.
 5. **Dedup** — exact sha256 on normalised text (near-dedup from the main
    pipeline applies at bulk scale).
 6. **Benchmark decontamination** — word-8-gram overlap vs all MAGO benchmark +
@@ -73,37 +97,52 @@ classifier's class distribution is therefore reported, not just totals.
 Sources (already-licensed, sampled via HF datasets-server, ≤1,000 rows each):
 Tweet_TN and TSAC configs of `linagora/Tunisian_Derja_Dataset`.
 
+*Remediation re-run (v2 pipeline, 2026-12-06; the v1 run kept 1,524 with a
+toxic-marker drop rule and reported 0 PII records touched):*
+
 | Stage | Tweet_TN | TSAC |
 |---|---:|---:|
 | Fetched | 1,000 | 1,000 |
-| Dropped: toxic marker | 45 | 70 |
 | Dropped: spam marker | 10 | 6 |
 | Dropped: repetitive / too long / too short | 7 | 2 |
-| Dropped: exact duplicates | 245 | 91 |
+| Dropped: harmful content | 0 | 0 |
+| Flagged for human review (harassment signals) | 4 | 7 |
+| Dropped: exact duplicates | 246 | 94 |
 | Dropped: benchmark-contaminated | 0 | 0 |
-| PII redactions | 0 records touched | 0 records touched |
-| **Kept** | **693** | **831** |
+| PII redactions | 28 records / 28 tags | 27 records / 28 tags |
+| **Kept** | **733** | **891** |
 
-**Total kept: 1,524 / 2,000.** Duplication is the dominant loss (24.5% of
-tweets) — social corpora repeat themselves heavily; toxicity is second.
+**Total kept: 1,624 / 2,000.** Duplication remains the dominant loss.
+The v1→v2 differences are instructive: the contextual quality filter no
+longer drops friendly profanity (the v1 lexicon dropped 115 records as
+"toxic"), harassment now goes to a review queue instead of a binary drop,
+and the v2 scrubber found **56 redactions where v1 found 0** — mostly
+person names in commentary text (52 [NAME], 2 [ADDRESS] tags in the kept
+file). Spot-checks show name-like tokens in media/political commentary;
+the scrubber also redacts public-figure names, which is over-redaction for
+training but the safe direction for privacy — one more reason the human
+spot-audit gate exists.
 
-Classifier distribution of kept records — Tweet_TN: msa 649, derja_arabic 44;
-TSAC: msa 724, derja_arabic 65, mixed 41, derja_arabizi 1. **Read this
-critically:** short social posts often contain no lexicon marker word, and the
-classifier then defaults Arabic-script text to `msa`. The true Derja share is
-certainly higher than labelled. This is a measured weakness of lexicon
-classification on short texts, not evidence the corpora are MSA.
+Classifier distribution of kept records (v2) — Tweet_TN: unknown_arabic 657,
+derja_arabic 71, msa 5; TSAC: unknown_arabic 745, derja_arabic 96,
+derja_arabizi 24, mixed 19, msa 7. **Read this critically:** 86.3% of
+retained records are now honestly labelled `unknown_arabic` — short social
+posts usually carry insufficient evidence for a Derja/MSA call, and v2
+refuses to guess. The v1 distribution (90.1% "msa") was an artefact of
+defaulting, not a property of the corpora.
 
-**Classifier accuracy** on the hand-labelled test set
-(`training/mission4a/social/labelled_test.jsonl`, 39 items authored for this
-mission, 6 classes): **36/39 = 92.3%**. All 3 errors are on the `mixed` class
-(predicted english / derja_arabizi / french) — code-switching boundaries are
-the hard case, exactly as expected. n=39 is small; treat 92.3% as indicative,
-not precise.
-
-Zero PII hits in 2,000 records is plausible for these two pre-cleaned research
-corpora (handles/URLs were stripped upstream) — it is **not** evidence the
-scrubber is unnecessary for rawer sources.
+**Classifier evaluation** on the expanded labelled set
+(`training/mission4a/social/labelled_test_v2.jsonl`, 160 items, 7 classes,
+two-pass team labelling with rule-based adjudication — *inter-pass*
+agreement 157/160 = 98.1%; this is **not** inter-annotator agreement and
+native-speaker validation is still outstanding): v1 scores **103/160 =
+64.4%** on this set with **Derja→MSA confusion 18/31 = 58.1%**; v2 scores
+**160/160** with **Derja→MSA = 0** and Derja→unknown_arabic = 0. The v2
+figure is an acceptance/regression result on a set co-developed with the
+rules by the same engineer — it demonstrates the audited defect is gone,
+**not** generalisation to wild social text. Per-class P/R/F1 and full
+confusion matrices: `LAYER_S_AUDIT_REMEDIATION.md` §1 and
+`corpus/mission4a/social/remediation_metrics.json`.
 
 ## 4. Corpus schema (Layer S record)
 
@@ -113,13 +152,31 @@ scrubber is unnecessary for rawer sources.
   "platform_origin": "Facebook comments (TSAC)",
   "source_dataset": "linagora/Tunisian_Derja_Dataset#TSAC",
   "source_route": "HF datasets-server sample (licensed dataset, no scraping)",
-  "license": "cc-by-sa-4.0 (aggregate card; …)",
+  "license": "upstream TSAC LGPL-3.0 (see eligibility_register.md S1/S2)",
+  "license_evidence": {"url": "https://huggingface.co/api/datasets/tunis-ai/tsac",
+                       "retrieved_at": "2026-12-06", "eligibility": "research_only"},
+  "dataset_revision": "a6defa513c5a33d68be82a7baf6da4edd43866a5",
+  "source_row_id": "TSAC:train:6",
+  "source_row_hash": "b7f5900840cb82881e51b9b5103b8b6e10463187f00eb6436864a044f96340dd",
   "collected_at": "2026-12-06",
   "transformations": ["pii_scrub", "quality_filter", "dedup", "decontamination", "classification"],
+  "transform_version": "social-prep-2.0.0",
+  "classifier_version": "lang-classifier-2.0.0",
+  "pii_version": "pii-scrub-2.0.0",
+  "quality_version": "quality-filter-2.0.0",
   "class": "derja_arabic",
+  "class_evidence": {"derja_hits": 1, "msa_score": 0, "reason": "derja_evidence"},
+  "human_review_status": "not_reviewed",
   "region": null
 }
 ```
+
+The pipeline is **deterministic**: two full runs on identical inputs
+(2026-12-06) produced byte-identical records files
+(sha256 `66b75ae2412795ba0b051425070b88773ac9b7db2ee227fa495f4f42b8cf57d0`)
+and manifests (sha256 `d7525ebf8f064f0dfbc1cc5a58ad7e62e50abcc1327472ebcca85262868bdbeb`).
+No run timestamps are embedded; `collected_at`/`retrieved_at` are fixed
+evidence dates, not clocks.
 
 Sample output (20 records): `corpus/mission4a/social/layer_s_sample.jsonl`;
 run manifest: `corpus/mission4a/social/layer_s_manifest.json`.
@@ -134,6 +191,7 @@ before training, never trained on, decontamination enforced in the pipeline):
 | (i) | Raw Derja continued pretraining (Layer A+S unfiltered) | Ceiling of "more data" — and its cost: noise/PII memorisation |
 | (ii) | Cleaned + deduped + PII-scrubbed continued pretraining | Whether the §2 pipeline buys quality per token |
 | (iii) | (ii) → conversational instruction FT (Layer B) | Whether register learning converts into assistant behaviour |
+| **S** | **Layer S-only continued pretraining** (cleaned Layer S, no Layer A/B) — added by the Layer S audit remediation | Whether social register *alone* moves Derja comprehension/naturalness, isolating Layer S's contribution from the licensed-corpus arms. **Success:** sealed-set Derja comprehension ≥ arm (ii) − 2 pts AND naturalness rated higher on the human sample AND PII-regurgitation probe ≈ 0. **Abort:** any PII canary completion, toxicity-of-generation above the base model, or a drop in factual accuracy — Layer S is register data and must never cost factual reliability. |
 
 **Metrics:** sealed-set Derja comprehension + factual accuracy; naturalness
 (human-rated sample, team review labelled as such); code-switching quality;
@@ -164,3 +222,13 @@ sources even after filtering.
 4. **Production use of a Layer-S-trained model**: requires the §5 evaluation to
    beat the current Gemini-backed baseline on the sealed set — otherwise the
    experiment stays research.
+5. **Canary rule (new, remediation):** any future bulk run must inject
+   synthetic PII canaries (the mechanism in
+   `training/mission4a/social/pii_test.jsonl`) into the input stream and
+   measure scrubber leakage on them before the run is accepted.
+6. **Tunisian-law gate (new, remediation):** Organic Act 2004-63 gives the
+   project no current lawful basis for training on Tunisians' social posts
+   (data-subject consent + INPDP declaration are absent). This gate is
+   independent of dataset licences and stays closed until a real legal
+   review says otherwise (see `eligibility_register.md` and
+   `LAYER_S_AUDIT_REMEDIATION.md` §3).

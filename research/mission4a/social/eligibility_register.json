@@ -1,0 +1,128 @@
+{
+  "register_version": "1.0.0",
+  "established": "2026-12-06",
+  "hard_rule": "A dataset NEVER inherits commercial eligibility from an aggregate dataset's card; eligibility is per-source from its own rights chain. Most restrictive declaration governs until resolved in writing by the rightsholders.",
+  "statuses": [
+    "approved",
+    "research_only",
+    "unresolved",
+    "excluded"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "source": "TSAC standalone (tunis-ai/tsac, fbougares/tsac)",
+      "layer": "S",
+      "status": "research_only"
+    },
+    {
+      "id": "S2",
+      "source": "TSAC as linagora config",
+      "layer": "S",
+      "status": "research_only"
+    },
+    {
+      "id": "S3",
+      "source": "Tweet_TN as linagora config",
+      "layer": "S",
+      "status": "unresolved"
+    },
+    {
+      "id": "S4",
+      "source": "Lime1/Tunisian_reddit",
+      "layer": "S",
+      "status": "excluded"
+    },
+    {
+      "id": "S5",
+      "source": "CTAB (Zenodo)",
+      "layer": "S",
+      "status": "approved"
+    },
+    {
+      "id": "S6",
+      "source": "arbml/Tunisian_Dialect_Corpus",
+      "layer": "S",
+      "status": "unresolved"
+    },
+    {
+      "id": "S7",
+      "source": "arbml/Arabizi_Transliteration",
+      "layer": "S",
+      "status": "unresolved"
+    },
+    {
+      "id": "S8",
+      "source": "Ahmed's own YouTube channels",
+      "layer": "S",
+      "status": "approved"
+    },
+    {
+      "id": "S9",
+      "source": "TunSwitch (linagora/Zenodo)",
+      "layer": "S",
+      "status": "research_only"
+    },
+    {
+      "id": "A1",
+      "source": "linagora Derja_tunsi config",
+      "layer": "A",
+      "status": "approved"
+    },
+    {
+      "id": "A2",
+      "source": "linagora/fineweb2_Tunisian_Arabic",
+      "layer": "A",
+      "status": "approved"
+    },
+    {
+      "id": "A3",
+      "source": "hamzabouajila unified raw corpus",
+      "layer": "A",
+      "status": "research_only"
+    },
+    {
+      "id": "A4",
+      "source": "linagora TunSwitch configs",
+      "layer": "A",
+      "status": "research_only"
+    },
+    {
+      "id": "A5",
+      "source": "MADAR (all mirrors)",
+      "layer": "A",
+      "status": "excluded"
+    },
+    {
+      "id": "B1",
+      "source": "abdouuu/tunisian_chatbot_data",
+      "layer": "B",
+      "status": "approved"
+    },
+    {
+      "id": "B2",
+      "source": "Syrinesmati question-response",
+      "layer": "B",
+      "status": "approved"
+    },
+    {
+      "id": "B3",
+      "source": "tunis-ai/tunisian-msa-parallel",
+      "layer": "B",
+      "status": "approved"
+    },
+    {
+      "id": "B4",
+      "source": "wghezaiel/SFT_derja_dataset",
+      "layer": "B",
+      "status": "excluded"
+    },
+    {
+      "id": "B5",
+      "source": "KKKarim711/tunisian-english-parallel",
+      "layer": "B",
+      "status": "approved"
+    }
+  ],
+  "details": "research/mission4a/social/eligibility_register.md"
+}

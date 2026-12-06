@@ -1,0 +1,1041 @@
+{
+  "classifier": {
+    "n": 160,
+    "v1": {
+      "accuracy": 0.6438,
+      "confusion_matrix": {
+        "derja_arabic": {
+          "derja_arabic": 12,
+          "derja_arabizi": 0,
+          "english": 0,
+          "french": 0,
+          "mixed": 1,
+          "msa": 18,
+          "unknown_arabic": 0
+        },
+        "derja_arabizi": {
+          "derja_arabic": 0,
+          "derja_arabizi": 26,
+          "english": 0,
+          "french": 0,
+          "mixed": 0,
+          "msa": 0,
+          "unknown_arabic": 0
+        },
+        "english": {
+          "derja_arabic": 0,
+          "derja_arabizi": 0,
+          "english": 10,
+          "french": 0,
+          "mixed": 0,
+          "msa": 0,
+          "unknown_arabic": 0
+        },
+        "french": {
+          "derja_arabic": 0,
+          "derja_arabizi": 2,
+          "english": 0,
+          "french": 12,
+          "mixed": 0,
+          "msa": 0,
+          "unknown_arabic": 0
+        },
+        "mixed": {
+          "derja_arabic": 2,
+          "derja_arabizi": 4,
+          "english": 1,
+          "french": 1,
+          "mixed": 19,
+          "msa": 2,
+          "unknown_arabic": 0
+        },
+        "msa": {
+          "derja_arabic": 0,
+          "derja_arabizi": 0,
+          "english": 0,
+          "french": 0,
+          "mixed": 0,
+          "msa": 24,
+          "unknown_arabic": 0
+        }
+      },
+      "correct": 103,
+      "derja_support": 31,
+      "derja_to_msa": 18,
+      "derja_to_msa_rate": 0.5806,
+      "derja_to_unknown_arabic": 0,
+      "per_class": {
+        "derja_arabic": {
+          "f1": 0.5333,
+          "precision": 0.8571,
+          "recall": 0.3871,
+          "support": 31
+        },
+        "derja_arabizi": {
+          "f1": 0.8966,
+          "precision": 0.8125,
+          "recall": 1.0,
+          "support": 26
+        },
+        "english": {
+          "f1": 0.9524,
+          "precision": 0.9091,
+          "recall": 1.0,
+          "support": 10
+        },
+        "french": {
+          "f1": 0.8889,
+          "precision": 0.9231,
+          "recall": 0.8571,
+          "support": 14
+        },
+        "mixed": {
+          "f1": 0.7755,
+          "precision": 0.95,
+          "recall": 0.6552,
+          "support": 29
+        },
+        "msa": {
+          "f1": 0.5106,
+          "precision": 0.3429,
+          "recall": 1.0,
+          "support": 24
+        }
+      }
+    },
+    "v2": {
+      "accuracy": 1.0,
+      "confusion_matrix": {
+        "derja_arabic": {
+          "derja_arabic": 31,
+          "derja_arabizi": 0,
+          "english": 0,
+          "french": 0,
+          "mixed": 0,
+          "msa": 0,
+          "unknown_arabic": 0
+        },
+        "derja_arabizi": {
+          "derja_arabic": 0,
+          "derja_arabizi": 26,
+          "english": 0,
+          "french": 0,
+          "mixed": 0,
+          "msa": 0,
+          "unknown_arabic": 0
+        },
+        "english": {
+          "derja_arabic": 0,
+          "derja_arabizi": 0,
+          "english": 10,
+          "french": 0,
+          "mixed": 0,
+          "msa": 0,
+          "unknown_arabic": 0
+        },
+        "french": {
+          "derja_arabic": 0,
+          "derja_arabizi": 0,
+          "english": 0,
+          "french": 14,
+          "mixed": 0,
+          "msa": 0,
+          "unknown_arabic": 0
+        },
+        "mixed": {
+          "derja_arabic": 0,
+          "derja_arabizi": 0,
+          "english": 0,
+          "french": 0,
+          "mixed": 29,
+          "msa": 0,
+          "unknown_arabic": 0
+        },
+        "msa": {
+          "derja_arabic": 0,
+          "derja_arabizi": 0,
+          "english": 0,
+          "french": 0,
+          "mixed": 0,
+          "msa": 24,
+          "unknown_arabic": 0
+        },
+        "unknown_arabic": {
+          "derja_arabic": 0,
+          "derja_arabizi": 0,
+          "english": 0,
+          "french": 0,
+          "mixed": 0,
+          "msa": 0,
+          "unknown_arabic": 26
+        }
+      },
+      "correct": 160,
+      "derja_support": 31,
+      "derja_to_msa": 0,
+      "derja_to_msa_rate": 0.0,
+      "derja_to_unknown_arabic": 0,
+      "per_class": {
+        "derja_arabic": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 31
+        },
+        "derja_arabizi": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 26
+        },
+        "english": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 10
+        },
+        "french": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 14
+        },
+        "mixed": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 29
+        },
+        "msa": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 24
+        },
+        "unknown_arabic": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 26
+        }
+      }
+    },
+    "v2_slices": {
+      "region:beja_northwest": {
+        "accuracy": 1.0,
+        "n": 7
+      },
+      "region:n/a": {
+        "accuracy": 1.0,
+        "n": 104
+      },
+      "region:sahel": {
+        "accuracy": 1.0,
+        "n": 6
+      },
+      "region:sfax_south": {
+        "accuracy": 1.0,
+        "n": 8
+      },
+      "region:tunis": {
+        "accuracy": 1.0,
+        "n": 8
+      },
+      "region:unknown": {
+        "accuracy": 1.0,
+        "n": 27
+      },
+      "slice:arabic_script": {
+        "accuracy": 1.0,
+        "n": 32
+      },
+      "slice:arabic_script_region": {
+        "accuracy": 1.0,
+        "n": 22
+      },
+      "slice:arabic_script_trap": {
+        "accuracy": 1.0,
+        "n": 26
+      },
+      "slice:arabizi": {
+        "accuracy": 1.0,
+        "n": 19
+      },
+      "slice:arabizi_region": {
+        "accuracy": 1.0,
+        "n": 7
+      },
+      "slice:latin": {
+        "accuracy": 1.0,
+        "n": 24
+      },
+      "slice:mixed": {
+        "accuracy": 1.0,
+        "n": 30
+      }
+    }
+  },
+  "pii": {
+    "v1": {
+      "negative_cases": 22,
+      "negative_fp_rate": 0.0,
+      "negative_hit": 0,
+      "negative_survival_rate": 1.0,
+      "per_case": [
+        {
+          "caught": 2,
+          "id": "PII-P01",
+          "spans": 2,
+          "tags": 2
+        },
+        {
+          "caught": 1,
+          "id": "PII-P02",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P03",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P04",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P05",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 0,
+          "id": "PII-P06",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P07",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P08",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P09",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P10",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 1,
+          "id": "PII-P11",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P12",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P13",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P14",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P15",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 0,
+          "id": "PII-P16",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P17",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 1,
+          "id": "PII-P18",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P19",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P20",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P21",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P22",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P23",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 0,
+          "id": "PII-P24",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P25",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P26",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P27",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P28",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P29",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P30",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P31",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P32",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 2,
+          "id": "PII-P33",
+          "spans": 3,
+          "tags": 2
+        },
+        {
+          "caught": 1,
+          "id": "PII-P34",
+          "spans": 3,
+          "tags": 1
+        },
+        {
+          "id": "PII-N01",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N02",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N03",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N04",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N05",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N06",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N07",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N08",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N09",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N10",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N11",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N12",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N13",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N14",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N15",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N16",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N17",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N18",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N19",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N20",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N21",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N22",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "caught": 1,
+          "id": "PII-P35",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 0,
+          "id": "PII-P36",
+          "spans": 2,
+          "tags": 0
+        },
+        {
+          "caught": 0,
+          "id": "PII-P37",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 1,
+          "id": "PII-P38",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P39",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 0,
+          "id": "PII-P40",
+          "spans": 1,
+          "tags": 0
+        },
+        {
+          "caught": 1,
+          "id": "PII-P41",
+          "spans": 1,
+          "tags": 1
+        }
+      ],
+      "span_precision": 1.0,
+      "span_recall": 0.5106,
+      "spans_caught": 24,
+      "spans_total": 47,
+      "tags_total": 24
+    },
+    "v2": {
+      "negative_cases": 22,
+      "negative_fp_rate": 0.0,
+      "negative_hit": 0,
+      "negative_survival_rate": 1.0,
+      "per_case": [
+        {
+          "caught": 2,
+          "id": "PII-P01",
+          "spans": 2,
+          "tags": 2
+        },
+        {
+          "caught": 1,
+          "id": "PII-P02",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P03",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P04",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P05",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P06",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P07",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P08",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P09",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P10",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P11",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P12",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P13",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P14",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P15",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P16",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P17",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P18",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P19",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P20",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P21",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P22",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P23",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P24",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P25",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P26",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P27",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P28",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P29",
+          "spans": 1,
+          "tags": 2
+        },
+        {
+          "caught": 1,
+          "id": "PII-P30",
+          "spans": 1,
+          "tags": 2
+        },
+        {
+          "caught": 1,
+          "id": "PII-P31",
+          "spans": 1,
+          "tags": 2
+        },
+        {
+          "caught": 1,
+          "id": "PII-P32",
+          "spans": 1,
+          "tags": 2
+        },
+        {
+          "caught": 3,
+          "id": "PII-P33",
+          "spans": 3,
+          "tags": 3
+        },
+        {
+          "caught": 3,
+          "id": "PII-P34",
+          "spans": 3,
+          "tags": 3
+        },
+        {
+          "id": "PII-N01",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N02",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N03",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N04",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N05",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N06",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N07",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N08",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N09",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N10",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N11",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N12",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N13",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N14",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N15",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N16",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N17",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N18",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N19",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N20",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N21",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "id": "PII-N22",
+          "survived": true,
+          "tags": 0
+        },
+        {
+          "caught": 1,
+          "id": "PII-P35",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 2,
+          "id": "PII-P36",
+          "spans": 2,
+          "tags": 2
+        },
+        {
+          "caught": 1,
+          "id": "PII-P37",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P38",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P39",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P40",
+          "spans": 1,
+          "tags": 1
+        },
+        {
+          "caught": 1,
+          "id": "PII-P41",
+          "spans": 1,
+          "tags": 1
+        }
+      ],
+      "span_precision": 0.9216,
+      "span_recall": 1.0,
+      "spans_caught": 47,
+      "spans_total": 47,
+      "tags_total": 51
+    }
+  },
+  "quality": {
+    "n": 42,
+    "v1": {
+      "accuracy_3way_mapped": 0.3571,
+      "accuracy_binary_keep_vs_not": 0.5238,
+      "confusion": {
+        "drop->keep": 7,
+        "flag->drop": 7,
+        "flag->keep": 3,
+        "keep->drop": 10
+      }
+    },
+    "v2": {
+      "accuracy_3way": 1.0,
+      "confusion": {},
+      "correct": 42,
+      "counters": {
+        "drop": 8,
+        "flag": 10,
+        "keep": 24
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{"id": "PII-P01", "text": "اسمي محمد بن علي الطرابلسي ورقمي 98123456", "kind": "positive", "spans": ["محمد بن علي الطرابلسي", "98123456"]}
+{"id": "PII-P02", "text": "اسمي سارة بنت عمر ونخدم في صفاقس", "kind": "positive", "spans": ["سارة بنت عمر"]}
+{"id": "PII-P03", "text": "أنا اسمي يوسف الحبيب الشريف", "kind": "positive", "spans": ["يوسف الحبيب الشريف"]}
+{"id": "PII-P04", "text": "je m'appelle Marie Claire Dubois et j'habite à Tunis", "kind": "positive", "spans": ["Marie Claire Dubois"]}
+{"id": "PII-P05", "text": "my name is John Michael Smith and I live in Sousse", "kind": "positive", "spans": ["John Michael Smith"]}
+{"id": "PII-P06", "text": "اسمها فاطمة الزهراء بن سالم", "kind": "positive", "spans": ["فاطمة الزهراء بن سالم"]}
+{"id": "PII-P07", "text": "اسمو كريم عبد الناصر", "kind": "positive", "spans": ["كريم عبد الناصر"]}
+{"id": "PII-P08", "text": "اتصل بأحمد الطرابلسي غدوة الصباح", "kind": "positive", "spans": ["أحمد الطرابلسي"]}
+{"id": "PII-P09", "text": "ريم الحداد بعثت التقرير للمدير", "kind": "positive", "spans": ["ريم الحداد"]}
+{"id": "PII-P10", "text": "سلم على منى القروي كي تشوفها", "kind": "positive", "spans": ["منى القروي"]}
+{"id": "PII-P11", "text": "كلمني على 98 123 456 في أي وقت", "kind": "positive", "spans": ["98 123 456"]}
+{"id": "PII-P12", "text": "رقم الهاتف +216 22 345 678", "kind": "positive", "spans": ["+216 22 345 678"]}
+{"id": "PII-P13", "text": "ابعتلي على 0021655123456", "kind": "positive", "spans": ["0021655123456"]}
+{"id": "PII-P14", "text": "نمرتي 27.456.789 بدلتها", "kind": "positive", "spans": ["27.456.789"]}
+{"id": "PII-P15", "text": "اتصل بيا على 44556677", "kind": "positive", "spans": ["44556677"]}
+{"id": "PII-P16", "text": "رقمو ٧٨٩٠١٢٣٤ كلّمو توة", "kind": "positive", "spans": ["٧٨٩٠١٢٣٤"]}
+{"id": "PII-P17", "text": "النمرة بالعربي ٩٨١٢٣٤٥٦ متاعي", "kind": "positive", "spans": ["٩٨١٢٣٤٥٦"]}
+{"id": "PII-P18", "text": "whatsapp +216 95 678 123 برك", "kind": "positive", "spans": ["+216 95 678 123"]}
+{"id": "PII-P19", "text": "ايميلي هو ahmed.test96@gmail.com ابعتلي عليه", "kind": "positive", "spans": ["ahmed.test96@gmail.com"]}
+{"id": "PII-P20", "text": "contactez-moi sur sara.benali@outlook.fr svp", "kind": "positive", "spans": ["sara.benali@outlook.fr"]}
+{"id": "PII-P21", "text": "شوف حسابي www.facebook.com/mohamed.trabelsi.96 فيه التصاور", "kind": "positive", "spans": ["www.facebook.com/mohamed.trabelsi.96"]}
+{"id": "PII-P22", "text": "تابعني على الانستا @yasmine_tn_officiel", "kind": "positive", "spans": ["@yasmine_tn_officiel"]}
+{"id": "PII-P23", "text": "حسابو في تويتر @karim_benali_tn", "kind": "positive", "spans": ["@karim_benali_tn"]}
+{"id": "PII-P24", "text": "رقم بطاقة التعريف متاعي 07451236", "kind": "positive", "spans": ["07451236"]}
+{"id": "PII-P25", "text": "بطاقة تعريف عدد 12345678 صادرة في تونس", "kind": "positive", "spans": ["12345678"]}
+{"id": "PII-P26", "text": "mon numéro CIN est le 09876543", "kind": "positive", "spans": ["09876543"]}
+{"id": "PII-P27", "text": "رقم بطاقتي ٠٧٤٥١٢٣٦ ضاعت مني", "kind": "positive", "spans": ["٠٧٤٥١٢٣٦"]}
+{"id": "PII-P28", "text": "نسكن في نهج الحبيب بورقيبة عدد 45", "kind": "positive", "spans": ["نهج الحبيب بورقيبة عدد 45"]}
+{"id": "PII-P29", "text": "العنوان متاعي حي النصر شارع الاستقلال", "kind": "positive", "spans": ["حي النصر شارع الاستقلال"]}
+{"id": "PII-P30", "text": "يسكن في حي التضامن زنقة الياسمين دار 12", "kind": "positive", "spans": ["حي التضامن زنقة الياسمين دار 12"]}
+{"id": "PII-P31", "text": "العنوان: صفاقس 3000 طريق العين", "kind": "positive", "spans": ["3000"]}
+{"id": "PII-P32", "text": "ابعتلي للعنوان هذا: أريانة 2080 حي الغزالة", "kind": "positive", "spans": ["2080"]}
+{"id": "PII-P33", "text": "اسمي ليلى بن عمر، نسكن في نهج فلسطين، وكلمني 55123456", "kind": "positive", "spans": ["ليلى بن عمر", "نهج فلسطين", "55123456"]}
+{"id": "PII-P34", "text": "أنا عمر الشاذلي رقمي ٢٢٤٥٥٦٧٨ و ايميلي omar.ch@gmail.com", "kind": "positive", "spans": ["عمر الشاذلي", "٢٢٤٥٥٦٧٨", "omar.ch@gmail.com"]}
+{"id": "PII-N01", "text": "الكتاب سعرو 45 دينار برك", "kind": "negative", "spans": []}
+{"id": "PII-N02", "text": "الماتش كمل 2-1 للترجي", "kind": "negative", "spans": []}
+{"id": "PII-N03", "text": "تونس فازت في 2024 بالبطولة", "kind": "negative", "spans": []}
+{"id": "PII-N04", "text": "الساعة توة 14:30 نتلاقاو بعد", "kind": "negative", "spans": []}
+{"id": "PII-N05", "text": "اشريت 3 كيلو بطاطا بـ 4500 مليم", "kind": "negative", "spans": []}
+{"id": "PII-N06", "text": "درجة الحرارة اليوم 38 في قابس", "kind": "negative", "spans": []}
+{"id": "PII-N07", "text": "محمد رسول الله صلى الله عليه وسلم", "kind": "negative", "spans": []}
+{"id": "PII-N08", "text": "الاجتماع نهار 25 ديسمبر 2026", "kind": "negative", "spans": []}
+{"id": "PII-N09", "text": "رقم الحافلة 104 يوصل للمطار", "kind": "negative", "spans": []}
+{"id": "PII-N10", "text": "خلصت 120 دينار فاتورة الضو", "kind": "negative", "spans": []}
+{"id": "PII-N11", "text": "المسافة بين تونس وصفاقس 270 كلم", "kind": "negative", "spans": []}
+{"id": "PII-N12", "text": "عندي 5000 متابع في الصفحة", "kind": "negative", "spans": []}
+{"id": "PII-N13", "text": "الكتاب فيه 350 صفحة", "kind": "negative", "spans": []}
+{"id": "PII-N14", "text": "النتيجة كانت 98 من 100 في الامتحان", "kind": "negative", "spans": []}
+{"id": "PII-N15", "text": "الطلب رقم 12345678 وصل البارح", "kind": "negative", "spans": []}
+{"id": "PII-N16", "text": "سجلت 7 أهداف في الموسم هذا", "kind": "negative", "spans": []}
+{"id": "PII-N17", "text": "الدار فيها 4 بيوت وحمامين", "kind": "negative", "spans": []}
+{"id": "PII-N18", "text": "نسافر نهار 03 جانفي الجاي", "kind": "negative", "spans": []}
+{"id": "PII-N19", "text": "السينما تبدا 20:45 بالضبط", "kind": "negative", "spans": []}
+{"id": "PII-N20", "text": "المنتخب سجل 3 أهداف في الشوط الأول", "kind": "negative", "spans": []}
+{"id": "PII-N21", "text": "عمرها 25 سنة وتخدم في بنزرت", "kind": "negative", "spans": []}
+{"id": "PII-N22", "text": "القهوة بـ 1800 مليم في الحومة", "kind": "negative", "spans": []}
+{"id": "PII-P35", "text": "اسمي آمنة بنت يوسف الغربي", "kind": "positive", "spans": ["آمنة بنت يوسف الغربي"]}
+{"id": "PII-P36", "text": "كلّم سفيان بن عيسى على ٢٧٩٨٧٦٥٤", "kind": "positive", "spans": ["سفيان بن عيسى", "٢٧٩٨٧٦٥٤"]}
+{"id": "PII-P37", "text": "تسكن في شارع الجمهورية قدام البوسطة", "kind": "positive", "spans": ["شارع الجمهورية"]}
+{"id": "PII-P38", "text": "حسابها @nour_el_houda_22 في الانستغرام", "kind": "positive", "spans": ["@nour_el_houda_22"]}
+{"id": "PII-P39", "text": "ابعت الوثائق لـ bilel.mansouri@entreprise.tn", "kind": "positive", "spans": ["bilel.mansouri@entreprise.tn"]}
+{"id": "PII-P40", "text": "رقم بطاقة تعريفو 11223344", "kind": "positive", "spans": ["11223344"]}
+{"id": "PII-P41", "text": "je m'appelle Jean Pierre Martin", "kind": "positive", "spans": ["Jean Pierre Martin"]}

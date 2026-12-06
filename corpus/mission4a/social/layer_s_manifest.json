@@ -1,41 +1,53 @@
 {
+  "classifier_version": "lang-classifier-2.0.0",
+  "committed_excerpt_records": 20,
+  "full_output_records": 1624,
+  "full_output_sha256": "66b75ae2412795ba0b051425070b88773ac9b7db2ee227fa495f4f42b8cf57d0",
   "limit_per_source": 1000,
+  "reproduction": "python3 training/mission4a/social/social_prep.py --limit 1000 --outdir <dir>  # outputs are deterministic; two runs on 2026-12-06 produced identical sha256 for both the records file and this manifest (see LAYER_S_AUDIT_REMEDIATION.md §5)",
   "sources": {
-    "Tweet_TN": {
-      "fetched": 1000,
-      "pii_records_touched": 0,
-      "dropped_quality": {
-        "toxic_marker": 45,
-        "too_long": 1,
-        "repetitive": 6,
-        "spam_marker": 10
-      },
-      "dropped_dup": 245,
-      "dropped_contaminated": 0,
-      "kept": 693,
-      "classes": {
-        "msa": 649,
-        "derja_arabic": 44
-      }
-    },
     "TSAC": {
-      "fetched": 1000,
-      "pii_records_touched": 0,
+      "classes": {
+        "derja_arabic": 96,
+        "derja_arabizi": 24,
+        "mixed": 19,
+        "msa": 7,
+        "unknown_arabic": 745
+      },
+      "dataset_revision": "a6defa513c5a33d68be82a7baf6da4edd43866a5",
+      "dropped_contaminated": 0,
+      "dropped_dup": 94,
       "dropped_quality": {
-        "toxic_marker": 70,
         "spam_marker": 6,
         "too_short": 2
       },
-      "dropped_dup": 91,
-      "dropped_contaminated": 0,
-      "kept": 831,
+      "fetched": 1000,
+      "flagged_for_review": 7,
+      "kept": 891,
+      "pii_records_touched": 27,
+      "pii_redactions": 28
+    },
+    "Tweet_TN": {
       "classes": {
-        "msa": 724,
-        "mixed": 41,
-        "derja_arabic": 65,
-        "derja_arabizi": 1
-      }
+        "derja_arabic": 71,
+        "msa": 5,
+        "unknown_arabic": 657
+      },
+      "dataset_revision": "a6defa513c5a33d68be82a7baf6da4edd43866a5",
+      "dropped_contaminated": 0,
+      "dropped_dup": 246,
+      "dropped_quality": {
+        "repetitive": 6,
+        "spam_marker": 10,
+        "too_long": 1
+      },
+      "fetched": 1000,
+      "flagged_for_review": 4,
+      "kept": 733,
+      "pii_records_touched": 28,
+      "pii_redactions": 28
     }
   },
-  "total_kept": 1524
+  "total_kept": 1624,
+  "transform_version": "social-prep-2.0.0"
 }
