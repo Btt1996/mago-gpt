@@ -110,3 +110,12 @@ Full 50-question run, 0 errors, 2 manual-review (excluded from both scores, same
 - Results (all on Gemini free tier, $0): original benchmark keyword 85.4% → 89.6% (43/48; target 46/48 NOT met on the legacy instrument — remaining 5 fails all verified semantically correct); original v2 judge 50/50; sealed held-out set (frozen by hash before optimisation) judge 96.0% (48/50), human-reviewed 98.0% (49/50), hallucination traps 4/4 refused, 0 hallucination flags. Derja: judge 8/8 (no semantic regression); keyword 6/7 on one run (single-item terse-answer artifact, disclosed in the mission report).
 - Benchmark expanded 50 → 150 questions (keyword run on the 100 new, never-optimised questions: 85.0% — keyword instrument only, not v2-judged).
 - Full report: benchmark/mission3/MISSION3_REPORT.md.
+
+## Mission 4A — Dataset Acquisition & Fine-Tuning Research (2026-12-06, branch mission4a)
+
+Research/preparation only: production architecture untouched, no training run, no model download, no bulk dataset download. Full report: `research/mission4a/MISSION_4A_TRAINING_RESEARCH.md`; social workstream: `research/mission4a/social/MAGO_SOCIAL_DERJA_TRAINING.md`.
+
+- Audited 22 datasets from primary APIs (199 found via HF Hub enumeration): verified sizes/row counts/licences in `research/mission4a/dataset_inventory.json`. Three licence traps found: (1) linagora's CC-BY-SA card cannot override its MADAR subset's research-only/no-modify terms; (2) aggregators (hamza unified; wghezaiel/SFT_derja is MADAR-derived, no licence) cannot launder licence-unknown ingredients — excluded; (3) Syrinesmati corpus flagged as a repackaged linagora slice — not independent volume.
+- Commercial-path volumes: Layer A ≈278k docs, Layer B ≈33.1k instruction pairs, Layer C ≈7.1k records.
+- Pipeline `training/mission4a/prep.py` sample-proven (Layer A kept 419, B 600, C 24 at --limit 300; research-only A run kept 676) with cleaning, exact+near dedup and mandatory benchmark 8-gram decontamination. Layer S social pipeline sample: 2,000 → 1,524 kept; classifier 92.3% (36/39) on a 39-item hand-labelled set.
+- Recommended base model: Qwen3-4B-Instruct-2507 (Apache-2.0, verified). QLoRA skeleton + config dry-run validated (~5–7 GB est. on a free T4; Kaggle preferred, Colab quota caveat). Bulk download and any training run remain Ahmed's approval gates.

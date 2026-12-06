@@ -1,0 +1,9 @@
+# Training-only dependencies (NOT production). Install in Colab/Kaggle only.
+torch>=2.3
+transformers>=4.44
+datasets>=2.20
+peft>=0.12
+trl>=0.9
+accelerate>=0.33
+bitsandbytes>=0.43
+pyyaml>=6.0

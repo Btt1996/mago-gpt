@@ -1,0 +1,41 @@
+{
+  "limit_per_source": 1000,
+  "sources": {
+    "Tweet_TN": {
+      "fetched": 1000,
+      "pii_records_touched": 0,
+      "dropped_quality": {
+        "toxic_marker": 45,
+        "too_long": 1,
+        "repetitive": 6,
+        "spam_marker": 10
+      },
+      "dropped_dup": 245,
+      "dropped_contaminated": 0,
+      "kept": 693,
+      "classes": {
+        "msa": 649,
+        "derja_arabic": 44
+      }
+    },
+    "TSAC": {
+      "fetched": 1000,
+      "pii_records_touched": 0,
+      "dropped_quality": {
+        "toxic_marker": 70,
+        "spam_marker": 6,
+        "too_short": 2
+      },
+      "dropped_dup": 91,
+      "dropped_contaminated": 0,
+      "kept": 831,
+      "classes": {
+        "msa": 724,
+        "mixed": 41,
+        "derja_arabic": 65,
+        "derja_arabizi": 1
+      }
+    }
+  },
+  "total_kept": 1524
+}

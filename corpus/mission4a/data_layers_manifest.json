@@ -1,0 +1,160 @@
+{
+  "mission": "4A",
+  "date": "2026-12-06",
+  "note": "SAMPLE runs only (prep.py --limit). Bulk volumes are in MISSION_4A_TRAINING_RESEARCH.md.",
+  "default_run": {
+    "limit_per_source": 300,
+    "include_research_only": false,
+    "layers": {
+      "A": {
+        "output": "/tmp/mago_layers/layer_a.jsonl",
+        "total_kept": 419,
+        "per_source": {
+          "linagora_derja": {
+            "fetched": 300,
+            "dropped_short": 181,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 119
+          },
+          "linagora_tunswitch": {
+            "skipped": "research-only/licence-risk source excluded"
+          },
+          "fineweb2_aeb": {
+            "fetched": 300,
+            "dropped_short": 0,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 300
+          },
+          "hamza_unified": {
+            "skipped": "research-only/licence-risk source excluded"
+          }
+        }
+      },
+      "B": {
+        "output": "/tmp/mago_layers/layer_b.jsonl",
+        "total_kept": 600,
+        "per_source": {
+          "abdouuu_chatbot": {
+            "fetched": 300,
+            "dropped_short": 0,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 300
+          },
+          "syrinesmati_qr": {
+            "fetched": 300,
+            "dropped_short": 0,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 300
+          }
+        }
+      },
+      "C": {
+        "output": "/tmp/mago_layers/layer_c.jsonl",
+        "total_kept": 24,
+        "per_source": {
+          "mago_kb": {
+            "fetched": 24,
+            "dropped_short": 0,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 24
+          }
+        }
+      }
+    }
+  },
+  "research_only_run_layer_a": {
+    "limit_per_source": 200,
+    "include_research_only": true,
+    "layers": {
+      "A": {
+        "output": "/tmp/mago_layers_ro/layer_a.jsonl",
+        "total_kept": 676,
+        "per_source": {
+          "linagora_derja": {
+            "fetched": 200,
+            "dropped_short": 84,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 116
+          },
+          "linagora_tunswitch": {
+            "fetched": 200,
+            "dropped_short": 25,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 175
+          },
+          "fineweb2_aeb": {
+            "fetched": 200,
+            "dropped_short": 0,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 200
+          },
+          "hamza_unified": {
+            "fetched": 200,
+            "dropped_short": 15,
+            "dropped_exact_dup": 0,
+            "dropped_near_dup": 0,
+            "dropped_contaminated": 0,
+            "kept": 185
+          }
+        }
+      }
+    }
+  },
+  "social_layer_s": {
+    "limit_per_source": 1000,
+    "sources": {
+      "Tweet_TN": {
+        "fetched": 1000,
+        "pii_records_touched": 0,
+        "dropped_quality": {
+          "toxic_marker": 45,
+          "too_long": 1,
+          "repetitive": 6,
+          "spam_marker": 10
+        },
+        "dropped_dup": 245,
+        "dropped_contaminated": 0,
+        "kept": 693,
+        "classes": {
+          "msa": 649,
+          "derja_arabic": 44
+        }
+      },
+      "TSAC": {
+        "fetched": 1000,
+        "pii_records_touched": 0,
+        "dropped_quality": {
+          "toxic_marker": 70,
+          "spam_marker": 6,
+          "too_short": 2
+        },
+        "dropped_dup": 91,
+        "dropped_contaminated": 0,
+        "kept": 831,
+        "classes": {
+          "msa": 724,
+          "mixed": 41,
+          "derja_arabic": 65,
+          "derja_arabizi": 1
+        }
+      }
+    },
+    "total_kept": 1524
+  }
+}
