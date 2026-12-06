@@ -1,6 +1,6 @@
 import os, json, httpx
 from typing import AsyncIterator
-from .base import BaseProvider, SYSTEM_PROMPT
+from .base import BaseProvider, build_system_prompt
 
 # Gemini via Google AI Studio (free tier). Key comes from GEMINI_API_KEY env only —
 # never hardcoded, never logged. Model choice verified LIVE 2026-12-06 with Ahmed's
@@ -21,15 +21,27 @@ class GeminiProvider(BaseProvider):
         self.transport = transport  # injectable httpx transport for tests (no network)
 
     # --- request/response mapping -------------------------------------------------
-    def _payload(self, messages: list[dict]) -> dict:
+    def _payload(self, messages: list[dict], language: str = "auto") -> dict:
         contents = []
         for m in messages:
             role = "model" if m.get("role") == "assistant" else "user"
             contents.append({"role": role, "parts": [{"text": m.get("content", "")}]})
+        # Mission 3: composed system prompt (routing suffix + thresholded
+        # retrieval), and generation params that do not truncate mid-answer
+        # (1024 was eaten by thinking tokens on the 3.5 line — see header).
+        # Both knobs are env-configurable: GEMINI_MAX_TOKENS, GEMINI_TEMPERATURE.
+        try:
+            max_tokens = int(os.environ.get("GEMINI_MAX_TOKENS", "2048"))
+        except ValueError:
+            max_tokens = 2048
+        try:
+            temperature = float(os.environ.get("GEMINI_TEMPERATURE", "0.4"))
+        except ValueError:
+            temperature = 0.4
         return {
-            "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+            "systemInstruction": {"parts": [{"text": build_system_prompt(messages, language)}]},
             "contents": contents,
-            "generationConfig": {"maxOutputTokens": 1024},
+            "generationConfig": {"maxOutputTokens": max_tokens, "temperature": temperature},
         }
 
     @staticmethod
@@ -54,7 +66,7 @@ class GeminiProvider(BaseProvider):
     async def chat(self, messages, language="auto"):
         url = f"{BASE_URL}/models/{self.model}:generateContent"
         async with self._client() as c:
-            r = await c.post(url, headers=self._headers(), json=self._payload(messages))
+            r = await c.post(url, headers=self._headers(), json=self._payload(messages, language))
             r.raise_for_status()
             return self._extract_text(r.json())
 
@@ -62,7 +74,7 @@ class GeminiProvider(BaseProvider):
         # Real streaming: Gemini :streamGenerateContent with alt=sse, parsed line by line.
         url = f"{BASE_URL}/models/{self.model}:streamGenerateContent?alt=sse"
         async with self._client() as c:
-            async with c.stream("POST", url, headers=self._headers(), json=self._payload(messages)) as r:
+            async with c.stream("POST", url, headers=self._headers(), json=self._payload(messages, language)) as r:
                 r.raise_for_status()
                 async for line in r.aiter_lines():
                     if not line.startswith("data:"):

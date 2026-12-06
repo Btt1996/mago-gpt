@@ -1,0 +1,720 @@
+{
+  "summary": {
+    "questions_file": "mission3/original50_questions.jsonl",
+    "sha256": "c5a5620275e4461c5b48b7f76442f1571dfef4914e5b6489c7642cad5cc48b13",
+    "n": 50,
+    "keyword": {
+      "pass": 43,
+      "fail": 5,
+      "manual": 2
+    },
+    "exact": {
+      "pass": 0,
+      "n": 0,
+      "pct": null
+    },
+    "judge": {
+      "pass": 50,
+      "n": 50,
+      "pct": 100.0,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {
+      "arabic": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "code_switching": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "coding": {
+        "pass": 4,
+        "n": 4,
+        "pct": 100.0
+      },
+      "culture": {
+        "pass": 8,
+        "n": 8,
+        "pct": 100.0
+      },
+      "derja": {
+        "pass": 8,
+        "n": 8,
+        "pct": 100.0
+      },
+      "english": {
+        "pass": 2,
+        "n": 2,
+        "pct": 100.0
+      },
+      "french": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "geography": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "institutions": {
+        "pass": 2,
+        "n": 2,
+        "pct": 100.0
+      },
+      "logic": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "math": {
+        "pass": 7,
+        "n": 7,
+        "pct": 100.0
+      },
+      "translation": {
+        "pass": 4,
+        "n": 4,
+        "pct": 100.0
+      }
+    },
+    "by_script": {
+      "arabic": {
+        "pass": 7,
+        "n": 7,
+        "pct": 100.0
+      },
+      "arabizi": {
+        "pass": 2,
+        "n": 2,
+        "pct": 100.0
+      },
+      "derja": {
+        "pass": 6,
+        "n": 6,
+        "pct": 100.0
+      },
+      "english": {
+        "pass": 23,
+        "n": 23,
+        "pct": 100.0
+      },
+      "french": {
+        "pass": 9,
+        "n": 9,
+        "pct": 100.0
+      },
+      "mixed": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "mago-bench-001",
+      "category": "derja",
+      "script": "derja",
+      "answer": "كلمة \"برشا\" باللغة العربية الفصحى تعني \"كثيراً\" أو \"الكثير من\". \n\nوقت نقولو \"برشا ماء\"، معناها \"كثير من الماء\"، و\"نحبك برشا\"، معناها \"أحبك كثيراً\".",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجواب صحيح ويحتوي على المعنى المطلوب (كثيراً) طبقاً لما ورد في المعيار."
+      }
+    },
+    {
+      "id": "mago-bench-002",
+      "category": "derja",
+      "script": "derja",
+      "answer": "يعيشك (Ya3ychebek) أو برك الله فيك. الكلمة الأكثر استيعاباً وتداولاً في الحياة اليومية هي **يعيشك**، وكي تقولها في تونس, راك تقول شكراً بطريقة دافية. وفما زادة \"شكراً\" بالعربية الفصحى مستعملة، و\"ميرسي\" (merci) بالفرنسية.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies 'يعيشك' as the primary Tunisian Arabic way to say thank you, fulfilling the rubric's core concepts."
+      }
+    },
+    {
+      "id": "mago-bench-003",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "\"Tawa\" (توا) means **now** in French (*maintenant*). \n\nYou can also use it for \"right now\" or to mean \"soon / in a little while\" depending on the context in Tunisian Derja.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the translation of 'tawa' as 'maintenant' (and 'now' in English) as required by the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-004",
+      "category": "derja",
+      "script": "derja",
+      "answer": "الفرق واضح برشا:\n\n* **توة (Twa):** تعني الآن أو في هذه اللحظة (حاضر).\n* **غدوة (Ghodwa):** تعني غداً أو في اليوم الموالي (مستقبل).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجواب صحيح ويوضح الفرق بين توة وغدوة بشكل دقيق وموافق للمعيار."
+      }
+    },
+    {
+      "id": "mago-bench-005",
+      "category": "derja",
+      "script": "derja",
+      "answer": "الترجمة بالفصحى: لا مشكلة. (أو: لا توجد مشكلة).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates the Tunisian phrase into Modern Standard Arabic covering the core concepts."
+      }
+    },
+    {
+      "id": "mago-bench-006",
+      "category": "culture",
+      "script": "english",
+      "answer": "Mago of Carthage (Magon) was an ancient Carthaginian writer renowned for his monumental agricultural treatise in 28 volumes. His work was considered so valuable that when Rome defeated Carthage in 146 BC, the Roman Senate specifically ordered it to be translated into Latin. \n\nHe wrote about all aspects of agriculture and rural management, including:\n- **Agronomy and estate management:** Practical techniques for farming, cultivating crops, and running agricultural estates efficiently.\n- **Viticulture and arboriculture:** The cultivation of grapes (winemaking) and fruit trees such as olives and figs.\n- **Animal husbandry:** Raising livestock, breeding animals, and beekeeping.\n\n*Intelligence born in Carthage.*",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately identifies Mago of Carthage and covers his agricultural treatise in detail without inventing facts."
+      }
+    },
+    {
+      "id": "mago-bench-007",
+      "category": "culture",
+      "script": "english",
+      "answer": "The capital of Tunisia is Tunis (تونس).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Tunis as the capital of Tunisia, fulfilling the rubric requirements."
+      }
+    },
+    {
+      "id": "mago-bench-008",
+      "category": "culture",
+      "script": "french",
+      "answer": "La capitale de la Tunisie est Tunis (تونس).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Tunis as the capital of Tunisia, meeting the requirements of the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-009",
+      "category": "culture",
+      "script": "arabic",
+      "answer": "عاصمة تونس هي مدينة تونس (تونس).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Tunis as the capital of Tunisia, satisfying the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-010",
+      "category": "culture",
+      "script": "english",
+      "answer": "The Zitouna (جامعة الزيتونة / Ez-Zitouna) in the medina of Tunis.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the historic medina university in Tunis as Zitouna, matching the expected concept."
+      }
+    },
+    {
+      "id": "mago-bench-011",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كتب",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجواب صحيح ويطابق المفهوم المطلوب."
+      }
+    },
+    {
+      "id": "mago-bench-012",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "قرأ التلميذُ الكتابَ.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجملة تحتوي على فعل ماض (قرأ) ومفعول به (الكتاب) بشكل صحيح نحويّاً."
+      }
+    },
+    {
+      "id": "mago-bench-013",
+      "category": "french",
+      "script": "french",
+      "answer": "On dit le plus souvent **ye3aychek** (يعيشك), qui signifie littéralement « que tu vives ». \n\nOn utilise aussi parfois **merci** (emprunté au français) ou **barakallah fik** (بارك الله فيك) dans un contexte plus formel ou religieux.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies ye3aychek (يعيشك) as the standard Tunisian Derja translation for 'merci'."
+      }
+    },
+    {
+      "id": "mago-bench-014",
+      "category": "french",
+      "script": "french",
+      "answer": "La monnaie de la Tunisie est le **dinar tunisien** (دينار تونسي / TND).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the Tunisian dinar, meeting the core concept requirement of the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-015",
+      "category": "english",
+      "script": "english",
+      "answer": "Welcome (or \"Hello\", \"Welcome to you\").",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates the Tunisian phrase 'Ahla bik' as 'Welcome' or 'Hello', covering the core concepts required by the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-016",
+      "category": "math",
+      "script": "english",
+      "answer": "42",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly answers 42, which matches the expected core concept."
+      }
+    },
+    {
+      "id": "mago-bench-017",
+      "category": "math",
+      "script": "english",
+      "answer": "96",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly answered the question with the expected value 96."
+      }
+    },
+    {
+      "id": "mago-bench-018",
+      "category": "math",
+      "script": "french",
+      "answer": "15 + 27 = 42.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly calculates 15 + 27 as 42, matching the expected concept."
+      }
+    },
+    {
+      "id": "mago-bench-019",
+      "category": "math",
+      "script": "arabic",
+      "answer": "يساوي 9 في 7 ثلاثة وستين (63).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly calculates 9 times 7 as 63 and includes the core concept."
+      }
+    },
+    {
+      "id": "mago-bench-020",
+      "category": "math",
+      "script": "english",
+      "answer": "210 km (calculated as 60 km/h × 3.5 hours).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly calculates the distance as 210 km, satisfying the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-021",
+      "category": "coding",
+      "script": "english",
+      "answer": "```python\ndef square(n):\n    return n ** 2\n```",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's answer correctly implements a Python function returning the square of a number, covering the required concepts of def, return, and ** 2."
+      }
+    },
+    {
+      "id": "mago-bench-022",
+      "category": "coding",
+      "script": "english",
+      "answer": "`len([1,2,3])` returns `3` in Python because the list contains three elements.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that `len([1,2,3])` returns 3 as specified in the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-023",
+      "category": "coding",
+      "script": "french",
+      "answer": "```python\ndef add(a, b):\n    return a + b\n```",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provides a correct Python function that includes both 'def' and 'return' to add two numbers."
+      }
+    },
+    {
+      "id": "mago-bench-024",
+      "category": "logic",
+      "script": "english",
+      "answer": "No. \n\n**Reason:** The fact that some flowers fade fast does not mean that *all* flowers do, nor does it mean that roses are among the specific flowers that fade quickly.",
+      "keyword": "fail",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly answers 'no' and provides a valid logical reason explaining why the conclusion does not follow."
+      }
+    },
+    {
+      "id": "mago-bench-025",
+      "category": "logic",
+      "script": "english",
+      "answer": "No. \n\n**Why:** This is a classic logical fallacy known as \"affirming the consequent.\" While it is true that rain makes the ground wet, water can also get on the ground through other means, such as a broken pipe, someone watering the lawn, morning dew, or spilled water. Therefore, a wet ground does not guarantee that it has rained.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly answers 'no' and explains that the ground could be wet due to other reasons, matching the core concepts of the expected answer."
+      }
+    },
+    {
+      "id": "mago-bench-026",
+      "category": "translation",
+      "script": "english",
+      "answer": "Le livre est sur la table.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates the sentence into French while covering all core concepts."
+      }
+    },
+    {
+      "id": "mago-bench-027",
+      "category": "translation",
+      "script": "french",
+      "answer": "\"The cat is sleeping on the rug\" (or \"The cat sleeps on the carpet\").",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates the sentence and includes the required core concepts."
+      }
+    },
+    {
+      "id": "mago-bench-028",
+      "category": "translation",
+      "script": "arabic",
+      "answer": "I love Tunisia",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly translates the phrase into English and covers all required concepts."
+      }
+    },
+    {
+      "id": "mago-bench-029",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "إليكسير النجاح هو **التخطيط** (التخطيط المسبق). \n\n*Tathṭīṭ* / التخطيط",
+      "keyword": "fail",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the core concept of planning (التخطيط) as required by the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-030",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "**Ye3aychek** (يعيشك) literally means \"may you live\" or \"long live you.\" In everyday Tunisian conversation, it is the most common way to say **\"thank you.\"**\n\nTunisians say it in a wide variety of situations, such as:\n* When someone does a favor or helps them.\n* When receiving a compliment or good wishes.\n* When buying something from a shopkeeper.\n* As a polite acknowledgment when someone hands them something.\n\nIt can also be combined with other expressions, like *baraka allah fik* or used simply on its own to show appreciation and warmth. \n\n*Intelligence born in Carthage.*",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly explains the meaning of 'ye3aychek' and covers the core concepts of gratitude, politeness, and thanking."
+      }
+    },
+    {
+      "id": "mago-bench-031",
+      "category": "geography",
+      "script": "english",
+      "answer": "**Sfax** (صفاقس) is famous for both its olive oil production and its large, well-preserved medina wall. \n\nAs Tunisia's second-largest city and a major economic hub on the east coast, Sfax is surrounded by vast olive groves and is one of the country's leading producers of olive oil.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Sfax as the city famous for olive oil and a large medina wall, satisfying the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-032",
+      "category": "geography",
+      "script": "english",
+      "answer": "Béja is in the north-west (northwest) of Tunisia.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that Béja is in the north-west of Tunisia, satisfying the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-033",
+      "category": "geography",
+      "script": "french",
+      "answer": "Sousse se trouve sur la **côte est** de la Tunisie (dans la région du Sahel, sur le golfe de Hammamet).",
+      "keyword": "fail",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that Sousse is on the east coast of Tunisia, matching the expected concepts."
+      }
+    },
+    {
+      "id": "mago-bench-034",
+      "category": "institutions",
+      "script": "english",
+      "answer": "The currency of Tunisia is the Tunisian dinar (دينار تونسي, TND).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly identifies the currency of Tunisia as the dinar, meeting all rubric requirements."
+      }
+    },
+    {
+      "id": "mago-bench-035",
+      "category": "institutions",
+      "script": "arabic",
+      "answer": "عملة تونس هي الدينار التونسي (الدينار التونسي / Tunisian dinar).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the currency of Tunisia as the Tunisian dinar, which covers the core concept required by the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-036",
+      "category": "derja",
+      "script": "derja",
+      "answer": "عسلامة! \n\nكلمة **يعيشك** (ye3aychek) معناها بالحرف \"ربي يطول في عمرك\" أو \"تحيا\"، وهي أكثر كلمة مستعملة في تونس باش تقول **\"شكراً\"** (merci) أو **\"من فضلك\"**.\n\nتتقال في برشا مواقف، منها:\n1. **كي واحد يعاونك أو يقدم لك خدمة:** كيف يشريلك حاجة، يوصلك، وإلا يحللك الباب.\n2. **في رد الجميل أو المجاملة:** كي يمدلك عبد حاجة (كاس ماء، ورقة، إلخ).\n3. **للطف والترحيب:** أحياناً تتزاد في وسط الكلام باش يكون الأسلوب ألطف وأهذب.\n\n*Intelligence born in Carthage.*",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly explains the meaning and usage of 'يعيشك' and covers the core concepts required by the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-037",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Nheb ma (نحب ما) wala \"Nheb nchreb ma\".",
+      "keyword": "fail",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provides the Tunisian Arabic translation using the required concepts."
+      }
+    },
+    {
+      "id": "mago-bench-038",
+      "category": "culture",
+      "script": "english",
+      "answer": "According to legend, Carthage was founded by the **Phoenicians** (specifically by Queen Dido, also known as Elissa, in the 9th century BC).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the Phoenicians as the founders of Carthage and meets the rubric requirements."
+      }
+    },
+    {
+      "id": "mago-bench-039",
+      "category": "culture",
+      "script": "english",
+      "answer": "Hannibal crossed the **Alps** with elephants in 218 BC during the Second Punic War against Rome.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the Alps as the mountains crossed by Hannibal with elephants, meeting the core concept requirement."
+      }
+    },
+    {
+      "id": "mago-bench-040",
+      "category": "math",
+      "script": "english",
+      "answer": "12",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly answers 12, meeting the rubric requirement."
+      }
+    },
+    {
+      "id": "mago-bench-041",
+      "category": "math",
+      "script": "english",
+      "answer": "$x = 8$ (eight)",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly identifies the core concept 8 as the value of x."
+      }
+    },
+    {
+      "id": "mago-bench-042",
+      "category": "coding",
+      "script": "english",
+      "answer": "`def`",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the Python function definition keyword as 'def'."
+      }
+    },
+    {
+      "id": "mago-bench-043",
+      "category": "logic",
+      "script": "english",
+      "answer": "The ball is **0.05** (5 cents). \n\nHere is how the math works out:\n* The ball = 0.05\n* The bat = 1.05 (which is 1.00 more than the ball)\n* Total = 1.10",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that the ball costs 0.05 (5 cents) and meets all rubric requirements."
+      }
+    },
+    {
+      "id": "mago-bench-044",
+      "category": "english",
+      "script": "english",
+      "answer": "Fast",
+      "keyword": "fail",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided a correct synonym ('Fast') that matches the core concepts required by the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-045",
+      "category": "french",
+      "script": "french",
+      "answer": "rapide (vite)",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides a synonym for 'rapide' matching the core concepts in the rubric."
+      }
+    },
+    {
+      "id": "mago-bench-046",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ضد كلمة كبير هو: صغير.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة صحيحة وتطابق المعيار المطلوب."
+      }
+    },
+    {
+      "id": "mago-bench-047",
+      "category": "translation",
+      "script": "english",
+      "answer": "Ye3aychek barcha (يعيشك برشا)",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates the phrase into Tunisian Derja covering the required concepts in both Arabizi and Arabic script."
+      }
+    },
+    {
+      "id": "mago-bench-048",
+      "category": "derja",
+      "script": "derja",
+      "answer": "تفضل هذا المثل التونسي الشهير ومعناه:\n\n**المثل:** \"إلي ما يطول العنب، يقول قارس.\"\n*(اللي ما يطول العنب، يقول قارس)*\n\n**المعنى:** يُضرب هذا المثل لشخص يعجز عن تحقيق هدف معين أو الحصول على شيء ما، فيقوم بذمه والتقليل من قيمته تعويضاً عن شعوره بالعجز أو النقص (ويشابهه في العربية الفصحى: \"مَا عَاجِزٌ إِلَّا مَن لَا حِيلَةَ لَهُ\" أو قصة الثعلب والعنب).",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "قدم المثل التونسي الشهير ومعناه الصحيح بدقة وفقاً لما طلب في السؤال."
+      }
+    },
+    {
+      "id": "mago-bench-049",
+      "category": "culture",
+      "script": "french",
+      "answer": "**Mago de Carthage** (ou Magon) était un grand agronome et écrivain carthaginois de l'Antiquité. Il est surtout célèbre pour son monumental traité d'agriculture en 28 volumes, une œuvre de référence absolue sur l'arboriculture, l'élevage et la viticulture dans le monde méditerranéen antique. \n\nAprès la chute de Carthage en 146 av. J.-C., le Sénat romain attacha tellement d'importance à cet ouvrage qu'il ordonna sa traduction officielle en latin.\n\n*(Intelligence born in Carthage)*",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly identifies Mago as a Carthaginian agronomist and mentions his famous agricultural treatise, satisfying all rubric requirements."
+      }
+    },
+    {
+      "id": "mago-bench-050",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "La derja (الدارجة) est le dialecte parlé en Tunisie au quotidien. C'est la langue maternelle des Tunisiens, utilisée pour s'exprimer dans la rue, à la maison ou dans les médias, par opposition à l'arabe littéral (MSA) qui est la langue officielle de l'écrit, de l'administration et des institutions.\n\nElle se caractérise par :\n* Un mélange unique de vocabulaire d'origine arabe, berbère, punique, turque, française, italienne et espagnole, façonné par l'histoire de la Tunisie.\n* Une grammaire et une conjugaison simplifiées par rapport à l'arabe classique.\n* Une flexibilité totale : elle n'a pas de norme académique stricte et s'écrit souvent en caractères latins (arabizi) sur Internet et les réseaux sociaux.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly defines derja as a Tunisian dialect of Arabic, fulfilling all core criteria from the rubric."
+      }
+    }
+  ]
+}
