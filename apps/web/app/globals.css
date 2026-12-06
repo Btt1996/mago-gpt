@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{background:#0d0a14;color:#ece7f5;font-family:system-ui,sans-serif}
+pre{background:#0a0810;border:1px solid #2c2145;border-radius:8px;padding:12px;overflow:auto}
+code{font-size:.85em}

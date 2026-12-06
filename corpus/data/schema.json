@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MAGO Corpus record",
+  "type": "object",
+  "required": [
+    "id",
+    "text",
+    "region",
+    "category",
+    "script",
+    "source",
+    "license",
+    "anonymized"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "region": {
+      "enum": [
+        "tunis",
+        "beja",
+        "sfax",
+        "sousse",
+        "northwest",
+        "other",
+        "unknown"
+      ]
+    },
+    "category": {
+      "type": "string"
+    },
+    "script": {
+      "enum": [
+        "arabic",
+        "arabizi",
+        "latin",
+        "mixed"
+      ]
+    },
+    "source": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string"
+    },
+    "anonymized": {
+      "type": "boolean"
+    }
+  }
+}

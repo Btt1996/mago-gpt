@@ -1,0 +1,25 @@
+# NOTE: Docker is NOT available in the build sandbox, so this file is
+# provided for deployment and was NOT executed/verified locally.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: mago
+      POSTGRES_USER: mago
+      POSTGRES_PASSWORD: mago_dev_only_change_me
+    ports: ["5432:5432"]
+    volumes: ["mago_db:/var/lib/postgresql/data"]
+  api:
+    build: ./apps/api
+    environment:
+      DATABASE_URL: postgresql://mago:mago_dev_only_change_me@db:5432/mago
+    ports: ["8000:8000"]
+    depends_on: [db]
+  web:
+    build: ./apps/web
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports: ["3000:3000"]
+    depends_on: [api]
+volumes:
+  mago_db:
