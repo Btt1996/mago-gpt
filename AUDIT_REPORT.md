@@ -196,6 +196,31 @@ Not done / not verified: no live Gemini calls this pass (none needed); no browse
 - **Evidence:** during this sprint's live HTTP probe, a stream cut short by the client left the stored history as `[user, assistant, user]` with no closing assistant message (reproduced with `curl | head -c`).
 - **Recommended correction:** on generator cancellation (`asyncio.CancelledError`), either roll back the user message (consistent with the zero-token failure path) or store an explicit `[interrupted]` assistant placeholder so history always alternates. Behaviour decision for the roadmap; not patched in this sprint.
 
+### MAGO-AUD-028 — MEDIUM — Benchmark hygiene / duplicate questions in the 150 set — NOT FIXED (by rule)
+- **Component:** `benchmark/questions/seed_questions.jsonl` (Mission 3 expansion, 50 → 150)
+- **Problem:** a normalised-text duplicate scan (Mission 4 Phase 0, `benchmark/mission4/PHASE0_VERIFICATION.md` §5) found **3 verbatim duplicate pairs** under different ids — `mago-bench-009`=`097` («ما هي عاصمة تونس؟»), `mago-bench-042`=`127` ("In Python, what keyword defines a function?"), `mago-bench-046`=`067` («ما ضد كلمة كبير؟», punctuation-only difference) — plus 2 near-duplicate pairs (`034`/`095`, `013`/`080`). Mission 3 did not disclose them.
+- **Evidence:** Phase 0 scan output; pairs reproduced by the scan script (token-Jaccard ≥ 0.85, 3 pairs at 1.0).
+- **Impact:** three trivial facts are double-counted in the 150-set aggregate (128/148). Distortion ≈1–2 questions; no Mission 3 conclusion changes. The set is nevertheless not duplicate-free.
+- **Recommended correction:** the original 150 stay untouched (Mission 4 rule: evaluated separately, nothing removed). The Mission 4 expansion deduplicates against all 150 and within itself, and aggregate reporting for the 500 set should note the 3 known duplicate pairs in the legacy subset. A future re-baseline may retire the duplicate ids explicitly — never silently.
+
+### MAGO-AUD-029 — MEDIUM — Deployment / container image loses the retrieval corpus — NOT FIXED
+- **Component:** `apps/api/Dockerfile` vs `apps/api/app/retrieval.py`
+- **Problem:** the API Dockerfile copies only `app/`, not `corpus/`. In a container deployment the retrieval module finds no knowledge base and — by its own design — fails silently (no injection, no error). Local runs mask this completely, so a containerised launch would quietly ship a dumber product than the one benchmarked.
+- **Evidence:** Mission 4 Phase 6 code inspection (`docs/deployment.md` §11); retrieval's silent-empty behaviour is in `retrieval.py`.
+- **Recommended correction:** copy `corpus/` into the image (or set `MAGO_CORPUS_DIR` to a mounted path) and add a startup log line reporting how many records were loaded, so the failure mode stops being silent.
+
+### MAGO-AUD-030 — HIGH (product quality) — Model behaviour / Derja hallucination class — NOT FIXED
+- **Component:** Gemini-backed answering path (system prompt + retrieval), Tunisian Derja inputs
+- **Problem:** when the model meets an unfamiliar/unattested Tunisian Derja expression, it invents a confident meaning instead of expressing uncertainty. Triangulated in Mission 4 by three instruments: adversarial suite fake-Derja category hallucination-flagged 3/4 cases; benchmark human review confirmed 5 outright Derja inventions among 15 genuine failures (fabricated expression meanings, an invented proverb explanation, a folk etymology, a Levantine form presented as Derja); all 6 reviewed benchmark hallucination flags were genuine.
+- **Evidence:** `benchmark/adversarial/results_mission4.json` + `human_review_mission4.md`; `benchmark/mission4/HUMAN_REVIEW_SUMMARY.md` (genuine-failure list).
+- **Recommended correction:** uncertainty-expression behaviour for unattested Derja (retrieval-grounded "not attested" responses), a dedicated fake-expression regression set (n≥100), and longer-term fine-tuning on licensed Derja data (Mission 4A layers). This is the product's core-promise risk: Derja is MAGO's differentiator and currently its weakest measured area.
+
+### MAGO-AUD-031 — LOW — API / context window is not turn-aligned — NOT FIXED
+- **Component:** `apps/api/app/main.py` history windowing (AUD-006 fix)
+- **Problem:** the 20-message provider window is a plain tail slice of stored history; it can open with an assistant reply whose user prompt fell out of the window. Verified instrumentally in Mission 4 Phase 5 (28 stored messages → provider received the most recent 20, opening mid-exchange). Providers tolerate this to varying degrees; it wastes context and can confuse instruction hierarchy.
+- **Evidence:** `benchmark/mission4/perf/PERF_RESULTS.md` (instrumented recording-provider run).
+- **Recommended correction:** trim the window to the first complete user turn at or after the slice start.
+
 ---
 
 ## 4. Benchmark integrity — analysis & improved methodology

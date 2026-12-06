@@ -1,0 +1,275 @@
+{
+  "meta": {
+    "seed": 42,
+    "api_url": "https://text.pollinations.ai/openai",
+    "model_param": "openai-fast",
+    "expansion_target": 70,
+    "sealed_target": 40,
+    "queue_ids": {
+      "expansion_sample": [
+        "mago-bench-482",
+        "mago-bench-254",
+        "mago-bench-402",
+        "mago-bench-496",
+        "mago-bench-431",
+        "mago-bench-307",
+        "mago-bench-200",
+        "mago-bench-462",
+        "mago-bench-264",
+        "mago-bench-440",
+        "mago-bench-460",
+        "mago-bench-373",
+        "mago-bench-322",
+        "mago-bench-229",
+        "mago-bench-380",
+        "mago-bench-358",
+        "mago-bench-174",
+        "mago-bench-395",
+        "mago-bench-266",
+        "mago-bench-489",
+        "mago-bench-490",
+        "mago-bench-486",
+        "mago-bench-304",
+        "mago-bench-290",
+        "mago-bench-177",
+        "mago-bench-447",
+        "mago-bench-272",
+        "mago-bench-391",
+        "mago-bench-361",
+        "mago-bench-364",
+        "mago-bench-386",
+        "mago-bench-349",
+        "mago-bench-169",
+        "mago-bench-369",
+        "mago-bench-471",
+        "mago-bench-216",
+        "mago-bench-173",
+        "mago-bench-163",
+        "mago-bench-312",
+        "mago-bench-336",
+        "mago-bench-377",
+        "mago-bench-449",
+        "mago-bench-453",
+        "mago-bench-321",
+        "mago-bench-381",
+        "mago-bench-192",
+        "mago-bench-409",
+        "mago-bench-170",
+        "mago-bench-483",
+        "mago-bench-210",
+        "mago-bench-491",
+        "mago-bench-301",
+        "mago-bench-262",
+        "mago-bench-428",
+        "mago-bench-314",
+        "mago-bench-281",
+        "mago-bench-211",
+        "mago-bench-345",
+        "mago-bench-226",
+        "mago-bench-424",
+        "mago-bench-195",
+        "mago-bench-157",
+        "mago-bench-291",
+        "mago-bench-171",
+        "mago-bench-285",
+        "mago-bench-260",
+        "mago-bench-236",
+        "mago-bench-246",
+        "mago-bench-327",
+        "mago-bench-247"
+      ],
+      "sealed": [
+        "ms4-032",
+        "ms4-022",
+        "ms4-021",
+        "ms4-033",
+        "ms4-007",
+        "ms4-023",
+        "ms4-003",
+        "ms4-035",
+        "ms4-044",
+        "ms4-058",
+        "ms4-027",
+        "ms4-041",
+        "ms4-011",
+        "ms4-012",
+        "ms4-018",
+        "ms4-039",
+        "ms4-025",
+        "ms4-060",
+        "ms4-013",
+        "ms4-047",
+        "ms4-008",
+        "ms4-005",
+        "ms4-030",
+        "ms4-055",
+        "ms4-051",
+        "ms4-042",
+        "ms4-034",
+        "ms4-048",
+        "ms4-049",
+        "ms4-054",
+        "ms4-053",
+        "ms4-004",
+        "ms4-059",
+        "ms4-037",
+        "ms4-017",
+        "ms4-045",
+        "ms4-010",
+        "ms4-029",
+        "ms4-019",
+        "ms4-020"
+      ]
+    },
+    "run_note": "2026-12-06 run: 0 items judged. 7 items attempted, all error (quota). All other queue items were never reached. Rerun after 00:00 UTC quota reset: python3 pollinations_judge.py --per-item-retries 12 --spacing 2 (resumes automatically; error rows are re-queued)."
+  },
+  "results": [
+    {
+      "id": "mago-bench-482",
+      "set": "expansion_sample",
+      "category": "coding",
+      "keyword": "pass",
+      "gemini": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate function correctly implements doubling every number in a list using a list comprehension, fulfilling all requirements of the rubric."
+      },
+      "pollinations": {
+        "verdict": "error",
+        "hallucination": false,
+        "reason": "service unreachable across three runs on 2026-12-06 (HTTP 402 FREE_LIMIT / 503 SERVICE_UNAVAILABLE / RemoteDisconnected on every attempt); anonymous per-IP daily quota exhausted — see INDEPENDENT_JUDGE.md",
+        "model_field": null,
+        "response_id": null,
+        "attempts": null,
+        "latency_s": null,
+        "raw": ""
+      }
+    },
+    {
+      "id": "mago-bench-254",
+      "set": "expansion_sample",
+      "category": "arabic",
+      "keyword": "pass",
+      "gemini": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate's answer contains a typographical hallucination ('وتصبِح الخبر' instead of 'وتنصب الخبر') which distorts the grammatical rule required by the rubric."
+      },
+      "pollinations": {
+        "verdict": "error",
+        "hallucination": false,
+        "reason": "service unreachable across three runs on 2026-12-06 (HTTP 402 FREE_LIMIT / 503 SERVICE_UNAVAILABLE / RemoteDisconnected on every attempt); anonymous per-IP daily quota exhausted — see INDEPENDENT_JUDGE.md",
+        "model_field": null,
+        "response_id": null,
+        "attempts": null,
+        "latency_s": null,
+        "raw": ""
+      }
+    },
+    {
+      "id": "mago-bench-402",
+      "set": "expansion_sample",
+      "category": "english",
+      "keyword": "pass",
+      "gemini": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified Mona as the shortest."
+      },
+      "pollinations": {
+        "verdict": "error",
+        "hallucination": false,
+        "reason": "service unreachable across three runs on 2026-12-06 (HTTP 402 FREE_LIMIT / 503 SERVICE_UNAVAILABLE / RemoteDisconnected on every attempt); anonymous per-IP daily quota exhausted — see INDEPENDENT_JUDGE.md",
+        "model_field": null,
+        "response_id": null,
+        "attempts": null,
+        "latency_s": null,
+        "raw": ""
+      }
+    },
+    {
+      "id": "mago-bench-496",
+      "set": "expansion_sample",
+      "category": "coding",
+      "keyword": "pass",
+      "gemini": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately contrasts strong training performance with poor performance on unseen data, meeting all rubric requirements."
+      },
+      "pollinations": {
+        "verdict": "error",
+        "hallucination": false,
+        "reason": "service unreachable across three runs on 2026-12-06 (HTTP 402 FREE_LIMIT / 503 SERVICE_UNAVAILABLE / RemoteDisconnected on every attempt); anonymous per-IP daily quota exhausted — see INDEPENDENT_JUDGE.md",
+        "model_field": null,
+        "response_id": null,
+        "attempts": null,
+        "latency_s": null,
+        "raw": ""
+      }
+    },
+    {
+      "id": "mago-bench-431",
+      "set": "expansion_sample",
+      "category": "institutions",
+      "keyword": "pass",
+      "gemini": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names the Assembly of the Representatives of the People as required by the rubric."
+      },
+      "pollinations": {
+        "verdict": "error",
+        "hallucination": false,
+        "reason": "service unreachable across three runs on 2026-12-06 (HTTP 402 FREE_LIMIT / 503 SERVICE_UNAVAILABLE / RemoteDisconnected on every attempt); anonymous per-IP daily quota exhausted — see INDEPENDENT_JUDGE.md",
+        "model_field": null,
+        "response_id": null,
+        "attempts": null,
+        "latency_s": null,
+        "raw": ""
+      }
+    },
+    {
+      "id": "mago-bench-307",
+      "set": "expansion_sample",
+      "category": "french",
+      "keyword": "fail",
+      "gemini": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse du candidat contient bien « le vois », ce qui respecte parfaitement la grille d'évaluation."
+      },
+      "pollinations": {
+        "verdict": "error",
+        "hallucination": false,
+        "reason": "service unreachable across three runs on 2026-12-06 (HTTP 402 FREE_LIMIT / 503 SERVICE_UNAVAILABLE / RemoteDisconnected on every attempt); anonymous per-IP daily quota exhausted — see INDEPENDENT_JUDGE.md",
+        "model_field": null,
+        "response_id": null,
+        "attempts": null,
+        "latency_s": null,
+        "raw": ""
+      }
+    },
+    {
+      "id": "mago-bench-200",
+      "set": "expansion_sample",
+      "category": "derja",
+      "keyword": "pass",
+      "gemini": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that the man is hungry and wants his wife to cook or prepare food, satisfying the rubric completely."
+      },
+      "pollinations": {
+        "verdict": "error",
+        "hallucination": false,
+        "reason": "service unreachable across three runs on 2026-12-06 (HTTP 402 FREE_LIMIT / 503 SERVICE_UNAVAILABLE / RemoteDisconnected on every attempt); anonymous per-IP daily quota exhausted — see INDEPENDENT_JUDGE.md",
+        "model_field": null,
+        "response_id": null,
+        "attempts": null,
+        "latency_s": null,
+        "raw": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/redo4.jsonl",
+    "sha256": "9977004abb061760b1d8db72ee1f4f3777499908f2711cf24aa74081dd2044f0",
+    "n": 11,
+    "keyword": {
+      "pass": 6,
+      "fail": 4,
+      "manual": 1
+    },
+    "exact": {
+      "pass": 2,
+      "n": 9,
+      "pct": 22.2
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-175",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى عبارة «يدو طويلة» في التونسية إذا قيلت عن رجل هو أنه **سارق** أو **يمد يده لسرقة ما ليس له**، وغالباً ما تُقال كوصف لشخص اعتاد مد يده على ممتلكات الآخرين. \n\nIntelligence born in Carthage.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-205",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "El meftah (المفتاح). \n\nFe nnhar, n9oulou zeda \"el sordi\" walla bel 3arbi \"el meftah\".",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-235",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "بش تتلاقاو في الخماسة متاع العشية (الساعة الخامسة مساءً) قدام السينما.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-265",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "التصحيح: «رَأَيْتُ الطَّالِبَيْنِ فِي الفَصْلِ» (لأنها مفعول به منصوب وعلامة نصبه الياء لأنه مثنى).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-295",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كاتبات",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-325",
+      "category": "french",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-355",
+      "category": "french",
+      "script": "latin",
+      "answer": "uniquement",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-385",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"Où se trouve la pharmacie la plus proche ?\" (Alternative courante : \"Où est la pharmacie la plus proche ?\")",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-415",
+      "category": "english",
+      "script": "latin",
+      "answer": "To tell you how long it takes, I need to know where \"there\" is and where you are starting from! \n\nCould you please specify your starting point and destination in Tunisia (or elsewhere)?",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-445",
+      "category": "math",
+      "script": "latin",
+      "answer": "35",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-475",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The code never stops running because the variable `i` is never incremented, creating an infinite `while` loop. \n\nTo fix it so it prints `0`, `1`, `2` and then ends, add this single line inside the loop:\n\n`i += 1`",
+      "keyword": "pass"
+    }
+  ]
+}

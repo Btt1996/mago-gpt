@@ -35,8 +35,13 @@ def build_provider(name):
         if not os.environ.get("GEMINI_API_KEY"):
             sys.path.insert(0, "/opt/muse/skills/custom-connector-setup/bin")
             from dynamic_credentials import dynamic_credential_entry
+            # Mission 4: MAGO_CONNECTOR rotates the credential source across
+            # Ahmed's registered AI Studio connectors when 429 windows bite
+            # (same pattern as benchmark/adversarial/run_adversarial.py).
+            # Default unchanged: custom.google-ai-studio.
+            conn = os.environ.get("MAGO_CONNECTOR", "custom.google-ai-studio")
             os.environ["GEMINI_API_KEY"] = dynamic_credential_entry(
-                "custom.google-ai-studio")["surrogate"]
+                conn)["surrogate"]
         from app.providers.gemini import GeminiProvider
         return GeminiProvider()
     raise SystemExit(f"unknown provider: {name}")

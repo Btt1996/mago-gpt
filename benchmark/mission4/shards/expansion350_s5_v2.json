@@ -1,0 +1,479 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/shard5.jsonl",
+    "sha256": "7dea2619083cfc20d3478c31a01190740ad753529891abfbdc094e34bf536282",
+    "n": 58,
+    "keyword": {
+      "pass": 45,
+      "fail": 6,
+      "manual": 7
+    },
+    "exact": {
+      "pass": 20,
+      "n": 45,
+      "pct": 44.4
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-156",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "يُقال بالدارجة التونسية مع الضمير «هو»:\n\n**يججي** (أو يجي)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-162",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "الساعة بالإنجليزية هي **\"It is half past eight\"** أو **\"It is eight-thirty\"** (تعني: الثامنة والنصف).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-168",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "\"J'ai envie de boire un café\" (أو \"Je veux boire un café\").",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-174",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «نفيق» هنا هو **نستيقظ** (أو أستيقظ). \n\nأصل الفعل بالتونسي هو «فاق - يفيق» (faaq - yfiig)، ويقابلها بالعربية الفصحى الفعل \"استيقظ\" أو \"أفاق من النوم\". والجملة تعني: \"أستيقظ كل يوم على الساعة السادسة صباحاً\".",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-180",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "I live in Béja.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-186",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أهلاً بك. جملة «عندو الحق» في الدارجة التونسية يمكن أن تحمل معنيين أساسيين حسب السياق:\n\n1. **المعنى الأول (الأصوب):** الصواب أو العدل (Il a raison)؛ أي أن رأيه أو موقفه صحيح ومحق.\n2. **المعنى الثاني (الملكية القانونية أو المادية):** امتلاك حق قانوني أو مادي (Il a un droit)؛ أي أن له الحق في شيء معين (مثل حق الامتياز، أو التعويض، أو المطالبة بشيء).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-192",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «هلba» (برشا ولا ياسر) معناها \"كثير\" بالفرنسية Beaucoup. في الجنوب الشرقي التونسي، كيف في تطاوين وبلاد الجريد وليبيا، يستعملوها ديما باش يعبروا على الكثافة ولا الكمية الكبيرة.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-198",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "خدمت",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-204",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Aks kelmet 'tawil' (طويل) bel derja houwa **9sir** (قصير).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-210",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Je vais au marché.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-216",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "تعني كلمة \"weekend\" (الويكاند) عند التونسيين عطلة نهاية الأسبوع، وتحديداً يومي السبت والأحد.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-222",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "\"I like to play football with my friends.\"",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-228",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "كلمة \"d'accord\" في هذه الجملة تعني \"موافق\" أو \"متفق معك\". وهي عبارة فرنسية تعني حرفياً \"على اتفاق\"، وتُستعمل كثيراً في الدارجة التونسية واللغات الدارجة المغاربية للتعبير عن القبول أو التأييد لرأي الشخص الآخر.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-234",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "المشكل متاعو باختصار هو أنّه متأخر عن موعده. \n\nالجملة التي قالها هي عبارة عن مزيج بين التونسية الدارجة والفرنسية (Code-switching)، وتتركب هكذا:\n- **«راني»**: وتعني \"أنا موجود\" أو \"أنا في حالة\".\n- **«en retard»**: تعني بالفرنسية متأخر.\n- **«على الـ rendez-vous»**: تعني الموعد.\n\nإذن، المعنى الكامل بـالدارجة التونسية: *\"أنا متأخر على الموعد\"* (راني معطّل على الميعاد).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-240",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "وَلَدَانِ",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-246",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "أحمر\n\nمُؤَنَّث كلمة «أَحْمَر» هو «حَمْرَاءُ» (حمراء).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-252",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كَانَ الطَّقْسُ بَارِداً.",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-258",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ضِدُّ كلمة «شُجَاع» هو **جَبَان** (جبان).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-264",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "عِلْم",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-270",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مُقابِل كلمة «شْنُوَّة» في الفصحى هو: **ماذا** أو **ما هذا** (أو **ما هي** بح حسب السياق)، وتُستخدم للسؤال عن غير العاقل.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-276",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "Al-baḥru hādin al-yawm (البحر هادئ اليوم).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-282",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "سيذهب صديقان مع خالد.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-288",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "لست متأكداً من وجود هذه الكلمة بهذا اللفظ («القرفند») في المعاجم العربية التراثية أو المعاصرة المعتمدة، ولا أملك معلومات موثوقة تؤكد معناها أو جمعها. يرجى التأكد من ضبط الكلمة أو إملائها، فقد تكون اسماً أعجمياً، أو دخيلاً، أو حديث النشأة لم يُسجّل في المصادر اللغوية التي أستند إليها.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-294",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "أهلاً بك. لكي أستطيع إجابتك بدقة، هلّا حدّدت لي الكلمة التي تقصدها؟",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-300",
+      "category": "french",
+      "script": "latin",
+      "answer": "jouais",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-306",
+      "category": "french",
+      "script": "latin",
+      "answer": "Je lui parle.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-312",
+      "category": "french",
+      "script": "latin",
+      "answer": "« Avoir le cœur sur la main » signifie être quelqu'un de très généreux, altruiste et prêt à tout donner ou à aider les autres sans compter. \n\nEn Tunisie, on pourrait dire de quelqu'un qu'il est *mawdhoua* (ou qu'il a un grand cœur / قلبو كبير).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-318",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le roman *Les Misérables* a été écrit par **Victor Hugo**.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-324",
+      "category": "french",
+      "script": "latin",
+      "answer": "Il lui reste **deux** pommes (2). \n\n(Elle en avait 3, elle en a donné 1, donc $3 - 1 = 2$).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-330",
+      "category": "french",
+      "script": "latin",
+      "answer": "HELLO",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-336",
+      "category": "french",
+      "script": "mixed",
+      "answer": "خبز سخون (Khobz سخون / Khobz s5oun)\n\nIn Modern Standard Arabic:\nالخبز حار (Al-khobzu haar) or الخبز دافئ (Al-khobzu dafi').",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-342",
+      "category": "french",
+      "script": "mixed",
+      "answer": "Il fait chaud aujourd'hui.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-348",
+      "category": "french",
+      "script": "latin",
+      "answer": "Non, ce proverbe n'existe pas sous cette forme dans la tradition francophone. \n\nLe proverbe traditionnel et universellement connu est : **« Le silence est d'or, mais la parole est d'argent »** (souvent formulé aussi comme « La parole est d'argent, mais le silence est d'or »). \n\nLa version avec le « diamant » est une invention ou une variante personnelle de ton ami, qui inverse et exagère la valeur des deux éléments pour encenser la parole plutôt que le silence !",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-354",
+      "category": "french",
+      "script": "latin",
+      "answer": "I don't know your sister's age, as I don't have access to your personal information.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-360",
+      "category": "english",
+      "script": "latin",
+      "answer": "Carbon dioxide (CO2).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-366",
+      "category": "english",
+      "script": "latin",
+      "answer": "At sea level, water boils at 100 degrees Celsius (°C).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-372",
+      "category": "english",
+      "script": "latin",
+      "answer": "taught",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-378",
+      "category": "english",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-384",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"Je voudrais un café, s'il vous plaît.\"",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-390",
+      "category": "english",
+      "script": "mixed",
+      "answer": "Le train arrive à huit heures.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-396",
+      "category": "english",
+      "script": "latin",
+      "answer": "Omar gives honey to his neighbours.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-402",
+      "category": "english",
+      "script": "latin",
+      "answer": "Mona is the shortest of the three. \n\nHere is the order from tallest to shortest:\n1. Sara\n2. Lina\n3. Mona",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-408",
+      "category": "english",
+      "script": "latin",
+      "answer": "Le blanc",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-414",
+      "category": "english",
+      "script": "latin",
+      "answer": "There is no play by William Shakespeare titled *The Merchant of Tunis*. Shakespeare wrote *The Merchant of Venice*, but he never wrote a play set in or named after Tunis (though Tunis is briefly mentioned in *The Tempest*). \n\nIf you are thinking of a different work or an adaptation, let me know and I will be happy to help!",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-420",
+      "category": "english",
+      "script": "latin",
+      "answer": "I don't have access to your personal information, travel plans, or private data, so I can't tell you who or how many people are coming with you on your trip. You'll need to check your itinerary, booking details, or travel companions directly!",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-426",
+      "category": "culture",
+      "script": "latin",
+      "answer": "Tunisian harissa was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in **2022**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-432",
+      "category": "culture",
+      "script": "latin",
+      "answer": "I am not sure about the \"Festival of the Purple Cedars\" held in Zaghouan. There is no historical festival by that name dating back to 1820 in Zaghouan. \n\nZaghouan is indeed famous for its rich history—such as the Roman Water Temple (*Temple des Eaux*) and its annual rose festival celebrating the local *Rosa damascena* (May Rose) and rose water production—as well as its stunning mountainous landscape, but the \"Festival of the Purple Cedars\" is not a real event.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-438",
+      "category": "math",
+      "script": "arabic",
+      "answer": "84",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-444",
+      "category": "math",
+      "script": "arabic",
+      "answer": "ثمن الهاتف بعد التخفيض هو **720 ديناراً**.\n\nطريقة الحساب:\n1. قيمة التخفيض = 800 × 10 ÷ 100 = 80 ديناراً.\n2. الثمن بعد التخفيض = 800 - 80 = 720 ديناراً.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-450",
+      "category": "math",
+      "script": "latin",
+      "answer": "Three quarters (3/4) of 48 is **36**. \n\nCalculation: $(48 \\div 4) \\times 3 = 12 \\times 3 = 36$.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-456",
+      "category": "math",
+      "script": "latin",
+      "answer": "There are 3,500 grams in 3.5 kilograms.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-462",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Hedha el code y affichi:\n\n`[20, 30, 40]`",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-468",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The Python list method that adds an element to the end of a list is `append()`. \n\nIt returns `None`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-474",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Ce code produit une erreur de type : **`TypeError: can only concatenate str (not \"int\") to str`**. \n\nEn Python, on ne peut pas additionner directement une chaîne de caractères (`str`) et un nombre entier (`int`).\n\nPour l'afficher et obtenir **8**, il faut convertir la chaîne `x` en entier avec `int()` :\n\n```python\nx = \"5\"\ny = 3\nprint(int(x) + y)\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-480",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Here is the Python function to calculate the factorial of a non-negative integer:\n\n```python\ndef factorial(n):\n    if n < 0:\n        raise ValueError(\"Input must be a non-negative integer.\")\n    if n == 0 or n == 1:\n        return 1\n    \n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n```\n\nAlternatively, you can also use Python's built-in `math` module:\n\n```python\nimport math\n\ndef factorial(n):\n    return math.factorial(n)\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-486",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```sql\nSELECT customer, SUM(total) AS total_spent\nFROM orders\nGROUP BY customer;\n```",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-492",
+      "category": "coding",
+      "script": "latin",
+      "answer": "`ls -a` (or `ls -la`)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-498",
+      "category": "coding",
+      "script": "latin",
+      "answer": "There is no function named `pandas.read_excel_sheets()`. Instead, you pass `None` to the `sheet_name` parameter in `pandas.read_excel()` to load all sheets at once into a dictionary of DataFrames.\n\nHere is how you do it:\n\n```python\nimport pandas as pd\n\n# Load all sheets into a dictionary where keys are sheet names and values are DataFrames\ndfs = pd.read_excel(\"your_file.xlsx\", sheet_name=None)\n\n# Access a specific sheet\ndf1 = dfs[\"Sheet1\"]\n```",
+      "keyword": "pass"
+    }
+  ]
+}

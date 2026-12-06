@@ -1,0 +1,93 @@
+{
+  "judge_provider": "freemodel.in (third-party reseller, UNVERIFIED)",
+  "primary_judge_model_label": "claude-haiku-5.5 — model labelled 'claude-haiku-5.5' by FreeModel, upstream identity not verified",
+  "crosscheck_judge_model_label": "deepseek-v4.1-flash-1017 — model labelled 'deepseek-v4.1-flash-1017' by FreeModel, upstream identity not verified",
+  "gemini_judge_source": "benchmark/mission4/expansion350_judge_sample.json (217 verdicts)",
+  "matrices": {
+    "freemodel_primary_vs_gemini": {
+      "a": "freemodel_primary",
+      "b": "gemini",
+      "n_overlap": 206,
+      "agree_pass": 188,
+      "agree_fail": 10,
+      "a_pass_b_fail": 4,
+      "a_fail_b_pass": 4,
+      "agreement_rate": 0.9612,
+      "disagreement_ids": [
+        "mago-bench-161",
+        "mago-bench-183",
+        "mago-bench-195",
+        "mago-bench-254",
+        "mago-bench-260",
+        "mago-bench-313",
+        "mago-bench-333",
+        "mago-bench-478"
+      ]
+    },
+    "freemodel_crosscheck_vs_freemodel_primary": {
+      "a": "freemodel_deepseek",
+      "b": "freemodel_primary",
+      "n_overlap": 0,
+      "agree_pass": 0,
+      "agree_fail": 0,
+      "a_pass_b_fail": 0,
+      "a_fail_b_pass": 0,
+      "agreement_rate": null,
+      "disagreement_ids": []
+    },
+    "freemodel_crosscheck_vs_gemini": {
+      "a": "freemodel_deepseek",
+      "b": "gemini",
+      "n_overlap": 0,
+      "agree_pass": 0,
+      "agree_fail": 0,
+      "a_pass_b_fail": 0,
+      "a_fail_b_pass": 0,
+      "agreement_rate": null,
+      "disagreement_ids": []
+    },
+    "freemodel_primary_vs_keyword": {
+      "a": "freemodel_primary",
+      "b": "keyword",
+      "n_overlap": 284,
+      "agree_pass": 237,
+      "agree_fail": 17,
+      "a_pass_b_fail": 25,
+      "a_fail_b_pass": 5,
+      "agreement_rate": 0.8944,
+      "disagreement_ids": [
+        "mago-bench-156",
+        "mago-bench-167",
+        "mago-bench-185",
+        "mago-bench-191",
+        "mago-bench-195",
+        "mago-bench-235",
+        "mago-bench-236",
+        "mago-bench-238",
+        "mago-bench-239",
+        "mago-bench-241",
+        "mago-bench-242",
+        "mago-bench-244",
+        "mago-bench-247",
+        "mago-bench-248",
+        "mago-bench-252",
+        "mago-bench-253",
+        "mago-bench-255",
+        "mago-bench-256",
+        "mago-bench-260",
+        "mago-bench-262",
+        "mago-bench-263",
+        "mago-bench-264",
+        "mago-bench-265",
+        "mago-bench-267",
+        "mago-bench-268",
+        "mago-bench-285",
+        "mago-bench-286",
+        "mago-bench-307",
+        "mago-bench-337",
+        "mago-bench-472"
+      ]
+    }
+  },
+  "human_review_count": 46
+}

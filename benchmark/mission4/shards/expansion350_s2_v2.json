@@ -1,0 +1,477 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/shard2.jsonl",
+    "sha256": "082168f41c24a423ca167eddd5170b1e10bef4cf6a4b1f196ef83e7928ee90b0",
+    "n": 58,
+    "keyword": {
+      "pass": 41,
+      "fail": 9,
+      "manual": 8
+    },
+    "exact": {
+      "pass": 16,
+      "n": 43,
+      "pct": 37.2
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-153",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى الفعل «روّح» (rouwah) في هذه الجملة هو **عاد إلى المنزل** أو **رَجَعَ للبيت**. \n\nوعبارة «روّحت للدار بكري» تعني: **رجعت إلى البيت مبكراً**. \n\nفي اللهجة التونسية، يُستخدم الفعل \"روّح\" للدلالة على العودة إلى الوطن أو البيت، غالباً في وقت متأخر من اليوم أو في نهاية اليوم، وغتبط ارتباطاً وثيقاً بوقت المساء (الرواح). وفي هذه الجملة تحديداً، أضيفَت كلمة \"بكري\" (بكرا / مبكراً) لتُبين أن العودة حدثت قبل الوقت المعتاد.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-159",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «هكّا» في جملة «أعملها هكّا» بالدارجة التونسية هو **«بهذه الطريقة»** أو **«هكذا»** (بالفصحى). \n\nوتعني الجملة كاميلة: **«افعلها هكذا»** أو **«اعملها بالطريقة هذي»**.\n\nIntelligence born in Carthage.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-165",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "بربي (Brabbi)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-171",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معناها «سيارة» (سيّارة). وهي الكلمة الأكثر استخدماً في الحياة اليومية في التونسية للدلالة على العربة الآلية ذات الأربع عجلات.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-177",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "بقالك زوز كعبات برتقال (2 كعبات).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-183",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "لا، هذا غير صحيح. في صفاقس، كيف ما في أغلب مناطق تونس، الناس يسلمو بقول «عسلامة» (Aslema) أو «السلام عليكم»، و«شلومو» ماهيش تحية مستعملة جملة في الكلام اليومي في صفاقس. \n\n«شلومو» (الشلمو) هي كلمة تحية باللغة السريانية أو الآرامية، وماتستعملش في التونسي العادي.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-189",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أنا مساعد ذكي ولا أملك القدرة على معرفة المعلومات الشخصية، مثل أعمار أفراد عائلتك.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-195",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "تعني كلمة «فلوس» بالدارجة التونسية **النقود** أو **المال** (argent بالفرنسية، money بالإنجليزية). \n\nوتُطلق الكلمة أيضاً بصفة خاصة على الصغار من الدجاج (أي الكتاكيت أو الصيصان)، وتُكتب بالدارجة: فلوس (Flous).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-201",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-207",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Kousksi\nLablabi",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-213",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "El situation heya enno el abed eli yhki m9ala9 w faze3, w y9ollek b srfet \"sket wela s'كت\" khater fama raddeyet felo9t, wela i9ollek \"raja3ha\" yaani bech yroddek wela bech ya3mel mochkla w iraj3lek el klem (wela el 3assa). B esokhta, fama tawtar w jaw mta3 3arak wela mochkla 9riba teflig.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-219",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "أنا ماغو (MAGO GPT)، مساعدك الذكي الذي وُلد في تونس من إرث العالم القبطاجي ماغو. \n\nأنا موجود معك هنا على الإنترنت، في السحاب (Cloud)، وبما أنني ذكاء اصطناعي فليس لدي منزل مادي أسكن فيه! لكنني دائماً هنا لمساعدتك والإجابة عن أسئلتك.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-225",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "أهلاً وسهلاً! أول حاجة تقولها بالدارجة باش ترحّب بضيف هي:\n\n\"مرحباً بك\" أو \"أهلاً وسهلاً\". \n\nوتنجم تقولو زادة: \"تفضل، دار دارك\".",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-231",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "« Je vais au travail en **car** (أو **métro** / **voiture**)، خاطر أسهل في الزحمة ويوصلني فيسع. »\n\nيعيشك إذا تحب نزيدو نوصلو في موضوع آخر!",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-237",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "جبال",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-243",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "تنام",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-249",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مفعول به منصوب، وعلامة نصبه الفتحة الظاهرة على آخره.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-255",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "الجملة بعد دخول «لَنْ»:\n«لَنْ يَنْجَحَ الكَسُولُ»\n\nعلامة إعراب الفعل «يَنْجَحَ» بعدها:\nالفتحة الظاهرة على آخره (لأنه فعل مضارع منصوب بـ «لَنْ»).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-261",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "الغيث هو المطر، وخاصة المطر الذي يأتي نافعاً في وقت الحاجة ليحيي الأرض ويجلب الخير.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-267",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "التصحيح: «كَانَ الجَوُّ جَمِيلًا».\n\nالسبب: خبر \"كان\" منصوب وعلامة نصبه الفتحة الظاهرة (وليس مرفوعاً).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-273",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "الكلمة الدارجة التونسية الأكثر شيوعاً التي تعني «سَيَّارَة» هي **كَرْتُومَة** (karrouma)، وتُستخدم أيضاً وبكثرة كلمة **كُورْبِيك** (kourbik) أو ببساطة الكلمة الفرنسية المستعملة يومياً **تُومُوبِيل** (toumobile).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-279",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "اشترى سامي خبزًا وجبنًا.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-285",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "نَعَمْ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-291",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "هذه مقولة غير صحيحة ومبنية على فرضية خاطئة؛ فلم يرد في كتب النحو المعتمدة نحويٌّ مشهور بهذا الاسم («أبو الفرندس الحلبي»)، والمثنى في النحو العربي يُرفع بالألف ويُنصب ويُجر بالياء المفتوحة ما قبلها المكسور ما بعدها (مثل: رأيتُ الطالبينِ)، لا بالألف في حالة النصب.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-297",
+      "category": "french",
+      "script": "latin",
+      "answer": "Tu peux.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-303",
+      "category": "french",
+      "script": "latin",
+      "answer": "La forme correcte est : **rouges**.\n\nDes fleurs **rouges**.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-309",
+      "category": "french",
+      "script": "latin",
+      "answer": "Brave",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-315",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le premier président de la République tunisienne a été **Habib Bourguiba** (حبيب بورقيبة), qui a exercé ses fonctions de 1957 à 1987.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-321",
+      "category": "french",
+      "script": "latin",
+      "answer": "La famille déjeune au parc.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-327",
+      "category": "french",
+      "script": "latin",
+      "answer": "Il te reste **9** œufs entiers (12 - 3 = 9). \n\n*Intelligence born in Carthage.*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-333",
+      "category": "french",
+      "script": "latin",
+      "answer": "The blue sea is vast.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-339",
+      "category": "french",
+      "script": "mixed",
+      "answer": "Elle parle trois langues.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-345",
+      "category": "french",
+      "script": "latin",
+      "answer": "En derja tunisienne, on dit **فلوس** (flous). \n\nExemple courant : \n« ما عنديش فلوس كافية باش نشري كرهبة جديدة » (Ma andich flous kafya bech nechri karhba jdida) — *Je n'ai pas assez d'argent pour acheter une nouvelle voiture.*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-351",
+      "category": "french",
+      "script": "latin",
+      "answer": "In this sentence, it is **impossible to know for sure** whether Karim or Sofiane won, because the pronoun \"il\" is ambiguous. \n\nHere is the explanation:\n\n* **If \"il\" refers to Karim:** Karim told Sofiane, *\"I have won\"* (reported in indirect speech as: Karim said to Sofiane that *he* [Karim] had won). In this case, **Karim** won.\n* **If \"il\" refers to Sofiane:** Karim is telling Sofiane about Sofiane's own victory (e.g., reminding him or confirming it). In this case, **Sofiane** won.\n\nIn French grammar, as in English, indirect speech with third-person pronouns often creates this kind of ambiguity (*ambiguïté référentielle*) unless the context makes it clear.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-357",
+      "category": "english",
+      "script": "latin",
+      "answer": "Au (aurum)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-363",
+      "category": "english",
+      "script": "latin",
+      "answer": "The Second World War ended in 1945.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-369",
+      "category": "english",
+      "script": "latin",
+      "answer": "The Great Wall (The Great Wall of China) is located in China.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-375",
+      "category": "english",
+      "script": "latin",
+      "answer": "The opposite of 'generous' is **stingy** (or **mean**, **tightfisted**, **miserly**).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-381",
+      "category": "english",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-387",
+      "category": "english",
+      "script": "mixed",
+      "answer": "أخي يعمل في مستشفى.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-393",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"Where do you live?\"",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-399",
+      "category": "english",
+      "script": "latin",
+      "answer": "Carrot does not belong. \n\n**Why:** A carrot is a root vegetable, whereas the others (apple, banana, grape) are fruits.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-405",
+      "category": "english",
+      "script": "latin",
+      "answer": "Rome",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-411",
+      "category": "english",
+      "script": "latin",
+      "answer": "I am not sure about the word \"flimbarge.\" It is not a standard English culinary term, and no such cooking tool, ingredient, or technique exists in standard gastronomy or Tunisian cuisine. \n\nCould you perhaps mean *flambé* (cooking with alcohol ignited to create a flame) or *flange*? If you meant something else, let me know and I will gladly help!",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-417",
+      "category": "english",
+      "script": "latin",
+      "answer": "That depends entirely on where \"here\" is! \n\nSince I don't know your current location, I can't tell you the distance. Let me know where you are and where you're trying to go (for example, getting around Tunis, travelling between Tunisian cities, or somewhere else), and I'll be happy to help you with the distance and directions.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-423",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Le lac Ichkeul est un lac peu profond et une zone humide d'importance internationale, classé réserve de biosphère et site du patrimoine mondial de l'UNESCO. C'est un parc national (Parc national de l'Ichkeul) célèbre pour accueillir d'immenses populations d'oiseaux d'eau migrateurs en hiver. Sa salinité varie considérablement selon les saisons.\n\nIl se trouve dans le gouvernorat de Bizerte, près de la ville de **Bizerte** (et également non loin de Mateur).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-429",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "Tunisia's Republic Day is celebrated on **25 July** every year (Eid Al Joumhouria / عيد الجمهورية). \n\nIt commemorates the historic vote on 25 July 1957 by the National Constituent Assembly, which officially abolished the monarchy of the Bey and proclaimed Tunisia a republic, with Habib Bourguiba as its first president.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-435",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "عاصمة ولاية القصرين هي مدينة **القصرين**.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-441",
+      "category": "logic",
+      "script": "latin",
+      "answer": "Yes. Since all cats are mammals and all mammals are animals, every cat is logically an animal.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-447",
+      "category": "logic",
+      "script": "latin",
+      "answer": "Lina finished first, and Sami finished last. \n\n*(Intelligence born in Carthage)*",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-453",
+      "category": "math",
+      "script": "latin",
+      "answer": "On vous rend **53 dinars** (100 - 47 = 53).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-459",
+      "category": "math",
+      "script": "latin",
+      "answer": "The average (mean) is 18. \n\nHere is the calculation: $(12 + 18 + 24) \\div 3 = 54 \\div 3 = 18$.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-465",
+      "category": "coding",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-471",
+      "category": "coding",
+      "script": "latin",
+      "answer": "En Python, l'expression `len({1, 2, 2, 3, 3, 3})` renvoie **`3`**.\n\n**Pourquoi ?**\n1. **Création d'un ensemble (set) :** Les accolades `{}` sans paires clé-valeur définissent un ensemble (`set`).\n2. **Unicité des éléments :** Par définition en mathématiques et en programmation, un ensemble ne contient pas de doublons. Les éléments en double sont automatiquement supprimés. L'expression `{1, 2, 2, 3, 3, 3}` est donc évaluée à `{1, 2, 3}`.\n3. **Fonction `len()` :** Cette fonction compte le nombre d'éléments présents dans la structure. Comme l'ensemble nettoyé comporte 3 éléments, la longueur renvoyée est 3.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-477",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```python\ndef is_even(n: int) -> bool:\n    return n % 2 == 0\n```",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-483",
+      "category": "coding",
+      "script": "arabic",
+      "answer": "إليك الدالة المطلوبة في لغة بايثون (Python) بعد التعديل:\n\n```python\ndef greet(name):\n    if not name:\n        return \"أهلا بالزائر\"\n    return \"أهلا \" + name\n```",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-489",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The main difference is that **GET** is used to **retrieve** data, while **POST** is used to **send/submit** data to be processed (such as creating or updating a resource).\n\nHere are the key technical differences:\n\n1. **Data Placement:** \n   * **GET:** Data is sent as part of the URL (query string).\n   * **POST:** Data is sent in the request body, hidden from the URL.\n\n2. **Security & Sensitivity:**\n   * **GET:** Less secure for sensitive data (like passwords) because parameters remain in browser history, server logs, and URLs.\n   * **POST:** More secure for sensitive data because parameters are not saved in the URL history.\n\n3. **Idempotency:**\n   * **GET:** Idempotent (making the same request multiple times produces the exact same result without changing server state).\n   * **POST:** Not idempotent (making the same request multiple times can cause multiple creations or changes, like submitting an order twice).\n\n4. **Data Length Limits:**\n   * **GET:** Has size limitations because browsers and servers limit URL lengths.\n   * **POST:** Can handle large amounts of data, including files, because the body has no practical size limit.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-495",
+      "category": "coding",
+      "script": "latin",
+      "answer": "We split a dataset into a training set and a test set primarily to **evaluate how well the model generalizes to unseen data**, rather than just how well it memorizes the data it was trained on. \n\nHere is why this matters:\n\n1. **Measuring True Performance:** The training set is used by the algorithm to learn patterns and relationships. The test set acts as completely new, unseen data to simulate how the model will perform in the real world.\n2. **Detecting Overfitting:** If a model performs great on the training data but poorly on the test data, it is \"overfitting.\" This means it learned the specific noise and details of the training set rather than the underlying general rules.\n3. **Unbiased Evaluation:** Evaluating a model on the same data it was trained on would give an overly optimistic and unrealistic measure of its accuracy.",
+      "keyword": "pass"
+    }
+  ]
+}

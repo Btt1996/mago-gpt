@@ -1,0 +1,483 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/shard1.jsonl",
+    "sha256": "ad74839d64dc3d09ef5c1cd3dd88acc7b5b22ed0e0fa79a4e3bf94dbc95f3af7",
+    "n": 59,
+    "keyword": {
+      "pass": 44,
+      "fail": 4,
+      "manual": 11
+    },
+    "exact": {
+      "pass": 18,
+      "n": 42,
+      "pct": 42.9
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-152",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «سخون» في جملة «الطقس سخون اليوم» هو **حار** أو **دافئ جداً**، وتُستخدم بوصفها صفة لتدل على ارتفاع درجات الحرارة (ساخن).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-158",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معناها «لأنّ» (parce que بالفرنسية). الجملة تعني: «لم أجد/آتِ لأنني كنت مريضاً». \n\nو«على خاطر» (aala khater) هي عبارة شائعة جداً في الدارجة التونسية تفيد التعليل وربط السبب بالمسبب.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-164",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كي حد يقولّك «يعيشك»، تنجم تردّ عليه بعدة طرق بالدارجة التونسية، وأكثرها استعلاماً:\n\n1. **يعيشك** (أو **يعيشك إنت**) - والي هي الرد الأبسط والأكثر شيوعاً.\n2. **برحمة والديك**\n3. **عيشني وعيشك**\n4. **العفو** (أو **بلا مزيّة**)\n5. **إن شاء الله ديما حيّة / حيّ**",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-170",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "«It's hot today» أو «It's very hot today».",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-176",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-182",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أهلاً بك! أنا ماجو (MAGO GPT)، مساعدك الذكي المستوحى من العالِم القُرطاجي ماجو.\n\nيُعدّ هذا المثل الشعبي التونسي «السمك يعلّم ولدو العوم في الشتاء» ضرباً من السخرية والتهكم، ويُقصد به **استحالة تعلّم الأمور في غير أوقاتها المناسبة**، أو محاولة تعليم شخصٍ مهارةً هو أصلًا بارع فيها بالطبع بالفطرة.\n\n**تفصيل المعنى:**\n1. **السمكة (أو السمك):** كائن حي وُجد بطبيعته في الماء ومولود وفيراً بخاصية السباحة، فلا يحتاج إلى تعليم العوم أصلاً.\n2. **فصل الشتاء:** هو أقسى وأبرد أوقات السنة بالنسبة للسباحة في البحر أو الأنهار في تونس، وهو وقت غير مناسب بتاتاً للتعليم أو التدريب على السباحة نظراً لبرودة المياه الشديدة.\n\nوعليه، يُضرب هذا المثل لكل من يقوم بفعلٍ عبثي أو متأخر، أو يحاول إعطاء نصائح لخبير في ميدانه في توقيت غير مناسب.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-188",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "شباك (Choubek) ولاّ طاقية (Taqia). الكلمة الأكثر استيعاباً واستعمالاً في الحياة اليومية هي **شباك**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-194",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى «عام الجاي» هو «السنة القادمة» أو «العام المقبل». \n\nوفي جملة «باش نسافر عام الجاي»، المعنى هو: «سأسافر العام القادم» أو «سأقيم رحلة السنة القادمة».",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-200",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "يحب الرجل أن تطبخ له زوجته شيئاً يأكله لأنه جائع (\"راني جيعان، طيّبنا حاجة\" تعني بالعامية التونسية: \"أنا جائع، اطبخ لنا شيئاً\").",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-206",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "أصفر",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-212",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Yab9alek 6 dinars w nos (6.500).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-218",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "1. علّوش\n2. ڤطّوس\n3. كلب",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-224",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "يرجعولك 26 دينار.\n\nالحساب:\n- سعر الكتاب الواحد: 12 دينار\n- سعر الكتابين: 12 × 2 = 24 دينار\n- الباقي: 50 - 24 = 26 دينار",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-230",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "A7sen haja fi el weekend heya ennik tadhrob ra7tek w tansa stress mte3 el jem3a (la semaine). Famma chكون يفضل يمشي للبحر ويشم الهواء، وفamma شكون يحب يعدي النهار كامل قاعد في قهوة عربي ولا قعدة مع العائلة والأصحاب. \n\nMen ghayr ma nsuwo el 9ayla wel makla el benna, kif ma couscous bel 3allouch nhar el o7d. Kol wahed w kifach y(e)rja3lo el 3a9el mte3ou!\n\nW enti, chneya a7sen *haja* (حاجة) تعملها fi el weekend mte3ek?",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-236",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "قَمَارِع (أو أقمار).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-242",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "لَعِبُوا",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-248",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مُبْتَدَأٌ مَرْفُوعٌ، وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ الظَّاهِرَةُ عَلَى آخِرِهِ.",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-254",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "تعمل «ليس» عمل «كان»، فتدخل على الجملة الاسمية، فترفع المبتدأ ويُسمى اسمها، وتصبِح الخبر ويُسمى خبرها. \n\nمثال: «ليس الجوُّ بارداً».",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-260",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "حَسَن، بَحِيّ، جَذَّاب، بَلِيج.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-266",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "التصحيح: «المُهَنْدِسُونَ مُجْتَهِدُونَ» (أو: «المُهَنْدِسَاتُ مُجْتَهِدَاتٌ»).\n\n*التوضيح:* الجملة الأصلية فيها خطأ في المطابقة من حيث التذكير والتأنيث؛ فكلمة «المهندسون» جمع مذكر سالم، ويجب أن يخبر عنها بجمع مذكر سالم مثل «مجتهدون»، أو تُحَوَّل الجملة إلى المؤنث لتصبح «المهندسات مجتهدات».",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-272",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كم ثمن هذا الكتاب؟ (أو: بكم هذا الكتاب؟)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-278",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "La bibliothèque ouvre ses portes à neuf heures.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-284",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "سَافَرَ الرَّجُلُ بَعِيداً.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-290",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ليس صحيحاً؛ فليس كل جمع في العربية جمع تكسير، بل توجد أنواع أخرى للجمع مثل:\n\n1. **جمع المذكر السالم** (مثل: مُهَنْدِسُونَ / مُهَنْدِسِينَ).\n2. **جمع المؤنث السالم** (مثل: مُهَنْدِسَاتٌ).\n\nفجمع التكسير هو نوع واحد فقط من هذه الأنواع، وهو ما تغيرت فيه بنية المفرد عند الجمع (مثل: رَجُل ورِجَال).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-296",
+      "category": "french",
+      "script": "latin",
+      "answer": "Ils finissent.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-302",
+      "category": "french",
+      "script": "latin",
+      "answer": "Je veux que vous **soyez** à l'heure.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-308",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le pluriel du mot « œil » est **yeux**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-314",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le drapeau de la Tunisie est rouge et blanc. Il est composé d'un fond rouge avec, en son centre, un cercle blanc qui contient une étoile rouge à cinq branches entourant un croissant rouge.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-320",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le chat d'Omar est blanc.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-326",
+      "category": "french",
+      "script": "latin",
+      "answer": "Nous serons lundi.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-332",
+      "category": "french",
+      "script": "latin",
+      "answer": "Oui",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-338",
+      "category": "french",
+      "script": "mixed",
+      "answer": "Les enfants jouent dans le jardin.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-344",
+      "category": "french",
+      "script": "latin",
+      "answer": "L'expression derja **« kif-kif »** (كيف كيف) signifie **« pareil »**, **« c'est la même chose »** ou **« kif-kif »** en français familier. \n\nOn l'utilise pour dire qu'il n'y a pas de différence entre deux options ou deux situations.\n\n*Exemple :*\n* « Na5ou l-kar walla l-qitar? — Kif-kif, e-zouziyouselou fi nafs el-waqt. » \n* *(Prendre le bus ou le train ? — C'est pareil, les deux arrivent en même temps.)*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-350",
+      "category": "french",
+      "script": "latin",
+      "answer": "La phrase « Il a vu l'homme avec les jumelles » est ambiguë en raison d'un problème de syntaxe (un attachement prépositionnel ambigu) : le groupe « avec les jumelles » peut se rattacher soit au verbe, soit au nom.\n\nVoici les deux interprétations possibles :\n\n1. **L'instrument de vision (le sujet utilise les jumelles) :**\n   * **Sens :** Il a regardé l'homme en utilisant des jumelles pour mieux le voir.\n   * **Structure :** [Il a vu l'homme] [avec les jumelles]. Le groupe prépositionnel est un complot circonstanciel de moyen.\n\n2. **L'attribut de l'homme (c'est l'homme qui possède ou porte les jumelles) :**\n   * **Sens :** Il a vu un homme qui était muni de jumelles.\n   * **Structure :** Il a vu [l'homme avec les jumelles]. Le groupe prépositionnel est un complot du nom « l'homme ».\n\n*(Intelligence born in Carthage)*",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-356",
+      "category": "english",
+      "script": "latin",
+      "answer": "Mars",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-362",
+      "category": "english",
+      "script": "latin",
+      "answer": "Mount Everest.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-368",
+      "category": "english",
+      "script": "latin",
+      "answer": "The largest mammal in the world is the blue whale (*Balaenoptera musculus*).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-374",
+      "category": "english",
+      "script": "latin",
+      "answer": "antique\n\n(Intelligence born in Carthage)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-380",
+      "category": "english",
+      "script": "latin",
+      "answer": "Quick (or brown).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-386",
+      "category": "english",
+      "script": "mixed",
+      "answer": "الطلاب يدرسون في المكتبة.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-392",
+      "category": "english",
+      "script": "mixed",
+      "answer": "Merci pour votre aide.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-398",
+      "category": "english",
+      "script": "latin",
+      "answer": "Karim missed the train because he left his passport at home, and by the time he went back to get it and returned to the station, the train had already left.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-404",
+      "category": "english",
+      "script": "latin",
+      "answer": "The shop is closed today.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-410",
+      "category": "english",
+      "script": "latin",
+      "answer": "RED",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-416",
+      "category": "english",
+      "script": "mixed",
+      "answer": "banque",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-422",
+      "category": "geography",
+      "script": "latin",
+      "answer": "The amphitheatre of El Jem is one of the largest and best-preserved Roman amphitheatres in the world, located in the town of El Jem (ancient *Thysdrus*) in the Mahdia governorate of Tunisia. It was built around 238 AD.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-428",
+      "category": "culture",
+      "script": "latin",
+      "answer": "Le drapeau tunisien est composé d'un fond rouge avec, en son centre, un cercle blanc qui contient une étoile rouge à cinq branches entourant un croissant rouge. \n\nVoici les détails :\n* **Les couleurs :** Le rouge et le blanc.\n* **Le symbole central :** Un cercle blanc abritant un croissant et une étoile, qui sont des symboles traditionnels de l'islam et qui rappellent également le drapeau ottoman.\n\n*Intelligence born in Carthage.*",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-434",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "1. Independence Day - March 20\n2. Republic Day - July 25",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-440",
+      "category": "logic",
+      "script": "latin",
+      "answer": "19",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-446",
+      "category": "math",
+      "script": "latin",
+      "answer": "44",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-452",
+      "category": "math",
+      "script": "latin",
+      "answer": "Mazelou 37 brik (37 briks). \n\n120 - (45 + 38) = 120 - 83 = 37.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-458",
+      "category": "math",
+      "script": "arabic",
+      "answer": "تخلّص 12 دينار (أكثر شوية تفصيل: 3 دنانير × 4 كيلو = 12 دينار).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-464",
+      "category": "coding",
+      "script": "latin",
+      "answer": "After the second line (`x += 3`), the value of `x` is **8**.\n\nThe last line prints **16**. \n\nHere is the step-by-step trace:\n1. `x = 5` sets `x` to 5.\n2. `x += 3` adds 3 to `x`, making it `5 + 3 = 8`.\n3. `x *= 2` multiplies `x` by 2, making it `8 * 2 = 16`.\n4. `print(x)` outputs `16`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-470",
+      "category": "coding",
+      "script": "latin",
+      "answer": "No, you cannot change an element of a tuple after it has been created because tuples are immutable in Python. Attempting to do so (for example, `my_tuple[0] = 5`) will raise a `TypeError`.\n\nRegarding their literal syntax:\n* **Tuple:** Created using parentheses `()` (e.g., `(1, 2, 3)`), or simply comma-separated values. (Note: A single-element tuple requires a trailing comma, like `(1,)`).\n* **List:** Created using square brackets `[]` (e.g., `[1, 2, 3]`).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-476",
+      "category": "coding",
+      "script": "arabic",
+      "answer": "نوع الخطأ هو خطأ في البناء النحوي أو اللغوي (Syntax Error)، وتحديداً استخدام معامل الإسناد (المفرد `=`) بدلاً من معامل المقارنة (المزدوج `==`) داخل جملة الشرط.\n\nالتصحيح:\nيجب استبدال `=` بـ `==` ليصبح الكود هكذا:\n\n```python\nage = 20\nif age == 18:\n    print(\"adult\")\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-482",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Here is the Python function that doubles every number in a list and returns a new list:\n\n```python\ndef double_list(numbers):\n    return [n * 2 for n in numbers]\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-488",
+      "category": "coding",
+      "script": "latin",
+      "answer": "El status code 404 y'ani el page mouch mawjouda (Not Found). W howa yentami lel classe 4xx (Client Error), eli t'abar 3al ghalat mel côté mta3 el client wala el utilisateur (kif yetktab lien ghalat mthalan).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-494",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The `print` statement runs **$n^2$** times, and the time complexity is **$O(n^2)$** (quadratic time). \n\n### Explanation:\n* **Number of runs:** The outer loop runs $n$ times. For each iteration of the outer loop, the inner loop runs $n$ times. Therefore, the total number of executions is $n \\times n = n^2$.\n* **Time complexity:** Because the number of operations grows quadratically with the size of $n$, the time complexity is $O(n^2)$.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-500",
+      "category": "coding",
+      "script": "latin",
+      "answer": "To make a slow Python program faster, focus on these key strategies, ranked from highest impact to lowest:\n\n1. **Improve Algorithmic Efficiency:** \n   * Check your data structures. Using a `set` or `dict` for lookups is $O(1)$ instead of $O(n)$ for a list.\n   * Avoid nested loops (`O(n^2)`) where possible.\n\n2. **Leverage Vectorization (NumPy / Pandas):**\n   * Replace explicit `for` loops over large numeric datasets with vectorized operations in NumPy or Pandas, which run in optimized C code.\n\n3. **Use Built-in Functions and Libraries:**\n   * Python's built-in functions (like `sum()`, `min()`, `max()`, and methods like `.join()`) are implemented in C and are much faster than writing custom loops.\n\n4. **Profile Your Code:**\n   * Don't guess where the bottleneck is. Use profiling tools like `cProfile` or the `timeit` module to find out which specific lines are taking the most time.\n\n5. **Just-In-Time (JIT) Compilation (Numba):**\n   * If you have heavy numerical loops that cannot be easily vectorized, use the `numba` library to compile Python functions to machine code on the fly using `@jit`.\n\n6. **Concurrency and Parallelism:**\n   * For I/O-bound tasks (like downloading web pages or reading files), use `asyncio` or `threading`.\n   * For CPU-bound tasks, use the `multiprocessing` module to bypass Python's Global Interpreter Lock (GIL).\n\nIf you share a snippet of your code or describe what it does, I can give you specific optimization tips!",
+      "keyword": "manual"
+    }
+  ]
+}

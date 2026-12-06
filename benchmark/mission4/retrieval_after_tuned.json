@@ -1,0 +1,1147 @@
+{
+ "summary": {
+  "kb_file": "/home/hatch/workspace/mago-gpt/corpus/knowledge_base.jsonl",
+  "kb_records": 625,
+  "k": 2,
+  "threshold_min_score": 5.0,
+  "relevant_queries": 48,
+  "irrelevant_queries": 16,
+  "precision_at_k": 0.642,
+  "recall_at_k_success": 0.9375,
+  "false_injection_rate": 0.25,
+  "false_injected_queries": 4
+ },
+ "per_query": [
+  {
+   "id": "rq-01",
+   "type": "relevant",
+   "lang": "en",
+   "query": "How high is Djebel Chambi, and which governorate is it in?",
+   "expected_ids": [
+    "kb-089",
+    "kb-041"
+   ],
+   "retrieved_ids": [
+    "kb-089",
+    "kb-041"
+   ],
+   "scores": [
+    11.0,
+    9.0
+   ],
+   "hits": [
+    "kb-089",
+    "kb-041"
+   ]
+  },
+  {
+   "id": "rq-02",
+   "type": "relevant",
+   "lang": "fr",
+   "query": "Quelle région du nord-ouest est couverte de forêts de chênes-lièges, la Kroumirie ?",
+   "expected_ids": [
+    "kb-097",
+    "kb-033",
+    "kb-134"
+   ],
+   "retrieved_ids": [
+    "kb-097"
+   ],
+   "scores": [
+    5.0
+   ],
+   "hits": [
+    "kb-097"
+   ]
+  },
+  {
+   "id": "rq-03",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Which town is famous for troglodyte houses dug into pits in the ground?",
+   "expected_ids": [
+    "kb-074"
+   ],
+   "retrieved_ids": [
+    "kb-074",
+    "kb-061"
+   ],
+   "scores": [
+    10.0,
+    7.0
+   ],
+   "hits": [
+    "kb-074"
+   ]
+  },
+  {
+   "id": "rq-04",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What is Lake Ichkeul known for when it comes to wintering birds?",
+   "expected_ids": [
+    "kb-109",
+    "kb-133"
+   ],
+   "retrieved_ids": [
+    "kb-109",
+    "kb-133"
+   ],
+   "scores": [
+    14.0,
+    10.0
+   ],
+   "hits": [
+    "kb-109",
+    "kb-133"
+   ]
+  },
+  {
+   "id": "rq-05",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Which governorate contains Tabarka and the forests of the far north-west?",
+   "expected_ids": [
+    "kb-033"
+   ],
+   "retrieved_ids": [
+    "kb-033",
+    "kb-056"
+   ],
+   "scores": [
+    15.0,
+    11.0
+   ],
+   "hits": [
+    "kb-033"
+   ]
+  },
+  {
+   "id": "rq-06",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Which is the largest governorate by area, down in the far south?",
+   "expected_ids": [
+    "kb-045"
+   ],
+   "retrieved_ids": [
+    "kb-045",
+    "kb-131"
+   ],
+   "scores": [
+    14.0,
+    7.0
+   ],
+   "hits": [
+    "kb-045"
+   ]
+  },
+  {
+   "id": "rq-07",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What makes the tides in the Gulf of Gabès unusual for the Mediterranean?",
+   "expected_ids": [
+    "kb-103"
+   ],
+   "retrieved_ids": [
+    "kb-103",
+    "kb-043"
+   ],
+   "scores": [
+    11.0,
+    7.0
+   ],
+   "hits": [
+    "kb-103"
+   ]
+  },
+  {
+   "id": "rq-08",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Where is the Sidi Salem dam, and on which river was it built?",
+   "expected_ids": [
+    "kb-137"
+   ],
+   "retrieved_ids": [
+    "kb-137",
+    "kb-042"
+   ],
+   "scores": [
+    10.0,
+    7.0
+   ],
+   "hits": [
+    "kb-137"
+   ]
+  },
+  {
+   "id": "rq-09",
+   "type": "relevant",
+   "lang": "en",
+   "query": "On which island would I visit the El Ghriba synagogue?",
+   "expected_ids": [
+    "kb-071",
+    "kb-069",
+    "kb-239",
+    "kb-007"
+   ],
+   "retrieved_ids": [
+    "kb-071",
+    "kb-239"
+   ],
+   "scores": [
+    13.0,
+    7.0
+   ],
+   "hits": [
+    "kb-071",
+    "kb-239"
+   ]
+  },
+  {
+   "id": "rq-10",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Tell me about the Roman amphitheatre at El Jem — how old is it?",
+   "expected_ids": [
+    "kb-066"
+   ],
+   "retrieved_ids": [
+    "kb-066",
+    "kb-038"
+   ],
+   "scores": [
+    16.0,
+    9.0
+   ],
+   "hits": [
+    "kb-066"
+   ]
+  },
+  {
+   "id": "rq-11",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Why is Dougga considered such an important ancient town?",
+   "expected_ids": [
+    "kb-087",
+    "kb-185"
+   ],
+   "retrieved_ids": [
+    "kb-087",
+    "kb-185"
+   ],
+   "scores": [
+    10.0,
+    8.0
+   ],
+   "hits": [
+    "kb-087",
+    "kb-185"
+   ]
+  },
+  {
+   "id": "rq-12",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What are Deglet Nour dates and where in the south-west are they grown?",
+   "expected_ids": [
+    "kb-142",
+    "kb-b226",
+    "kb-047",
+    "kb-048"
+   ],
+   "retrieved_ids": [
+    "kb-b226",
+    "kb-047"
+   ],
+   "scores": [
+    13.0,
+    12.0
+   ],
+   "hits": [
+    "kb-b226",
+    "kb-047"
+   ]
+  },
+  {
+   "id": "rq-13",
+   "type": "relevant",
+   "lang": "ar",
+   "query": "شنوة تشتهر بيه ولاية قابس على ساحل الجنوب الشرقي؟",
+   "expected_ids": [
+    "kb-043",
+    "kb-008"
+   ],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "rq-14",
+   "type": "relevant",
+   "lang": "fr",
+   "query": "Quel fleuve est le plus long du pays, la Medjerda ?",
+   "expected_ids": [
+    "kb-010"
+   ],
+   "retrieved_ids": [
+    "kb-010"
+   ],
+   "scores": [
+    5.0
+   ],
+   "hits": [
+    "kb-010"
+   ]
+  },
+  {
+   "id": "rq-15",
+   "type": "relevant",
+   "lang": "en",
+   "query": "When was Carthage founded, and who is said to have founded it?",
+   "expected_ids": [
+    "kb-166",
+    "kb-014"
+   ],
+   "retrieved_ids": [
+    "kb-148",
+    "kb-166"
+   ],
+   "scores": [
+    7.0,
+    7.0
+   ],
+   "hits": [
+    "kb-166"
+   ]
+  },
+  {
+   "id": "rq-16",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What happened at the Battle of Zama in 202 BC?",
+   "expected_ids": [
+    "kb-178"
+   ],
+   "retrieved_ids": [
+    "kb-178",
+    "kb-176"
+   ],
+   "scores": [
+    12.0,
+    5.0
+   ],
+   "hits": [
+    "kb-178"
+   ]
+  },
+  {
+   "id": "rq-17",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Who was Ibn Khaldun, and in which city was he born?",
+   "expected_ids": [
+    "kb-204"
+   ],
+   "retrieved_ids": [
+    "kb-204",
+    "kb-192"
+   ],
+   "scores": [
+    14.0,
+    5.0
+   ],
+   "hits": [
+    "kb-204"
+   ]
+  },
+  {
+   "id": "rq-18",
+   "type": "relevant",
+   "lang": "en",
+   "query": "When did the country become a republic, and who became its first president?",
+   "expected_ids": [
+    "kb-216",
+    "kb-013",
+    "kb-265"
+   ],
+   "retrieved_ids": [
+    "kb-216",
+    "kb-232"
+   ],
+   "scores": [
+    11.0,
+    9.0
+   ],
+   "hits": [
+    "kb-216"
+   ]
+  },
+  {
+   "id": "rq-19",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What did the Code of Personal Status of 1956 change for women?",
+   "expected_ids": [
+    "kb-217",
+    "kb-269"
+   ],
+   "retrieved_ids": [
+    "kb-217",
+    "kb-269"
+   ],
+   "scores": [
+    21.0,
+    13.0
+   ],
+   "hits": [
+    "kb-217",
+    "kb-269"
+   ]
+  },
+  {
+   "id": "rq-20",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Why is Mohamed Bouazizi remembered, and where did his protest happen?",
+   "expected_ids": [
+    "kb-222"
+   ],
+   "retrieved_ids": [
+    "kb-222"
+   ],
+   "scores": [
+    7.0
+   ],
+   "hits": [
+    "kb-222"
+   ]
+  },
+  {
+   "id": "rq-21",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What does STEG do for households across the country?",
+   "expected_ids": [
+    "kb-286"
+   ],
+   "retrieved_ids": [
+    "kb-286"
+   ],
+   "scores": [
+    6.0
+   ],
+   "hits": [
+    "kb-286"
+   ]
+  },
+  {
+   "id": "rq-22",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Which company is in charge of drinking water supply, SONEDE or someone else?",
+   "expected_ids": [
+    "kb-287"
+   ],
+   "retrieved_ids": [
+    "kb-287"
+   ],
+   "scores": [
+    13.0
+   ],
+   "hits": [
+    "kb-287"
+   ]
+  },
+  {
+   "id": "rq-23",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What is the ISIE responsible for organising?",
+   "expected_ids": [
+    "kb-283"
+   ],
+   "retrieved_ids": [
+    "kb-283"
+   ],
+   "scores": [
+    5.0
+   ],
+   "hits": [
+    "kb-283"
+   ]
+  },
+  {
+   "id": "rq-24",
+   "type": "relevant",
+   "lang": "en",
+   "query": "How many millimes are there in one dinar?",
+   "expected_ids": [
+    "kb-256",
+    "kb-308",
+    "kb-012"
+   ],
+   "retrieved_ids": [
+    "kb-256",
+    "kb-257"
+   ],
+   "scores": [
+    9.0,
+    7.0
+   ],
+   "hits": [
+    "kb-256"
+   ]
+  },
+  {
+   "id": "rq-25",
+   "type": "relevant",
+   "lang": "en",
+   "query": "If I need the police in an emergency, which number do I call?",
+   "expected_ids": [
+    "kb-275"
+   ],
+   "retrieved_ids": [
+    "kb-275"
+   ],
+   "scores": [
+    8.0
+   ],
+   "hits": [
+    "kb-275"
+   ]
+  },
+  {
+   "id": "rq-26",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What is the international calling code for the country, the +216 one?",
+   "expected_ids": [
+    "kb-271"
+   ],
+   "retrieved_ids": [
+    "kb-271",
+    "kb-272"
+   ],
+   "scores": [
+    14.0,
+    6.0
+   ],
+   "hits": [
+    "kb-271"
+   ]
+  },
+  {
+   "id": "rq-27",
+   "type": "relevant",
+   "lang": "en",
+   "query": "When does the school year run, from September to when?",
+   "expected_ids": [
+    "kb-325"
+   ],
+   "retrieved_ids": [
+    "kb-325"
+   ],
+   "scores": [
+    14.0
+   ],
+   "hits": [
+    "kb-325"
+   ]
+  },
+  {
+   "id": "rq-28",
+   "type": "relevant",
+   "lang": "en",
+   "query": "How do you say 'to wait' in everyday Derja?",
+   "expected_ids": [
+    "kb-b017"
+   ],
+   "retrieved_ids": [
+    "kb-b184",
+    "kb-018"
+   ],
+   "scores": [
+    8.0,
+    7.0
+   ],
+   "hits": []
+  },
+  {
+   "id": "rq-29",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What's the Derja word a Tunisian uses for 'tomorrow'?",
+   "expected_ids": [
+    "kb-b114",
+    "kb-b273"
+   ],
+   "retrieved_ids": [
+    "kb-b122",
+    "kb-b114"
+   ],
+   "scores": [
+    11.0,
+    8.0
+   ],
+   "hits": [
+    "kb-b114"
+   ]
+  },
+  {
+   "id": "rq-30",
+   "type": "relevant",
+   "lang": "en",
+   "query": "How would I say 'I want' in Derja, with the verb nheb?",
+   "expected_ids": [
+    "kb-b003"
+   ],
+   "retrieved_ids": [
+    "kb-b003",
+    "kb-b006"
+   ],
+   "scores": [
+    9.0,
+    6.0
+   ],
+   "hits": [
+    "kb-b003"
+   ]
+  },
+  {
+   "id": "rq-31",
+   "type": "relevant",
+   "lang": "fr",
+   "query": "Comment dit-on « chercher » en derja, le verbe nlawej ?",
+   "expected_ids": [
+    "kb-b028"
+   ],
+   "retrieved_ids": [
+    "kb-b028",
+    "kb-b133"
+   ],
+   "scores": [
+    9.0,
+    6.0
+   ],
+   "hits": [
+    "kb-b028"
+   ]
+  },
+  {
+   "id": "rq-32",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Which Derja verb means 'to pay', nkhalles or nokhrej?",
+   "expected_ids": [
+    "kb-b030"
+   ],
+   "retrieved_ids": [
+    "kb-b030",
+    "kb-b019"
+   ],
+   "scores": [
+    9.0,
+    8.0
+   ],
+   "hits": [
+    "kb-b030"
+   ]
+  },
+  {
+   "id": "rq-33",
+   "type": "relevant",
+   "lang": "ar",
+   "query": "شنوة معناها كلمة «ما فمّاش» كي يقولها واحد تونسي؟",
+   "expected_ids": [
+    "kb-b144"
+   ],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "rq-34",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Chnouwa maana 'chwiya b chwiya' bel derja?",
+   "expected_ids": [
+    "kb-b164"
+   ],
+   "retrieved_ids": [
+    "kb-b129",
+    "kb-b164"
+   ],
+   "scores": [
+    8.0,
+    8.0
+   ],
+   "hits": [
+    "kb-b164"
+   ]
+  },
+  {
+   "id": "rq-35",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What does someone mean when they say 'yezzi barka' to you?",
+   "expected_ids": [
+    "kb-b143"
+   ],
+   "retrieved_ids": [
+    "kb-b143"
+   ],
+   "scores": [
+    8.0
+   ],
+   "hits": [
+    "kb-b143"
+   ]
+  },
+  {
+   "id": "rq-36",
+   "type": "relevant",
+   "lang": "en",
+   "query": "In Arabizi chat writing, which letter does a7la start with — what does the digit in it stand for?",
+   "expected_ids": [
+    "kb-b269"
+   ],
+   "retrieved_ids": [
+    "kb-b269",
+    "kb-b289"
+   ],
+   "scores": [
+    14.0,
+    11.0
+   ],
+   "hits": [
+    "kb-b269"
+   ]
+  },
+  {
+   "id": "rq-37",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What is lablabi, and what is it poured over?",
+   "expected_ids": [
+    "kb-b211",
+    "kb-017"
+   ],
+   "retrieved_ids": [
+    "kb-b211"
+   ],
+   "scores": [
+    7.0
+   ],
+   "hits": [
+    "kb-b211"
+   ]
+  },
+  {
+   "id": "rq-38",
+   "type": "relevant",
+   "lang": "fr",
+   "query": "C'est quoi exactement la slata mechouia ?",
+   "expected_ids": [
+    "kb-b215"
+   ],
+   "retrieved_ids": [
+    "kb-b215"
+   ],
+   "scores": [
+    6.0
+   ],
+   "hits": [
+    "kb-b215"
+   ]
+  },
+  {
+   "id": "rq-39",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Which sweet pastry filled with dates is Kairouan famous for?",
+   "expected_ids": [
+    "kb-b208",
+    "kb-009",
+    "kb-017",
+    "kb-040"
+   ],
+   "retrieved_ids": [
+    "kb-b208",
+    "kb-009"
+   ],
+   "scores": [
+    12.0,
+    7.0
+   ],
+   "hits": [
+    "kb-b208",
+    "kb-009"
+   ]
+  },
+  {
+   "id": "rq-40",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What is a machmoum, and where do men tuck it in the evening?",
+   "expected_ids": [
+    "kb-b250",
+    "kb-b249"
+   ],
+   "retrieved_ids": [
+    "kb-b250",
+    "kb-b253"
+   ],
+   "scores": [
+    5.0,
+    5.0
+   ],
+   "hits": [
+    "kb-b250"
+   ]
+  },
+  {
+   "id": "rq-41",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What kind of instrument is the mezoued in folk music?",
+   "expected_ids": [
+    "kb-b259"
+   ],
+   "retrieved_ids": [
+    "kb-b259",
+    "kb-b246"
+   ],
+   "scores": [
+    9.0,
+    7.0
+   ],
+   "hits": [
+    "kb-b259"
+   ]
+  },
+  {
+   "id": "rq-42",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What is a chechia made of, and where is its famous souk?",
+   "expected_ids": [
+    "kb-b254"
+   ],
+   "retrieved_ids": [
+    "kb-b254",
+    "kb-069"
+   ],
+   "scores": [
+    8.0,
+    7.0
+   ],
+   "hits": [
+    "kb-b254"
+   ]
+  },
+  {
+   "id": "rq-43",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What meal breaks the fast at sunset during Ramadan?",
+   "expected_ids": [
+    "kb-b232"
+   ],
+   "retrieved_ids": [
+    "kb-b232",
+    "kb-b233"
+   ],
+   "scores": [
+    10.0,
+    6.0
+   ],
+   "hits": [
+    "kb-b232"
+   ]
+  },
+  {
+   "id": "rq-44",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What happens at the henna night before a traditional wedding?",
+   "expected_ids": [
+    "kb-b242"
+   ],
+   "retrieved_ids": [
+    "kb-b242",
+    "kb-b241"
+   ],
+   "scores": [
+    9.0,
+    6.0
+   ],
+   "hits": [
+    "kb-b242"
+   ]
+  },
+  {
+   "id": "rq-45",
+   "type": "relevant",
+   "lang": "en",
+   "query": "When was the International Festival of Carthage first held?",
+   "expected_ids": [
+    "kb-b261"
+   ],
+   "retrieved_ids": [
+    "kb-b261",
+    "kb-172"
+   ],
+   "scores": [
+    7.0,
+    6.0
+   ],
+   "hits": [
+    "kb-b261"
+   ]
+  },
+  {
+   "id": "rq-46",
+   "type": "relevant",
+   "lang": "en",
+   "query": "What does the proverb 'yed wahda ma tsaffakch' teach about working together?",
+   "expected_ids": [
+    "kb-b199"
+   ],
+   "retrieved_ids": [
+    "kb-b199",
+    "kb-b200"
+   ],
+   "scores": [
+    11.0,
+    6.0
+   ],
+   "hits": [
+    "kb-b199"
+   ]
+  },
+  {
+   "id": "rq-47",
+   "type": "relevant",
+   "lang": "en",
+   "query": "Why do legal and technical ideas often stay in French when Tunisians speak Derja?",
+   "expected_ids": [
+    "kb-b313"
+   ],
+   "retrieved_ids": [
+    "kb-b313",
+    "kb-b128"
+   ],
+   "scores": [
+    12.0,
+    9.0
+   ],
+   "hits": [
+    "kb-b313"
+   ]
+  },
+  {
+   "id": "rq-48",
+   "type": "relevant",
+   "lang": "en",
+   "query": "How do you say 'one' in Derja, is it wahed?",
+   "expected_ids": [
+    "kb-b121"
+   ],
+   "retrieved_ids": [
+    "kb-b121",
+    "kb-b143"
+   ],
+   "scores": [
+    11.0,
+    8.0
+   ],
+   "hits": [
+    "kb-b121"
+   ]
+  },
+  {
+   "id": "iq-01",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "What is the capital of France, and how tall is the Eiffel Tower in Paris?",
+   "expected_ids": [],
+   "retrieved_ids": [
+    "kb-012"
+   ],
+   "scores": [
+    6.0
+   ],
+   "hits": []
+  },
+  {
+   "id": "iq-02",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "How do I write a list comprehension in Python?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-03",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "What will the weather be like in Tokyo, Japan tomorrow?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-04",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "How do I bake a sourdough loaf with a starter?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-05",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "Who was the first president of the United States?",
+   "expected_ids": [],
+   "retrieved_ids": [
+    "kb-232",
+    "kb-172"
+   ],
+   "scores": [
+    6.0,
+    5.0
+   ],
+   "hits": []
+  },
+  {
+   "id": "iq-06",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "Tell me about kangaroos and other wildlife in Australia.",
+   "expected_ids": [],
+   "retrieved_ids": [
+    "kb-128"
+   ],
+   "scores": [
+    6.0
+   ],
+   "hits": []
+  },
+  {
+   "id": "iq-07",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "When did the Berlin Wall fall in Germany?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-08",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "How is sushi traditionally prepared in Japan?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-09",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "Explain quantum computing and what a qubit is.",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-10",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "What is the current price of bitcoin on the stock market?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-11",
+   "type": "irrelevant",
+   "lang": "fr",
+   "query": "Quelle est la capitale de l'Espagne, Madrid ou Barcelone ?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-12",
+   "type": "irrelevant",
+   "lang": "ar",
+   "query": "ما هي عاصمة المملكة العربية السعودية؟",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-13",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "How do I fix a leaking tap with basic plumbing tools?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-14",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "Tell me about the pyramids of Giza and the Nile in Egypt.",
+   "expected_ids": [],
+   "retrieved_ids": [
+    "kb-128",
+    "kb-198"
+   ],
+   "scores": [
+    6.0,
+    6.0
+   ],
+   "hits": []
+  },
+  {
+   "id": "iq-15",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "What are the rules of cricket as played in India?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  },
+  {
+   "id": "iq-16",
+   "type": "irrelevant",
+   "lang": "en",
+   "query": "Where should I go skiing in the Swiss Alps this winter?",
+   "expected_ids": [],
+   "retrieved_ids": [],
+   "scores": [],
+   "hits": []
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/shard3.jsonl",
+    "sha256": "91ea318c5bfce037139ceffa4389f47c837ed60968d24d0d0bf3c13faa44b391",
+    "n": 58,
+    "keyword": {
+      "pass": 39,
+      "fail": 9,
+      "manual": 10
+    },
+    "exact": {
+      "pass": 20,
+      "n": 45,
+      "pct": 44.4
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-154",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "مشات (mshat)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-160",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أين كنت البارحة؟",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-166",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "على خاطر عندو برشا خدمة.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-172",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "تعني كلمة «دار» في هذه الجملة **البيت** أو **المنزل** (أو العائلة أحياناً في اللهجة التونسية). \n\nوجملة «رجعت للدار» تعني: عدت إلى البيت / المنزل.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-178",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أزرق",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-184",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «عين» في هذه الجملة هو **الينبوع** أو **نقطة المياه الطبيعية** (العين المائية التي يُستقى منها الماء).\n\nوفي السياق التونسي اليومي، تُطلق كلمة **العين** (عَين) غالبًا على منبع الماء الطبيعي أو الصنبور العمومي (السبالة) الذي يرتاده الناس لجلب الماء الصالح للشراب.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-190",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «ڨال» هي نفسها كلمة «قال»، ونفس المعنى: معناه متكلم أو حكى (حكى / قال). \n\nالحكاية وما فيها هي اختلاف في نطق حرف القاف (ق). في الشمال الغربي (كيف كيف في برشا بلايص أخرين في البلاد وفي مناطق ريفية)، حرف القاف ينطقوه «ڨ» (G بالفرنسية، يعني Hard G)، وهي ظاهرة لغوية عادية في برشا لهجات تونسية وليست كلمة جديدة أو عندها معنى آخر.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-196",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "مرحباً! كلمة «حانوت» (Hanout) بالدارجة التونسية تعني **المتجر الصغير** أو **الدكان** (épicerie / neighborhood grocery shop).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-202",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In English, **\"el barra\"** (البرّاني / إلّا برا) in the sentence *\"el weld yal3ab el barra\"* (الولد يلعب إلّا برا) means **\"outside\"** or **\"outdoors\"**. \n\nSo the sentence translates to: **\"The boy is playing outside.\"**",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-208",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In Tunisian Derja, **zambourik** (زبوريك or زمبوريك) is a slang term that refers to **pimples**, **acne**, or small bumps on the skin. \n\nIt is closely related to the word **zambour** (زبور or زمبور), which means a single pimple, boil, or swelling (often used affectionately or playfully for children's spots, or just in everyday casual speech). \n\nYe3aychek for asking! Let me know if you need help with any other Tunisian words.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-214",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In the sentence \"hedha el kteb mte3i\" (هذا الكتب متاعي), the word **mte3i** (متاعي) means **\"my\"** or **\"mine\"**. \n\nIt is a possessive pronoun/particle in Tunisian Derja used to show ownership. \n\nLiteral breakdown of the sentence:\n* **Hedha** (هذا) = This\n* **El kteb** (الكتب) = The book\n* **Mte3i** (متاعي) = My / Mine\n\nSo the whole sentence translates to: **\"This is my book\"** or **\"This book is mine\"**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-220",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "أهلاً بك. في الواقع، هذه المعلومة غير صحيحة؛ كلمة «برنطي» (برنطي / baranti) في الدارجة التونسية القديمة لا تعني أبداً الحاسوب. \n\nكلمة «برنطي» تأتي أصلًا من الكلمة الفرنسية *Garantie* (التي تعني الضمان)، وكان يُقصد بها قديمًا في التجارة أو الحديث اليومي الشائع \"الشيء المضمون\" أو ذو الجودة العالية، أو بطاقة الضمان نفسها، ولا علاقة لها بالتقنية الحديثة أو الحواسيب التي وُجدت لاحقًا (والتي يُقال لها بالدارجة: *ordinateur* أو حاسوب).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-226",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "« J'aime aller à la mer en été »",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-232",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "« Ma naarafsh win houwa » (مانعرفش وين هو) ou plus simplement « Ma naarafsh win ».",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-238",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "جمع كلمة «طائر» هو **طُيُور** و**طَوَائِر**.",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-244",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "اجْلِسْ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-250",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "إعراب كلمة «الصَّدِيقِ»:\n\nاسم مجرور بحرف الجر (على)، وعلامة جره الكسرة الظاهرة في آخره.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-256",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مُرَادِفَاتُ كلمة «سَعِيد» الكَثِيرُ الاستِعْمَالِ هِيَ: فَرِح، مَسْرُور، ومُبْتَهِج.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-262",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "اسم الفاعل من الفعل «لَعِبَ» هو:\n\n**لاعِب**",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-268",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "الخطأ في الجملة هو الجمع بين واو الجماعة في الفعل (ذهبوا) والفاعل الظاهر (الطلاب)، والصحيح في قواعد النحو العربي ألا يُثنَّى الفعل ولا يُجمع إذا أتى بعده فاعله الظاهر.\n\nالتصحيح:\n«ذَهَبَ الطُّلَّابُ إِلَى الرِّحْلَةِ»",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-274",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "« L'enfant lit une histoire avant de dormir. » \n\n*(Autre traduction possible : « Le garçon lit une histoire avant de dormir. »)*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-280",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "تذهب ليلى إلى البحر لتسبح.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-286",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ذَهَبَ أَحْمَدُ إِلَى المَدْرَسَةِ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-292",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "في هذه الجملة، الاحتمالان واردان في اللغة العربية بحسب السياق (الاشتراك المعنوي)، فمن الممكن أن يكون **الفاعل** هو حامل المنظار (أي أنك أنت من استخدمت المنظار لرؤية الرجل)، ومن الممكن أن يكون **الرجل** هو حامل المنظار (أي أن الرجل الذي رأيته كان يحمل منظاراً)، لأن الجار والمجرور (بالمنظار) هنا متعلق بالفعل (رأيت) أو بحال من الرجل، ولا يوجد دليل قاطع في الجملة وحدها يرجح أحدهما دون الآخر إلا بالقرينة السياقية.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-298",
+      "category": "french",
+      "script": "latin",
+      "answer": "Hier, nous **sommes allés** au restaurant (ou *avons mangé* selon le verbe entre parenthèses). \n\nAvec le verbe *manger* :\n« Hier, nous **avons mangé** au restaurant. »",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-304",
+      "category": "french",
+      "script": "latin",
+      "answer": "« Je ne mange pas de pain. »",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-310",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le contraire du mot « facile » est **difficile**.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-316",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le plat national de la Tunisie est le **couscous** (كسكسي - Kcoussi).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-322",
+      "category": "french",
+      "script": "latin",
+      "answer": "Lina a perdu son parapluie rouge au marché.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-328",
+      "category": "french",
+      "script": "latin",
+      "answer": "Rouge",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-334",
+      "category": "french",
+      "script": "latin",
+      "answer": "\"The library opens at nine o'clock.\" (The library opens at 9 a.m.)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-340",
+      "category": "french",
+      "script": "mixed",
+      "answer": "« Mon frère est médecin. »",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-346",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le proverbe que vous citez est en réalité une modification ironique ou parodique du célèbre proverbe original : **« Pierre qui roule n'amasse pas mousse »**. \n\nVoici le sens des deux versions :\n\n1. **La version originale (« Pierre qui roule n'amasse pas mousse ») :** \nCe proverbe signifie qu'une personne qui change constamment de lieu, d'activité ou d'emploi (qui \"roule\") ne parvient pas à s'enraciner, à amasser des biens stables, de l'argent ou à faire carrière (la \"mousse\" symbolisant la richesse ou la stabilité que l'on accumule avec le temps).\n\n2. **La version détournée (« Pierre qui roule amasse la fortune ») :**\nEn remplaçant \"n'amasse pas mousse\" par \"amasse la fortune\", ce proverbe prend le sens exact **contraire**. Il suggère au contraire que le mouvement, le dynamisme, le changement et l'action rapportent plus que la sédentarité ou l'immobilisme. C'est une vision plus moderne et positive de l'agilité et de l'entrepreneuriat, où bouger permet de réussir financièrement. \n\n*Intelligence born in Carthage.*",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-352",
+      "category": "french",
+      "script": "latin",
+      "answer": "En français, le mot « avocat » a deux sens principaux :\n\n1. **La profession juridique** : une personne qui exerce la profession d'avocat, c'est-à-dire un juriste dont la fonction est de plaider en justice et de conseiller des clients.\n2. **Le fruit** : le fruit comestible de l'avocatier, à la chair verte et onctueuse, souvent utilisé en cuisine (par exemple pour faire du guacamole).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-358",
+      "category": "english",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-364",
+      "category": "english",
+      "script": "latin",
+      "answer": "Canberra",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-370",
+      "category": "english",
+      "script": "latin",
+      "answer": "The Tunisian town of El Jem is famous for its **Roman amphitheatre** (Amphithéâtre d'El Jem), built around 238 AD in the ancient city of Thysdrus. It is one of the largest and best-preserved Roman amphitheatres in the world.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-376",
+      "category": "english",
+      "script": "latin",
+      "answer": "She **goes** to school every day.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-382",
+      "category": "english",
+      "script": "latin",
+      "answer": "Start.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-388",
+      "category": "english",
+      "script": "mixed",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-394",
+      "category": "english",
+      "script": "latin",
+      "answer": "Sara took the bus because her car was being repaired at the garage.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-400",
+      "category": "english",
+      "script": "latin",
+      "answer": "eating",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-406",
+      "category": "english",
+      "script": "latin",
+      "answer": "1. Red\n2. Blue\n3. Green",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-412",
+      "category": "english",
+      "script": "latin",
+      "answer": "I cannot describe the terms of such a treaty because it does not exist. The planet Mars is a celestial body and cannot sign international treaties. Furthermore, while the historical Treaty of Bizerte usually refers to later events regarding French evacuation from the naval base in Bizerte (such as the agreement in 1963), no treaty of any kind was ever signed between Tunisia and Mars in 1887 or at any other time.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-418",
+      "category": "english",
+      "script": "latin",
+      "answer": "I don't know your name or where you live, as I don't have access to your personal information or chat history.",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-424",
+      "category": "geography",
+      "script": "latin",
+      "answer": "The Tunisian Sahel (الساحل) is a central-eastern coastal region of Tunisia, stretching along the Mediterranean Sea. Historically known for its olive groves, fishing, and thriving maritime trade, it is one of the country's most economically and culturally vibrant areas.\n\nThe most well-known coastal cities in the Tunisian Sahel, from north to south, are:\n* **Sousse** (سوسة) — A major port, economic hub, and historic tourist destination known for its UNESCO-listed Medina.\n* **Monastir** (المستير) — A coastal city known for its historic Ribat, marina, and as the birthplace of Tunisia's first president, Habib Bourguiba.\n* **Mahdia** (مهدية) — A historic fishing port and coastal city renowned for its traditional silk weaving and as the very first capital of the Fatimid Caliphate.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-430",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "La Médina de Tunis est inscrite sur la liste du patrimoine mondial de l'UNESCO (Organisation des Nations unies pour l'éducation, la science et la culture).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-436",
+      "category": "math",
+      "script": "latin",
+      "answer": "264 divided by 8 is 33.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-442",
+      "category": "math",
+      "script": "latin",
+      "answer": "Il y a 250 centimètres dans 2,5 mètres.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-448",
+      "category": "logic",
+      "script": "latin",
+      "answer": "Le plus petit des trois est Yassine.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-454",
+      "category": "math",
+      "script": "latin",
+      "answer": "x = 7. \n\nTari9a:\n1. Nzidou 5 lel tarafen: $3x = 16 + 5 \\Rightarrow 3x = 21$\n2. Na9sou 3la 3: $x = 21 / 3 = 7$",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-460",
+      "category": "math",
+      "script": "latin",
+      "answer": "Le nouveau salaire est de **1 260 dinars**.\n\nVoici le calcul : \n$1200 \\times 0{,}05 = 60$ dinars d'augmentation, et $1200 + 60 = 1260$.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-466",
+      "category": "coding",
+      "script": "arabic",
+      "answer": "في لغة بايثون (Python):\n\n* التعبير `\"تونس\"[0]` يرجع الحرف الأول: `\"ت\"`.\n* التعبير `\"تونس\"[-1]` يرجع الحرف الأخير: `\"س\"`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-472",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The bug is in the `range()` function. `range(1, 5)` stops *before* 5, so it only sums the numbers 1, 2, 3, and 4, which equals 10. \n\nTo include 5, change the range to `range(1, 6)`.\n\n**Fix:**\n```python\ntotal = 0\nfor i in range(1, 6):\n    total += i\nprint(total)\n```",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-478",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```python\ndef reverse_text(s):\n    return s[::-1]\n```",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-484",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```sql\nSELECT name FROM students WHERE age > 18;\n```",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-490",
+      "category": "coding",
+      "script": "latin",
+      "answer": "To print the full path of your current directory, use:\n`pwd`\n\nTo list the files in that directory, use:\n`ls`\n\n*(Intelligence born in Carthage)*",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-496",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Overfitting in machine learning happens when a model learns the training data *too well*—including its noise and random fluctuations—to the point that it negatively impacts the model's performance on new, unseen data. \n\nInstead of learning the underlying general pattern, the model memorizes the specific details and outliers of the training set. As a result, it achieves high accuracy during training but performs poorly during testing or in the real world.",
+      "keyword": "pass"
+    }
+  ]
+}

@@ -92,3 +92,20 @@ Independent technical audit, run in parallel with development. Findings live in
   §5 readiness table + verdict addendum, new §8 with this pass's evidence.
   Nothing pushed, nothing deployed, no paid services used.
 - 2026-12-06 (Mission 3): Evaluation methodology v2 built and run. Baseline failures classified before any change (5 of 7 keyword fails were scorer artifacts — see benchmark/mission3/BASELINE_ANALYSIS.md). Held-out set (50 Q) authored, second-pass reviewed, frozen by sha256 (765e3b56…) BEFORE optimisation; hash re-verified at evaluation time. Post-improvement: original-set keyword 43/48 (89.6%, two runs recorded: 41/48 then 43/48 — variance disclosed, no cherry-picking), original-set v2 judge 50/50 (same-family judge caveat), held-out v2 judge 48/50 = 96.0% with 0 hallucination flags, team human review overturned 1 judge fail (ho-025) and upheld 1 (ho-040) → human-reviewed held-out 49/50 = 98.0%. AUD-010 → PARTIALLY FIXED. API suite 48 passed; scorer tests unchanged (3 passed, 4 xfailed). No paid services; all calls on the free tier.
+
+## 2026-12-06 — Mission 4 Phase 0: verification of Mission 3
+
+- Verified GitHub heads via the connector: `main` = `e80753dd…`, `dev` = `6886a61…` — both match the Mission 3 report.
+- Recomputed sha256 of `benchmark/mission3/heldout_questions.jsonl` → matches `HELDOUT_FREEZE.md` (`765e3b56…`). Freeze intact.
+- Recounted every Mission 3 score from saved verdict rows (headers not trusted): baseline 41/48 = 85.4%, run A 41/48, post-improvement 43/48 = 89.6% (two artifacts agree), full-150 128/148 = 86.5%, original v2 judge 50/50, held-out judge 48/50 = 96.0%, held-out human-reviewed 49/50 = 98.0% (ho-025 overturn, ho-040 upheld — both documented). All verified.
+- Re-ran tests in a fresh venv (this sandbox had no pytest installed; `requirements.txt` is unpinned — reproducibility note R2): API 48 passed; scorer tests 3 passed + 4 xfailed.
+- Duplicate scan of the 150-question set: 3 verbatim duplicate pairs + 2 near-dup pairs, undisclosed by Mission 3 → filed as **AUD-028** (MEDIUM). Full detail: `benchmark/mission4/PHASE0_VERIFICATION.md`.
+
+## 2026-12-06 — Mission 4 (branch `mission4`)
+
+- Phase 0 re-verified Mission 3 end-to-end (see the earlier entry + `benchmark/mission4/PHASE0_VERIFICATION.md`); AUD-028 filed.
+- Benchmark expanded 150 → 500 with independent second-pass review of all 350 new items (REVIEW_LOG_A/B): no expected answer was factually wrong; ~86 scoring-layer defects fixed (keyword sets failing their own expected answers, echo keywords passing wrong answers). Two items that duplicated the sealed set were replaced pre-evaluation. New sealed 60 frozen (sha256 26d5ea6e…) before optimisation, hash re-verified before its single run.
+- Corpus 24 → 625 retrievable records; 17 needs-review records held out of retrieval (test-asserted). Retrieval threshold tuned 2.0 → 5.0 on a labelled set only (P@2 0.14→0.64, false-injection 0.81→0.25 post-merge).
+- Evaluation: expansion-350 keyword 85.0% (n=300), judge sample 95.9% (n=170), human-adjusted 94.5% (n=217); sealed-60 judge 96.7% post-context-correction. Human review (team) upheld the Gemini judge on 94–100% of reviewed items and confirmed all reviewed hallucination flags genuine. Cross-family judge (FreeModel track, identity unverified) agreed with the Gemini judge on 96.1% (n=206) before a provider token ceiling stopped it at 332/350; Pollinations judge blocked by shared-IP quota, documented with a ready script.
+- Adversarial suite (43 cases) live-run: injection leak-free 8/8; fake-Derja hallucination class confirmed → **AUD-030** (HIGH, product quality). Perf pass verified the 20-message window and found it is not turn-aligned → **AUD-031** (LOW). Deployment-prep inspection found the API Dockerfile omits the corpus → **AUD-029** (MEDIUM).
+- Tests at mission end: API 52 passed; benchmark + adversarial offline suites 15 passed, 4 xfailed. Production verdict unchanged: NOT READY (AUD-007 auth still open).

@@ -1,0 +1,124 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/redo1.jsonl",
+    "sha256": "d62e5a8fa39a26d261823021a825cd6549388f24299f3850f170d065fdd5c45f",
+    "n": 12,
+    "keyword": {
+      "pass": 7,
+      "fail": 5,
+      "manual": 0
+    },
+    "exact": {
+      "pass": 4,
+      "n": 12,
+      "pct": 33.3
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-157",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "لنفي الجملة «أنا نعرف» بالدارجة التونسية، تقول:\n\n**«أنا ما نعرفش»** (أو ببساطة: **«ما نعرفش»**)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-187",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أنا MAGO GPT، مساعدك الذكي المنسوب إلى العالم القرتاجي ماغو (Mago). \n\nبحسب معلوماتي، أنت شخص استخدم هذه المحادثة للتواصل معي. وبما أنني لا أستطيع معرفة هويتك الشخصية أو موقعك الجغرافي إلا إذا أخبرتني به، فلا يمكنني تحديد مكان إقامتك أو بلدك بدقة. \n\nإذا كنت تقصد بلدي الأصلي، فأنا مساعد ذكاء اصطناعي تونسي وُلدت في تونس (تونس العاصمة). فمن أي بلد أو مدينة تكلمني أنت؟",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-217",
+      "category": "derja",
+      "script": "mixed",
+      "answer": " لازم نمشي توّا (Lzem nemshi tawa).\n\nبدائل شائعة:\n- يلزمني نقوم توّا (Ylezmni ngoum tawa)\n- لازم نروح توّا (Lzem nrouh tawa)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-247",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "السَّيَّارَةُ جَدِيدَةٌ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-277",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "فتح الطلاب كتبهم.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-307",
+      "category": "french",
+      "script": "latin",
+      "answer": "« Tu vois ce film ? — Oui, je **le** vois. »",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-337",
+      "category": "french",
+      "script": "mixed",
+      "answer": "En tunisien (Darja) :\n**« naṭlab qahwa, min faḍlik »** (نتلَب قهوة، مِن فَضلك) \nOu plus simplement et couramment au quotidien : **« ʿaṭīni qahwa, ʿaychoukk »** (عطيني قهوة، عيشك).\n\nEn arabe standard moderne (MSA / Fusha) :\n**« urīdu qahwatan, min faḍlik »** (أُرِيدُ قَهْوَةً، مِنْ فَضْلِكَ).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-367",
+      "category": "english",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-397",
+      "category": "english",
+      "script": "latin",
+      "answer": "Grey (gray)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-427",
+      "category": "culture",
+      "script": "arabic",
+      "answer": "تونس من أكبر منتجي ومصدري **زيت الزيتون** (زيوت الزيتون) في العالم، وخاصة زيت الزيتون البيولوجي (العضوي).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-457",
+      "category": "math",
+      "script": "latin",
+      "answer": "À la même vitesse moyenne, le train parcourra **360 km** en 4 heures. \n\n*Calcul : 180 km × 2 = 360 km (puisque le temps est doublé).*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-487",
+      "category": "coding",
+      "script": "latin",
+      "answer": "La commande SQL pour supprimer définitivement une table (structure et données) est :\n\n```sql\nDROP TABLE clients;\n```",
+      "keyword": "pass",
+      "exact": false
+    }
+  ]
+}

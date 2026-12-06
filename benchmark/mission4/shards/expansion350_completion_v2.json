@@ -1,0 +1,146 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/completion.jsonl",
+    "sha256": "466c04d3ae30f6f540d0ac17e62b6a999fbd3acbd83fbd7e0a901b340ae3955f",
+    "n": 15,
+    "keyword": {
+      "pass": 13,
+      "fail": 0,
+      "manual": 2
+    },
+    "exact": {
+      "pass": 6,
+      "n": 13,
+      "pct": 46.2
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-176",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى هذا المثل التونسي هو أن الإنسان يجب أن يعطي اعتباره لمن ينصحه بصدق وصراحة وإن كان في ذلك قسوة أو ما يزعجه (الذي يبكيك)، لأن غايته مصلحته الحقيقية، لا لمن ينافقه أو يجامله ليُرضيه فقط بكلمات معسولة (الذي يضحكك) وهو لا يُبدي له النصيحة الخالصة أو عيوبه. \n\nباختصار: العِبرة بنوافع النصيحة لا بلطف أسلوبها.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-197",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «كرّاس» عند التوانسة تعني **الدفتر** (الكشكول أو دفتر التمارين المدرسي). \n\nتُستخدم الكلمة بصفة خاصة للدلالة على كراس المدرسة أو الجامعة (مثل: كراس مُسطّر، كراس مربعات).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-201",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Khouya (خويا).\n\nNajmou n9oulou zeda \"khou\" walla \"akhouya\" fi b3adh el blayes.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-227",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "Tomorrow I have an important exam.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-233",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "تفضل هاذي جملة بالدارجة فيها كلمة فرنسية:\n\n\"عطيني *rendez-vous* نهار الإثنين باش نحكيوا في الموضوع.\"",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-299",
+      "category": "french",
+      "script": "latin",
+      "answer": "Elle **est partie** ce matin.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-325",
+      "category": "french",
+      "script": "latin",
+      "answer": "On vous rend **40 dinars**. \n\n(50 DT - 10 DT = 40 DT)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-358",
+      "category": "english",
+      "script": "latin",
+      "answer": "There are seven continents on Earth: Asia, Africa, North America, South America, Antarctica, Europe, and Australia (often referred to as Oceania). \n\n*(Intelligence born in Carthage)*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-367",
+      "category": "english",
+      "script": "latin",
+      "answer": "William Shakespeare",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-373",
+      "category": "english",
+      "script": "latin",
+      "answer": "The Pacific Ocean is the largest ocean on Earth.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-378",
+      "category": "english",
+      "script": "latin",
+      "answer": "The superlative form of the adjective 'big' is **biggest**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-381",
+      "category": "english",
+      "script": "latin",
+      "answer": "He doesn't like coffee.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-388",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"It's very hot today\" (It is very hot today)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-409",
+      "category": "english",
+      "script": "latin",
+      "answer": "aisinuT",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-465",
+      "category": "coding",
+      "script": "latin",
+      "answer": "En Python, l'expression `int(\"42\") + 1` renvoie **`43`** (quarante-trois), et le type du résultat est **`int`** (un nombre entier / integer). \n\nVoici le détail :\n1. `int(\"42\")` convertit la chaîne de caractères `\"42\"` en un entier `42`.\n2. `42 + 1` effectue l'addition, ce qui donne `43`.\n3. Le type de `43` est bien `int`.",
+      "keyword": "pass",
+      "exact": false
+    }
+  ]
+}

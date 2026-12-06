@@ -1,0 +1,121 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/redo2.jsonl",
+    "sha256": "c9bcb5040473303e7f7b333eb355067737f9cc9ef5fd0454abd22fc1615e75ed",
+    "n": 12,
+    "keyword": {
+      "pass": 7,
+      "fail": 4,
+      "manual": 1
+    },
+    "exact": {
+      "pass": 3,
+      "n": 9,
+      "pct": 33.3
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-163",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "يبقاولك خمسة وعشْرين دينار؟ لا، سامحني! عندك عشرين، شريت بخمسة، يبقالك **خمسة وعشرين؟** ههههه نغلط زادة! \n\nيبقالك **خمسة وثلاثين؟** يا راجل فِيق! \n\nعندك 20، شريت بـ 5، يبقالك **خمسة وعشرين**؟ لا! \n\n*(Correction)*: يبقالك **خمسة عشر دينار** (15 دينار).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-193",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "عبارة «نص الليل» (nos el lil) تعني **منتصف الليل** (الساعة الثانية عشرة ليلاً).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-223",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "عندو اجتماع مهم غدوة.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-253",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "لَمْ يَحْضُرِ الطَّالِبُ الدَّرْسَ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-283",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "بيوت",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-313",
+      "category": "french",
+      "script": "latin",
+      "answer": "L'expression « poser un lapin » à quelqu'un signifie ne pas se rendre à un rendez-vous convenu, sans prévenir et en faisant faux bond à la personne qui attendait. \n\nPar exemple : *« Il m'a posé un lapin »* veut dire qu'il n'est jamais venu au rendez-vous. \n\n*(En tunisien, on dit souvent « 3amalli 9atra » ou on utilise simplement le verbe français « 3amlelha 9atra / nseleha »).*",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-343",
+      "category": "french",
+      "script": "latin",
+      "answer": "En derja tunisienne, « labès » (لاباس) signifie **« ça va »**, **« tout va bien »** ou **« en bonne santé »**. \n\nC'est un mot très courant utilisé à la fois pour saluer, prendre des nouvelles ou répondre à quelqu'un :\n* **Comme question :** « Labès ? » (Ça va ? / Tout va bien ?)\n* **Comme réponse :** « Labès, hamdouillah » (Ça va, Dieu merci / Tout va bien).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-373",
+      "category": "english",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-403",
+      "category": "english",
+      "script": "latin",
+      "answer": "The trophy is too big.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-433",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Je ne peux pas vous répondre sur ce monument, car il n'existe pas de château médiéval du nom de Bir El Kerma dans le gouvernorat de Kasserine (ولاية القصرين), et ce n'est pas le monument le plus visité de la région. \n\nLe gouvernorat de Kasserine est plutôt célèbre pour ses sites antiques et naturels, notamment le **site archéologique de Sufetula (Sbeitla)** — le plus visité de la région avec ses superbes temples romains — et le **Djebel Chambi**, qui est le point culminant de la Tunisie.\n\nIl semble que le \"château médiéval de Bir El Kerma\" soit une confusion ou une invention. Si vous pensiez à un autre site historique en Tunisie, n'hésitez pas à me le dire !",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-463",
+      "category": "coding",
+      "script": "latin",
+      "answer": "In Python:\n\n- `'Python'[0]` returns `'P'` (accesses the first character using zero-based indexing).\n- `'Python'[-1]` returns `'n'` (accesses the last character using negative indexing).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-493",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The time complexity of binary search on a sorted array of $n$ elements is **$O(\\log n)$** (logarithmic time).\n\n### Why?\nBinary search works by repeatedly dividing the search interval in half. \n\n1. **Initial state:** You start with an array of size $n$.\n2. **First step:** After 1 comparison, you discard half the elements, leaving $\\frac{n}{2}$ elements.\n3. **Second step:** After 2 comparisons, you are left with $\\frac{n}{4}$ (or $\\frac{n}{2^2}$) elements.\n4. **$k$-th step:** After $k$ comparisons, the number of remaining elements is $\\frac{n}{2^k}$.\n\nThe search terminates when 1 element is left (or the interval is empty), meaning:\n$$\\frac{n}{2^k} = 1$$\n\nSolving for $k$ (the number of steps):\n$$n = 2^k$$\n$$k = \\log_2 n$$\n\nTherefore, the maximum number of steps required to find the element (or determine it isn't there) is proportional to $\\log_2 n$, giving a time complexity of $O(\\log n)$.",
+      "keyword": "fail"
+    }
+  ]
+}

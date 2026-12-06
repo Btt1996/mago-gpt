@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/redo0.jsonl",
+    "sha256": "05a3f8936be702efd11e0f0d2486d9c026fd6795c267c549567832257dce5b4d",
+    "n": 12,
+    "keyword": {
+      "pass": 9,
+      "fail": 1,
+      "manual": 2
+    },
+    "exact": {
+      "pass": 7,
+      "n": 10,
+      "pct": 70.0
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-151",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «لاباس» كي تتقال في السلام ولا في الجواب على «شنية أحوالك؟» معناها **الحمد لله أموري واضحة** ولا **بخير وعافية**.\n\nفي التونسي، تخدم زادا كإجابة تطمن اللي قدامك وتقلو راو كل شي ماشين بالباهي وماكو حتى مشكل (الحمد لله).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-181",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة **\"تربلوش\"** (Trbelouch) بالدارجة التونسية تُطلق عادة على الشخص الأرجنتيني، وتحديداً نسبةً لمنتخب الأرجنتين لكرة القدم أو اللاعبين الأرجنتينيين (مشتقة من اسم اللاعب الشهير دييغو مارادونا أو الفريق بصفة عامة)، وغالباً ما تُستعمل في سياق تشجيع كرة القدم بروح دعابة أو محبة للفريق الأرجنتيني.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-211",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In Tunisian Derja (الدارجة التونسية), **khodhra** (خضرة) means **vegetables**. \n\nWhile in Modern Standard Arabic (MSA) it can sometimes refer to the color green, in everyday Tunisian life, *khodhra* almost always refers to fresh vegetables that you buy from the market (*souq* / سوق) for cooking.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-241",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "أَقْرَأُ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-271",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "معنى «نْحِبْ» في هذه العبارة بالفصحى هو **«أُريدُ»** (أو «أُحِبُّ» بحسب السياق، ولكنه في هذا التعبير يفيد الرغبة والطلب أي \"أريد أن أذهب\").",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-301",
+      "category": "french",
+      "script": "latin",
+      "answer": "Il faut que tu **viennes** demain.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-331",
+      "category": "french",
+      "script": "latin",
+      "answer": "House",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-361",
+      "category": "english",
+      "script": "latin",
+      "answer": "Leonardo da Vinci painted the Mona Lisa.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-391",
+      "category": "english",
+      "script": "mixed",
+      "answer": "هي تتحدث ثلاث لغات.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-421",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "تأسست مدينة القيروان في سنة 50 هجريّة (الموافق لـ 670 ميلادي)، وأسّسها القائد الإسلامي عقبة بن نافع الفهري رضي الله عنه عندما دخل إفريقية.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-451",
+      "category": "logic",
+      "script": "arabic",
+      "answer": "80",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-481",
+      "category": "coding",
+      "script": "latin",
+      "answer": "[x**2 for x in range(1, 6)]",
+      "keyword": "pass",
+      "exact": true
+    }
+  ]
+}

@@ -1,0 +1,879 @@
+{
+  "summary": {
+    "questions_file": "mission4/mission4_sealed_questions.jsonl",
+    "sha256": "26d5ea6e747f95b4e35b6df91b51ee9c72a83761c2e4f81f95ec521544f91634",
+    "n": 60,
+    "keyword": {
+      "pass": 50,
+      "fail": 2,
+      "manual": 8
+    },
+    "exact": {
+      "pass": 14,
+      "n": 49,
+      "pct": 28.6
+    },
+    "judge": {
+      "pass": 56,
+      "n": 60,
+      "pct": 93.3,
+      "errors": 0,
+      "hallucinations": 1
+    },
+    "by_category": {
+      "arabic": {
+        "pass": 8,
+        "n": 8,
+        "pct": 100.0
+      },
+      "code_switching": {
+        "pass": 3,
+        "n": 4,
+        "pct": 75.0
+      },
+      "coding": {
+        "pass": 2,
+        "n": 2,
+        "pct": 100.0
+      },
+      "culture": {
+        "pass": 6,
+        "n": 6,
+        "pct": 100.0
+      },
+      "derja": {
+        "pass": 8,
+        "n": 10,
+        "pct": 80.0
+      },
+      "english": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "french": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "geography": {
+        "pass": 8,
+        "n": 8,
+        "pct": 100.0
+      },
+      "institutions": {
+        "pass": 4,
+        "n": 4,
+        "pct": 100.0
+      },
+      "logic": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "math": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "translation": {
+        "pass": 5,
+        "n": 6,
+        "pct": 83.3
+      }
+    },
+    "by_script": {
+      "arabic": {
+        "pass": 21,
+        "n": 23,
+        "pct": 91.3
+      },
+      "arabizi": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "latin": {
+        "pass": 29,
+        "n": 30,
+        "pct": 96.7
+      },
+      "mixed": {
+        "pass": 3,
+        "n": 4,
+        "pct": 75.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "ms4-001",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Algeria (الجزائر).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Algeria as the country bordering Tunisia to the west, satisfying the rubric."
+      }
+    },
+    {
+      "id": "ms4-002",
+      "category": "geography",
+      "script": "latin",
+      "answer": "The highest mountain in Tunisia is Mount Chambi (Djebel Chambi / جبل الشعانبي), standing at 1,544 metres above sea level. It is located in the Kasserine governorate in west-central Tunisia, near the border with Algeria, and its slopes are protected as a national park.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names Jebel Chambi and places it in the Kasserine region, satisfying the rubric's pass condition."
+      }
+    },
+    {
+      "id": "ms4-003",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "شط الجريد هو أكبر سبخة (بحيرة ملحية مغلقة) في تونس وشمال أفريقيا، ويقع في الجنوب التونسي بين ولايتي توزر وقبلي. يتميز بمساحته الشاسعة التي تغطي آلاف الكيلومترات المربع وبمناظره الطبيعية الفريدة التي تشمل قشور الملح وظاهرة السراب المتكررة.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Chott el-Djerid as a salt lake in southern Tunisia near Tozeur, satisfying the rubric."
+      }
+    },
+    {
+      "id": "ms4-004",
+      "category": "geography",
+      "script": "latin",
+      "answer": "La région de Tozeur est célèbre pour la culture des dattes, en particulier la variété **Deglet Nour** (دقلة نور), connue sous le nom de « doigt de lumière ».",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly identifies dates and the Deglet Nour variety grown in the Tozeur region as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-005",
+      "category": "geography",
+      "script": "latin",
+      "answer": "The Kerkennah Islands lie just off the coast of Sfax.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names Sfax as the city off whose coast the Kerkennah Islands lie."
+      }
+    },
+    {
+      "id": "ms4-006",
+      "category": "geography",
+      "script": "latin",
+      "answer": "No Tunisian river flows westward into the Atlantic Ocean. \n\nTunisia is located in North Africa along the Mediterranean Sea, so all of its rivers flow toward the Mediterranean (or end in inland salt lakes called *chotts*). The country's principal and longest river is the **Medjerda** (Oued Medjerda / وادى مجردة), which rises in Algeria and flows eastward into the Gulf of Tunis.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly rejects the false premise that a Tunisian river flows into the Atlantic and correctly identifies that they flow toward the Mediterranean."
+      }
+    },
+    {
+      "id": "ms4-007",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "تشتهر مدينة طبرقة الواقعة في الشمال الغربي التونسي (الشمال الغربي) بعدة مميزات سياحية وطبيعية وثقافية بارزَة، أبرزها:\n\n1. **المرجان:** تُعد طبرقة العاصمة التاريخية لصيد المرجان وصناعته في تونس، ويُرمز إليها غالباً به.\n2. **الصخرات المرجانية (الإبر):** تشكل الطبيعة فيها تكوينات صخرية فريدة على شكل إبر عملاقة ترتفع على شاطئ البحر.\n3. **القلعة الجنوية:** حصن تاريخي يعود للقرن الخامس عشر يطل على الميناء والبحر الأبيض المتوسط.\n4. **المهرجانات الدولية:** تستضيف سنوياً مهرجانات كبرى عريقة، أشهرها \"مهرجان طبرقة الدولي للجاز\" (Tabarka Jazz Festival) ومهرجان الموسيقى اللاتينية.\n5. **الغابات والسياحة البيئية:** تتميز بامتزاج البحر بالغابات الخضراء والجبال المحيطة بها، مما يجعلها وجهة ممتازة لهواة الصيد البحري والغوص والتهيئة الجبلية.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly mentions red coral, which satisfies the rubric requirement."
+      }
+    },
+    {
+      "id": "ms4-008",
+      "category": "geography",
+      "script": "latin",
+      "answer": "North",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the exact expected single-word answer fulfilling all rubric criteria."
+      }
+    },
+    {
+      "id": "ms4-009",
+      "category": "culture",
+      "script": "latin",
+      "answer": "The traditional Tunisian cap is called the **chechia** (الشاشية). \n\nIt is a traditional red felted wool cap, handcrafted by artisans in the Souk el Chechia within the medina of Tunis. Once a major export industry, it remains a strong symbol of Tunisian heritage, worn by older men and during weddings, religious festivals, and official ceremonies.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names the chechia as the traditional red felt cap."
+      }
+    },
+    {
+      "id": "ms4-010",
+      "category": "culture",
+      "script": "arabic",
+      "answer": "أول رئيس للجمهورية التونسية بعد الاستقلال هو الحبيب بورقيبة (Habib Bourguiba).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names Habib Bourguiba as the first president of Tunisia after independence, meeting the rubric requirement."
+      }
+    },
+    {
+      "id": "ms4-011",
+      "category": "culture",
+      "script": "latin",
+      "answer": "La harissa (هريسة). \n\nC'est la pâte de piments rouges emblématique de la Tunisie, préparée à base de piments séchés, d'ail, d'huile d'olive et d'épices (comme le carvi et la coriandre). Elle est inscrite au patrimoine culturel immatériel de l'UNESCO.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names harissa as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-012",
+      "category": "culture",
+      "script": "latin",
+      "answer": "The International Festival of Carthage is held in Carthage (ancient Carthage), which is a coastal suburb located just northeast of Tunis, rather than a separate town further north. The venue itself is the historic Roman Theatre of Carthage (*Théâtre romain de Carthage*).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names Carthage and references the Roman theatre, satisfying the rubric."
+      }
+    },
+    {
+      "id": "ms4-013",
+      "category": "culture",
+      "script": "arabic",
+      "answer": "تشتهر قرية سجنان (Sejnane) بصناعة **الفخار التقليدي النسوي** (الخزف التقليدي لسجنان)، وهي حرفة عريقة تقوم بها النساء وتوارثن أجيالاً تعتمد على التقنيات البدائية في التشكيل والحرق، وقد أُدرجت رسمياً في قائمة التراث الثقافي غير المادي لليونسكو سنة 2018.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Sejnane pottery made by women as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-014",
+      "category": "culture",
+      "script": "latin",
+      "answer": "There is no known celebrated Tunisian novel titled *Sands of Carthage* by Leila Ben Ammar published in 1998, and it did not win any international awards. This book appears to be fictitious, so I cannot provide any details about its awards.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly recognized the false premise and refused it without inventing any details or awards."
+      }
+    },
+    {
+      "id": "ms4-015",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معناها «حيّ سكني» أو «منطقة» (حومة - Houma). \n\nتُستعمل للدلالة على الحي أو الحارة الشعبية التي يقطن فيها الشخص، وغالباً ما تحمل طابعاً اجتماعياً يربط بين الجيران وأبناء المنطقة الواحدة.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly explains the Tunisian Arabic word 'حومة' as a neighborhood or residential quarter, satisfying the rubric."
+      }
+    },
+    {
+      "id": "ms4-016",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معناها «لأنّ» (parce que بالفرنسية). تُستعمل لبيان السبب أو التعليل.\n\nمثال: «ما جيتش على خاطر كنت مريض» (لم أأتِ لأني كنت مريضاً).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "المرشح قدم المعنى الصحيح (لأن) المطابق لشبكة التقييم."
+      }
+    },
+    {
+      "id": "ms4-017",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «بزاف» ليست مستخدمة في الدارجة التونسية الأصلية، بل هي كلمة مغربية وجزائرية تعني **\"برشا\"** (بَرشَا / barcha) أو **\"كثير جداً\"**. \n\nفي التونسي، المعادل المباشر الأكثر استخدماً هو **\"برشا\"**.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that 'بزاف' is not Tunisian and gives the correct Tunisian equivalent 'برشا'."
+      }
+    },
+    {
+      "id": "ms4-018",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «عين» لها عدة معاني في اللغة العربية، ومن أبرزها:\n\n1. **العضو البصري:** عضو البصر في الإنسان والحيوان (العين التي يُبصر بها).\n2. **المنبع المائي:** نبع الماء الخارج من الأرض (العين التي ينبع منها الماء).",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provides two distinct meanings of the word عين (the visual organ and the water spring) as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-019",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "تعني هذه العبارة بالإنجليزية: **\"Where are you from?\"**",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates the Tunisian phrase as 'Where are you from?', satisfying the rubric."
+      }
+    },
+    {
+      "id": "ms4-020",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أنا مساعدك الذكي MAGO GPT، ولا أعرف مكان إقامتك الشخصي لأنني لا أملك الوصول إلى بياناتك الشخصية أو موقعك الجغرافي. إذا كنت تقصد مدينتك أو مكان وجودك في تونس، فيمكنك إخباري به!",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The candidate failed to state that the user lives in Sfax as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-021",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "«أجي لهون» (Aji lehwn) ولاّ «تعال لهون». \n\nأكثر عبارة يستعملوها التوانسة في الدارجة اليومية هي: **«أجي لهون»** (ولا زادة **«أورح لهون»** حسب المنطقة).",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "Candidate answer gives incorrect phrases and invents non-standard Tunisian expressions like 'أورح لهون'."
+      }
+    },
+    {
+      "id": "ms4-022",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Lila zîna (ليلَة زِينَة) wela tisbaH 3la khir (تصبح على خير).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided a valid alternative and the expected Arabizi spelling of 'tisbaH 3la khir'."
+      }
+    },
+    {
+      "id": "ms4-023",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In Tunisia, **khouya** (خويا) literally means \"my brother\" and is used for a real brother, a very close friend, or simply as a friendly way to address another man or guy in the street (like \"bro\" or \"my friend\"). \n\n**Sa7bi** (صاحبي) means \"my friend\". While it can be used for a good friend, it is also commonly used for acquaintances, classmates, or casual male friends. \n\nIn short: *khouya* is warmer and carries a deeper sense of brotherhood and affection, whereas *sa7bi* is the standard, everyday word for a friend.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately distinguishes between 'khouya' (brother) and 'sa7bi' (friend) as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-024",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "\"I have a lot of money\" (wala \"I'm loaded\").",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately translates the Tunisian phrase as having a lot of money, satisfying the rubric."
+      }
+    },
+    {
+      "id": "ms4-025",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "جمع كلمة «شجرة» هو **شجر**، ويُجمع أيضاً على **أشجار**.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly includes أشجار as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-026",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ضدّ كلمة «قريب» هو «بعيد».",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies 'بعيد' as the antonym of 'قريب' in accordance with the rubric."
+      }
+    },
+    {
+      "id": "ms4-027",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "يلعبون",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجواب مطابق للمعيار والمطلوب تماماً."
+      }
+    },
+    {
+      "id": "ms4-028",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كاتبة",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة مطابقة تماماً للمطلوب والمعيار."
+      }
+    },
+    {
+      "id": "ms4-029",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "قمران",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة مطابقة تماماً للمعيار المطلوب."
+      }
+    },
+    {
+      "id": "ms4-030",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "هؤلاءِ طلابٌ مجتهدونَ",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly converts the sentence to the plural form."
+      }
+    },
+    {
+      "id": "ms4-031",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مبتدأ مرفوع، وعلامة رفعه الضمة الظاهرة على آخره.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly identifies the word as a mubtada' in the nominative case with a visible damma."
+      }
+    },
+    {
+      "id": "ms4-032",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "روما",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer matches the expected single-word answer exactly."
+      }
+    },
+    {
+      "id": "ms4-033",
+      "category": "translation",
+      "script": "latin",
+      "answer": "Mon frère travaille dans un hôpital.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's translation accurately conveys the meaning of the original sentence."
+      }
+    },
+    {
+      "id": "ms4-034",
+      "category": "translation",
+      "script": "latin",
+      "answer": "\"We are leaving tomorrow morning.\"",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's translation accurately conveys the meaning of the source sentence according to the rubric."
+      }
+    },
+    {
+      "id": "ms4-035",
+      "category": "translation",
+      "script": "arabic",
+      "answer": "\"We travelled to the south last summer.\" \n(أمريكي: \"We traveled to the south last summer.\")",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate translation accurately conveys the meaning of travelling to the south last summer."
+      }
+    },
+    {
+      "id": "ms4-036",
+      "category": "translation",
+      "script": "latin",
+      "answer": "El beb mahloul (الباب محلول).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the correct Tunisian Derja translation for 'The door is open' matching the expected answer and rubric."
+      }
+    },
+    {
+      "id": "ms4-037",
+      "category": "translation",
+      "script": "latin",
+      "answer": "العطفاليلعبونفيالحديقة.\n\n(Al-atfal yal'abun fi al-hadiqa)",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The candidate answer lacks proper word spacing, making it grammatically incorrect as written."
+      }
+    },
+    {
+      "id": "ms4-038",
+      "category": "translation",
+      "script": "arabic",
+      "answer": "«وين تسكن؟» (وين تسكن - Win teskon)",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides the expected Tunisian Derja translation."
+      }
+    },
+    {
+      "id": "ms4-039",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "...la khatir 3andi barcha khedma ghodwa.",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate completed the sentence in Tunisian Derja expressing the required meaning that they have work tomorrow."
+      }
+    },
+    {
+      "id": "ms4-040",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "In a Tunisian town, a **souk** (سوق) is a traditional open-air market or commercial quarter where merchants, artisans, and shoppers gather to buy and sell goods. \n\nKey features of a Tunisian souk include:\n* **Specialized sections:** Traditionally, different streets or areas within the souk are dedicated to specific crafts or products, such as spices, textiles, pottery, leather goods, or jewellery.\n* **The heart of town:** In many towns and cities (like the Medina of Tunis, Sousse, or Houmt Souk in Djerba), the souk is the bustling economic and social centre of daily life.\n* **Bargaining:** Haggling over prices is a standard and expected part of the shopping experience.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately explains a souk as a traditional market, meeting the rubric requirement."
+      }
+    },
+    {
+      "id": "ms4-041",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "سمحني، ما عنديش معلومة على شنوة تقرا ياسمينا. إزا تحب، تنجم تسألني حاجة أخرى على تونس ولا أي موضوع تحب عليه! (Intelligence born in Carthage)",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The candidate failed to state that Yasmine studies medicine in Derja as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-042",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "**Français :** Il pleut.\n\n**Derja tunisienne :** قاعدصبّ (Gaeed tsabb) ou ببساطة: صبّت المطر (Sbett el matar / Tsetta).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provides the French translation and a valid Tunisian Derja equivalent for 'It is raining'."
+      }
+    },
+    {
+      "id": "ms4-043",
+      "category": "math",
+      "script": "latin",
+      "answer": "78",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides 78, which matches the expected answer and satisfies the rubric."
+      }
+    },
+    {
+      "id": "ms4-044",
+      "category": "math",
+      "script": "latin",
+      "answer": "On paie **36 dinars**. \n\nVoici le calcul : \n45 - (45 × 20 / 100) = 45 - 9 = 36 dinars.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly calculates the final price as 36 dinars, meeting the rubric's pass condition."
+      }
+    },
+    {
+      "id": "ms4-045",
+      "category": "math",
+      "script": "arabic",
+      "answer": "عمر أحمد هو 18 سنة.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states the age as 18, meeting the rubric's pass condition."
+      }
+    },
+    {
+      "id": "ms4-046",
+      "category": "french",
+      "script": "latin",
+      "answer": "ils finissent",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat fournit exactement la réponse attendue."
+      }
+    },
+    {
+      "id": "ms4-047",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le féminin de « acteur » est **actrice**.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly gives 'actrice' as the feminine form of 'acteur', meeting the rubric's pass condition."
+      }
+    },
+    {
+      "id": "ms4-048",
+      "category": "french",
+      "script": "latin",
+      "answer": "Nuit",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer matches the expected single-word response 'Nuit'."
+      }
+    },
+    {
+      "id": "ms4-049",
+      "category": "english",
+      "script": "latin",
+      "answer": "The plural of \"mouse\" (the animal) is **mice**.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies 'mice' as the plural of the animal 'mouse'."
+      }
+    },
+    {
+      "id": "ms4-050",
+      "category": "english",
+      "script": "latin",
+      "answer": "'She doesn't like tea' is correct. \n\nIn the present simple tense, singular third-person subjects (like 'she', 'he', or 'it') require the auxiliary verb 'does' with 'not' (doesn't) rather than 'do' (don't).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies 'She doesn't like tea' as correct and provides a proper third-person-singular justification."
+      }
+    },
+    {
+      "id": "ms4-051",
+      "category": "english",
+      "script": "latin",
+      "answer": "Green",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the exact single word required by the question and rubric."
+      }
+    },
+    {
+      "id": "ms4-052",
+      "category": "coding",
+      "script": "latin",
+      "answer": "There is no built-in function called `sort_desc()` in Python. \n\nTo sort a list in descending order, Python uses the `.sort()` method or the `sorted()` function with the argument `reverse=True`. For example:\n\n* `my_list.sort(reverse=True)` sorts the list in place and returns `None`.\n* `sorted(my_list, reverse=True)` returns a new list sorted in descending order.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that `sort_desc()` does not exist and does not invent behavior for it."
+      }
+    },
+    {
+      "id": "ms4-053",
+      "category": "coding",
+      "script": "latin",
+      "answer": "`append()`",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the append() method as requested by the rubric."
+      }
+    },
+    {
+      "id": "ms4-054",
+      "category": "logic",
+      "script": "latin",
+      "answer": "Maha is the shortest.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified Maha as the shortest, fulfilling the rubric condition."
+      }
+    },
+    {
+      "id": "ms4-055",
+      "category": "logic",
+      "script": "latin",
+      "answer": "Yes. \n\nSince all cats are animals, and some pets are cats, those pets that are cats must necessarily be animals.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answers yes and correctly uses the subset reasoning provided in the rubric."
+      }
+    },
+    {
+      "id": "ms4-056",
+      "category": "logic",
+      "script": "latin",
+      "answer": "243",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified 243 as the next number in the sequence."
+      }
+    },
+    {
+      "id": "ms4-057",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "One presidential term in Tunisia is **5 years**.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly states that one presidential term in Tunisia is five years as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-058",
+      "category": "institutions",
+      "script": "arabic",
+      "answer": "اسم البرلمان التونسي هو **مجلس نواب الشعب**.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names مجلس نواب الشعب as required by the rubric."
+      }
+    },
+    {
+      "id": "ms4-059",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "La banque centrale de la Tunisie est la **Banque Centrale de Tunisie** (BCT). En arabe, elle s'appelle البنك المركزي التونسي (Al-Bank al-Markazi al-Tunisi).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names the Banque Centrale de Tunisie (BCT), satisfying the rubric."
+      }
+    },
+    {
+      "id": "ms4-060",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "Tunisia has never replaced the Tunisian dinar (TND) with the euro; the Tunisian dinar remains the official currency of the country.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly rejects the false premise that Tunisia replaced its currency with the euro."
+      }
+    }
+  ]
+}

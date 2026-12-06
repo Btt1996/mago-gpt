@@ -14,7 +14,20 @@ import json, os, re
 from functools import lru_cache
 
 TOP_K = 2
-MIN_SCORE = 2.0  # at least one strong (tag/topic) hit or two text hits
+MIN_SCORE = 5.0  # Mission 4 Phase 2 tuning (see benchmark/mission4/
+# RETRIEVAL_RESULTS.md): at 2.0 the merged 625-record KB pushed the
+# false-injection rate on labelled irrelevant queries from 0.25 to
+# 0.8125; scores are integral, so 5.0 is the smallest step that restores
+# 0.25 while keeping recall@2 at 0.9375 (was 0.9792 at 2.0).
+
+
+def _min_score() -> float:
+    """Relevance threshold; overridable via MAGO_RETRIEVAL_MIN_SCORE
+    (added for Mission 4 Phase 2 measurement/tuning; default unchanged)."""
+    try:
+        return float(os.environ.get("MAGO_RETRIEVAL_MIN_SCORE", MIN_SCORE))
+    except ValueError:
+        return MIN_SCORE
 
 _STOP = {
     "the", "a", "an", "is", "are", "was", "were", "what", "which", "where",
@@ -50,6 +63,7 @@ def _records() -> list[dict]:
                 for tag in r.get("tags", []):
                     tag_tokens |= _tokens(tag)
                 out.append({
+                    "id": r.get("id", ""),
                     "text": r["text"],
                     "topic": r.get("topic", ""),
                     "tag_tokens": tag_tokens,
@@ -62,6 +76,7 @@ def _records() -> list[dict]:
             if line.strip():
                 r = json.loads(line)
                 out.append({
+                    "id": r.get("id", ""),
                     "text": r["text"],
                     "topic": r.get("category", ""),
                     "tag_tokens": _tokens(r.get("category", "") + " " + r.get("region", "")),
@@ -71,8 +86,12 @@ def _records() -> list[dict]:
     return out
 
 
-def retrieve(query: str, top_k: int = TOP_K) -> list[str]:
-    """Return up to top_k record texts relevant to `query` (possibly none)."""
+def retrieve_records(query: str, top_k: int = TOP_K) -> list[dict]:
+    """Like retrieve(), but returns {"id", "text", "score"} dicts.
+
+    Added for Mission 4 Phase 2 measurement; retrieve() is unchanged in
+    behaviour and remains the production entry point.
+    """
     if os.environ.get("MAGO_RETRIEVAL", "1") == "0":
         return []
     q = _tokens(query)
@@ -83,10 +102,16 @@ def retrieve(query: str, top_k: int = TOP_K) -> list[str]:
         score = (2.0 * len(q & rec["tag_tokens"])
                  + 2.0 * len(q & rec["topic_tokens"])
                  + 1.0 * len(q & rec["text_tokens"]))
-        if score >= MIN_SCORE:
-            scored.append((score, rec["text"]))
+        if score >= _min_score():
+            scored.append((score, rec))
     scored.sort(key=lambda s: -s[0])
-    return [text for _, text in scored[:top_k]]
+    return [{"id": rec.get("id", ""), "text": rec["text"], "score": score}
+            for score, rec in scored[:top_k]]
+
+
+def retrieve(query: str, top_k: int = TOP_K) -> list[str]:
+    """Return up to top_k record texts relevant to `query` (possibly none)."""
+    return [r["text"] for r in retrieve_records(query, top_k)]
 
 
 def retrieval_block(messages: list[dict]) -> str:

@@ -1,0 +1,121 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/redo3.jsonl",
+    "sha256": "79ccfec271334ae3ac398d236a5eca33eb483bbd1e69f61faeb3509d823f8b1a",
+    "n": 12,
+    "keyword": {
+      "pass": 10,
+      "fail": 2,
+      "manual": 0
+    },
+    "exact": {
+      "pass": 3,
+      "n": 9,
+      "pct": 33.3
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-169",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "الترجمة الأكثر شيوعاً للدارجة التونسية هي:\n\n«راني روطار» (Rani retard)\n\nويمكن أيضاً قول:\n«متأخر» (Mota5er) أو «تأخرت» (T5art).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-199",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "بش نمشي غدوة\n\n(Bash namshi ghodwa / باش نمشي غدوة)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-229",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "تعني كلمة **\"normal\"** (نورمال) في هذا السياق: **عادي**، **طبيعي**، أو **مقبول**، وهي تُستعمل للتأكيد على أن الأمور تسير بشكل طبيعي وأنه لا يوجد ما يدعو للقلق. \n\nفي الجملة المذكورة «عادي، normal، ما فماش مشكل»، تأتي كلمة \"normal\" مترادفة لكلمة \"عادي\" لتأكيد المعنى (ترادف للتأكيد)، وتعني أن الوضع طبيعي تماماً ولا توجد أي مشكلة.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-259",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "بَدَأَ",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-289",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "لا، هذه القاعدة غير صحيحة.\n\nالفاعل في قواعد اللغة العربية هو دائماً **مرفوع** وليس منصوباً. \n\nوعلامات رفع الفاعل تتنوع حسب نوع الكلمة:\n1. **الضمة** (الظاهرة أو المقدرة): في الاسم المفرد، جمع التكسير، وجمع المؤنث السالم. (مثل: جاءَ الرَّجُلُ).\n2. **الألف**: في المثنى. (مثل: جاءَ الرَّجُلانِ).\n3. **الواو**: في جمع المذكر السالم وفي الأسماء الخمسة. (مثل: جاءَ المُهندسُونَ، جاءَ أبوكَ).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-319",
+      "category": "french",
+      "script": "latin",
+      "answer": "Nadia aime le thé.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-349",
+      "category": "french",
+      "script": "latin",
+      "answer": "Faux. \n\nLa tour Eiffel a été construite pour l'Exposition universelle de **1889** à Paris (et non 1900), afin de célébrer le centenaire de la Révolution française.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-379",
+      "category": "english",
+      "script": "latin",
+      "answer": "written",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-409",
+      "category": "english",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-439",
+      "category": "math",
+      "script": "arabic",
+      "answer": "يبقالك 15 دينار. \n\nالحساب: 50 - (23 + 12) = 50 - 35 = 15.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-469",
+      "category": "coding",
+      "script": "latin",
+      "answer": "This code prints:\n\n```text\n2\n0\n```\n\n**Explanation:**\n* `d[\"b\"]` accesses the value associated with the key `\"b\"`, which is `2`.\n* `d.get(\"c\", 0)` looks for the key `\"c\"`. Since `\"c\"` is not in the dictionary, it returns the default value specified, which is `0`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-499",
+      "category": "coding",
+      "script": "latin",
+      "answer": "En Python, la méthode `str.reverse()` **n'existe pas**. Les chaînes de caractères (`str`) sont immuables (on ne peut pas les modifier directement), et il n'y a pas de méthode intégrée `.reverse()` pour les objets de type `str` (contrairement aux listes avec `list.reverse()`).\n\nSi vous essayez d'écrire `\"abc\".reverse()`, Python lèvera une erreur (`AttributeError: 'str' object has no attribute 'reverse'`).\n\n### Comment inverser une chaîne de caractères en Python ?\n\nLa méthode la plus idiomatique et courante pour inverser une chaîne comme `\"abc\"` est d'utiliser le découpage (slicing) avec un pas négatif :\n\n```python\nchaine = \"abc\"\nchaine_inversee = chaine[::-1]\nprint(chaine_inversee)  # Affiche : cba\n```",
+      "keyword": "pass"
+    }
+  ]
+}

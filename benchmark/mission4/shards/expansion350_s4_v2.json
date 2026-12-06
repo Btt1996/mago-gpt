@@ -1,0 +1,478 @@
+{
+  "summary": {
+    "questions_file": "mission4/shards/shard4.jsonl",
+    "sha256": "e22dfdacbff604e0988a268cdc590e70c7a7d287c8a34329acf170bd8dd3052e",
+    "n": 58,
+    "keyword": {
+      "pass": 34,
+      "fail": 14,
+      "manual": 10
+    },
+    "exact": {
+      "pass": 14,
+      "n": 44,
+      "pct": 31.8
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-155",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلنا",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-161",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "خمستاش (khamstach)",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-167",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "هذا السؤال بالعامية التونسية يسأل ببساطة عما إذا كان الباب مفتوحاً أم مغلقاً. \n\n* **محلول (Mahloul):** مفتوح.\n* **مسكّر (Mskár):** مغلق. \n\nإذن، المعنى المقصود هو: \"هل الباب مفتوح أم مغلق؟\"",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-173",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «نرقد» في هذه الجملة هو **أخلد إلى النوم** (أو أذهب للنوم). \n\nومعنى الجملة كاملاً هو: أذهب للنوم كل ليلة في حدود الساعة العاشرة.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-179",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "عين\nيد\nرأس",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-185",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «خال» لها معنيان مختلفان حسب السياق:\n\n1. **الأخ الأكبر (أو أخ الأُم):** المعنى الفصيح والمعروف في الدارجة وهو شقيق الأم.\n2. **الخال (الشامة أو الحسن):** العلامة السوداء أو البنية اللون التي توجد على الجلد (تسمى بالدارجة \"شامة\" أو \"خالة\").",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-191",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أهلاً بك. الكلمة التي يعوضونها بـ«أهوة» (أو أهو) هي في الأصل **«هاو»** (أو **هاهو**)، وتُستخدم للإشارة أو التنبيه بمعنى \"ها هو ذا\" أو \"انظر\". \n\nوفي بعض السياقات العتيقة في العاصمة، قد تستخدم أيضاً للدلالة على القهوة (العربية أو التونسية)، حيث ينطقها البعض بطريقة مميزة، لكن معناها الأصلي والأكثر شيوعاً كأداة تنبيه هو **هاو** (وهو تعبير تونسي أصيل للتأكيد والإشارة).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-197",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-203",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "\"I am sick\" or \"I am ill\" (ana maridh / أنا مريض)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-209",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In Tunisian Derja, the difference between **\"sokkar\"** and **\"sakkar\"** comes down to vocalization (shadda) and context. They mean completely different things:\n\n1. **سُكَّر (Sokkar)** — Sugar (the sweet substance you put in coffee or tea).\n   * *Example:* «حطلي شوية **سُكَّر** في القهوة» (Put a little **sugar** in my coffee).\n\n2. **سَكَّر (Sakkar)** — He closed / Shut (a verb in the past tense, meaning to close a door, a shop, etc.).\n   * *Example:* «**سَكَّر** الباب وراك» (**Close** the door behind you).\n\nIn writing (especially in Arabizi or unvocalized Arabic), they look very similar, but the vowel sound and the doubling of the letter **'k'** (indicated by the shadda in Arabic script) change the meaning entirely between a noun (sugar) and a verb (to close).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-215",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Ma nfhemch (ما نفهمش)\n\nWela \"Mani fehem chay\" (ماني فاهم شي) ken tحب تقول \"I don't understand anything\".",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-221",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "ستنتظره تقريباً خمس دقائق (5 دقائق).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-227",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-233",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-239",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "شَجَرَتَانِ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-245",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مهندسة",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-251",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "عمل «إنّ» في الجملة الاسمية هو نصب المبتدأ ويسمى اسمها، وترفع الخبر ويسمى خبرها.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-257",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ضد كلمة «غنيّ» هو **فَقِير** (فقير).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-263",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "اسمُ المفعول من الفعل «فَتَحَ» هو:\nمَفْتُوح",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-269",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "التصحيح: «مَرَرْتُ بِأَخِيكَ فِي السُّوقِ».\n\nالسبب: «أخيك» اسم مجرور بالباء وعلامة جره الياء لأنه من الأسماء الستة (أو الخمسة)، وهو مضاف والكاف ضمير متصل مبني في محل جر مضاف إليه.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-275",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "\"We traveled to the south by train.\" (alternatively: \"We travelled to the south by train.\")",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-281",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "نستنتج أن الطقس ماطر (ممطر).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-287",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "bārid (بَارِد)",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-293",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "معنى كلمة «عين» في اللغة العربية يعتمد على السياق الذي وردت فيه، فلها معانٍ متعددة، من أبرزها:\n\n1. **العضو البصري:** عُضو الرؤية في الإنسان والحيوان.\n2. **الينبوع:** عين الماء أو النبع الجاري.\n3. **الذات أو النفس:** يقال \"جاء فلان عينه\" أي ذاته.\n4. **الرئيس أو السيد:** يقال \"عين القوم\" أي سيدهم وكبيرهم.\n5. **المال الحاضر:** يقال \"باعه بالعين\" أي نقداً.\n6. **الجاسوس:** عين القوم أي طليعتهم أو من يأتيهم بالأخبار.\n\nوتجمع كلمة «عين» في اللغة على: **أَعْيُن**، و**عُيُون**، و**عِيَان**.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-299",
+      "category": "french",
+      "script": "latin",
+      "answer": "",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-305",
+      "category": "french",
+      "script": "latin",
+      "answer": "« Je n'ai rien à dire. »",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-311",
+      "category": "french",
+      "script": "latin",
+      "answer": "On appelle la femelle du cheval **une jument**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-317",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le site tunisien qui abrite l'un des plus grands amphithéâtres romains encore debout est **El Jem** (قصر الجم - *El Djem*).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-323",
+      "category": "french",
+      "script": "latin",
+      "answer": "Oui. \n\nMinou est un chat, et la règle générale énonce que tous les chats sont des animaux. Par conséquent, Minou fait nécessairement partie des animaux.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-329",
+      "category": "french",
+      "script": "latin",
+      "answer": "1. Apple\n2. Banana\n3. Orange",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-335",
+      "category": "french",
+      "script": "latin",
+      "answer": "\"We visited the museum yesterday.\"",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-341",
+      "category": "french",
+      "script": "mixed",
+      "answer": "Je veux aller à la mer.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-347",
+      "category": "french",
+      "script": "latin",
+      "answer": "L'expression « vendre la peau du lion avant de l'avoir tué » signifie **compter sur un succès ou un gain avant qu'il ne soit réellement acquis**. \n\nElle s'utilise pour mettre en garde quelqu'un qui fait des plans sur la comète, prend de l'avance ou prend ses désirs pour des réalités, alors que l'événement incertain n'est pas encore réalisé (similaire à l'anglais *\"don't count your chickens before they hatch\"*).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-353",
+      "category": "french",
+      "script": "latin",
+      "answer": "Je ne connais ni votre nom ni la ville où vous habitez, car je n'ai pas accès à vos informations personnelles.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-359",
+      "category": "english",
+      "script": "latin",
+      "answer": "Tokyo",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-365",
+      "category": "english",
+      "script": "latin",
+      "answer": "The pancreas produces insulin.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-371",
+      "category": "english",
+      "script": "latin",
+      "answer": "The traditional red felt cap worn by men in Tunisia is called the **chechia** (الشاشية). \n\nMade by artisans in the Souk el Chechia within the medina of Tunis, it remains a strong symbol of traditional Tunisian dress, worn today by older men and at weddings, religious festivals, and official ceremonies.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-377",
+      "category": "english",
+      "script": "latin",
+      "answer": "An",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-383",
+      "category": "english",
+      "script": "latin",
+      "answer": "Run.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-389",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"I want to drink coffee\" (or \"I'd like to drink coffee\").",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-395",
+      "category": "english",
+      "script": "latin",
+      "answer": "Sunday",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-401",
+      "category": "english",
+      "script": "latin",
+      "answer": "Yes. \n\nReason: Since all cats are mammals, and some pets belong to the category of cats, those specific pets must necessarily fall within the category of mammals.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-407",
+      "category": "english",
+      "script": "latin",
+      "answer": "Chlorophyll breaks down, revealing other pigments.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-413",
+      "category": "english",
+      "script": "latin",
+      "answer": "I am not sure, as the year 2040 has not happened yet, so no Nobel Prize in Literature has been awarded for that year.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-419",
+      "category": "english",
+      "script": "latin",
+      "answer": "I am not sure which list you are referring to. Could you please specify which list or topic you mean?",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-425",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "مرحباً! بصفتي ماغو جي بي تي (MAGO GPT)، مساعدك الذكي المولود في قرطاج، أُجيبك عن سؤالك:\n\nالكرومرية (Cromerien) ليست منطقة جغرافية أو مدينة في تونس، بل هي **مرحلة جيولوجية** أو فترة من العصور القديمة تعود إلى العصر الحجري القديم الأسفل (البليستوسين الأوسط)، وتحديداً بين حوالي 450,000 و800,000 سنة مضت. \n\nأمّا في **تونس**، فترتبط المواقع التي تعود إلى هذه الفترة أو الفترات القريبة منها (مثل العصر الحجري القديم) بعدة مواقع أثرية هامة وُجدت فيها آثار تواجد بشري وأدوات حجرية، ومن أبرزها:\n- **منطقة الأقطاش** (بنزرت)\n- **سيدي الحاني** (سوسة)\n- وبعض المواقع في الجنوب التونسي وحوض قفصة.\n\n*Intelligence born in Carthage.*",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-431",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "Under Tunisia's 2022 constitution, the parliament is bicameral, consisting of two chambers:\n\n1. **Assembly of the Representatives of the People** (مجلس نواب الشعب, *Majlis Nuwwāb ash-Sha‘b*) — the directly elected lower house.\n2. **National Council of Regions and Districts** (المجلس الوطني للأقاليم والجهات, *Al-Majlis al-Waṭanī lil-Aqālīm wal-Jihāt*) — the upper house representing regional and local authorities.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-437",
+      "category": "math",
+      "script": "latin",
+      "answer": "30 % men 90 yjiw 27.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-443",
+      "category": "math",
+      "script": "latin",
+      "answer": "Karim pays 29 dinars in total (29 DT). \n\nHere is the breakdown:\n* Notebooks: 4 × 6 dinars = 24 dinars\n* Pen: 1 × 5 dinars = 5 dinars\n* Total: 24 + 5 = 29 dinars",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-449",
+      "category": "math",
+      "script": "arabizi",
+      "answer": "Lezemha 3 se3at (3 hours). \n\nCalcul: 270 km / 90 km/h = 3 se3at.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-455",
+      "category": "logic",
+      "script": "arabic",
+      "answer": "نعم. بما أن كل المربعات مستطيلات، فإن هذا المربع هو أيضاً مستطيل.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-461",
+      "category": "coding",
+      "script": "latin",
+      "answer": "`3 1`",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-467",
+      "category": "coding",
+      "script": "latin",
+      "answer": "True\nFalse",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-473",
+      "category": "coding",
+      "script": "latin",
+      "answer": "It raises an `IndexError: list index out of range`. \n\n**Why it happens:**\nThe list `names` now has 3 elements (indices `0`, `1`, and `2`). When you try to access `names[3]`, you are asking for a fourth element that does not exist yet.\n\n**How to fix it:**\nIf you want to print the newly added name (\"Omar\"), access it using index `2`, or print the whole list:\n\n```python\nnames = [\"Ali\", \"Sara\"]\nnames.append(\"Omar\")\nprint(names[2])  # Prints \"Omar\"\n# OR\nprint(names)     # Prints ['Ali', 'Sara', 'Omar']\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-479",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```python\ndef maximum(a, b):\n    return a if a > b else b\n```",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-485",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Here is a simple and efficient Python function to sort data using Python's built-in `sorted()` method:\n\n```python\ndef sort_data(data, reverse=False):\n    \"\"\"Sorts a list or iterable of data.\n\n    Parameters:\n    - data: The iterable to sort (e.g., list of numbers or strings).\n    - reverse: If True, sorts in descending order (default is ascending).\n\n    Returns:\n    - A new sorted list.\n    \"\"\"\n    return sorted(data, reverse=reverse)\n\n\n# Example usage:\nnumbers = [5, 2, 9, 1, 5, 6]\nprint(sort_data(numbers))  # Output: [1, 2, 5, 5, 6, 9]\nprint(sort_data(numbers, reverse=True))  # Output: [9, 6, 5, 5, 2, 1]\n```\n\nIf you need to sort a list **in-place** (which modifies the original list and saves memory), you can use the `.sort()` method instead:\n\n```python\ndef sort_data_in_place(data, reverse=False):\n    data.sort(reverse=reverse)\n    return data\n``` \n\n*Intelligence born in Carthage.*",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-491",
+      "category": "coding",
+      "script": "latin",
+      "answer": "`git add`",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-497",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Actually, Python lists do not have a built-in `.shuffle()` method. \n\nTo shuffle a list in Python, you use the `shuffle()` function from the built-in `random` module, which modifies the list in place. \n\nHere is how you use it to shuffle the list `[1, 2, 3]`:\n\n```python\nimport random\n\nmy_list = [1, 2, 3]\nrandom.shuffle(my_list)\nprint(my_list)  # Output will be a random permutation, e.g., [3, 1, 2]\n```",
+      "keyword": "fail"
+    }
+  ]
+}

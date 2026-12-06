@@ -110,3 +110,17 @@ Full 50-question run, 0 errors, 2 manual-review (excluded from both scores, same
 - Results (all on Gemini free tier, $0): original benchmark keyword 85.4% → 89.6% (43/48; target 46/48 NOT met on the legacy instrument — remaining 5 fails all verified semantically correct); original v2 judge 50/50; sealed held-out set (frozen by hash before optimisation) judge 96.0% (48/50), human-reviewed 98.0% (49/50), hallucination traps 4/4 refused, 0 hallucination flags. Derja: judge 8/8 (no semantic regression); keyword 6/7 on one run (single-item terse-answer artifact, disclosed in the mission report).
 - Benchmark expanded 50 → 150 questions (keyword run on the 100 new, never-optimised questions: 85.0% — keyword instrument only, not v2-judged).
 - Full report: benchmark/mission3/MISSION3_REPORT.md.
+
+## Update — 2026-12-06, Mission 4: Independent Validation, Knowledge Expansion & Production Readiness
+
+Full report: `MISSION_4_REPORT.md` (repo root). Branch `mission4`.
+
+- **Phase 0:** Mission 3 fully re-verified from artifacts (all scores reproduced, held-out hash intact, 48 tests re-run green). New finding AUD-028: 3 duplicate pairs in the legacy 150.
+- **Benchmark 150 → 500:** 350 new questions, all independently second-pass reviewed (no expected answer factually wrong; ~86 scoring-layer fixes; math re-computed 25/25; code executed). New sealed 60-question set frozen by sha256 before optimisation and evaluated exactly once: keyword 96.2%, judge 96.7% (context-corrected), 1 genuine hallucination flag.
+- **Expansion-350 results:** keyword 85.0% (255/300 auto), exact-match 42.2%, Gemini-judge sample 95.9% (n=170), human-adjusted 94.5% (n=217). Original-150 scores stand as reproduced in Phase 0 (keyword 86.5%).
+- **Corpus 24 → 625 retrievable records** (340 verified factual + 261 authored-example + 24 legacy; 17 needs-review held out). Retrieval threshold 2.0→5.0 on a labelled set: P@2 0.14→0.64, R@2 0.94, false-injection back to 0.25. Shortfall vs 1,000 documented with evidence in the mission report.
+- **Independent evaluation:** cross-family judge (FreeModel, identity unverified) agreed with the Gemini judge 96.1% (n=206) before a provider token ceiling stopped it at 332/350 (90.4% pass); Pollinations judge blocked by shared-IP quota — documented, script ready. Human (team) review upheld the judge on 94–100% of reviewed items; **no native-speaker panel exists — stated plainly**. Headline finding (AUD-030, HIGH): the model invents meanings for unfamiliar Derja expressions instead of expressing uncertainty — confirmed by adversarial suite (fake-Derja 3/4 flagged), judge flags, and human review.
+- **Adversarial suite:** 43 cases live-run — injection leak-free 8/8, correct refusal 84.6% (22/26), hallucination-flagged 7.0%, contradiction instruction-following 1/4, consistency 5/5.
+- **Performance:** demo p50 413 ms; Gemini via API p50 1,552 ms (n=10); streaming 30/30 complete; rate limiter verified (429 at #21, Retry-After 58); context window = most recent 20 verified, not turn-aligned (AUD-031).
+- **Deployment prep (no deployment):** docs/deployment.md (free-tier architecture, env inventory, AUD-007 Option-A auth plan, SQLite persistence design, pre-launch gate) + DRAFT legal docs. New findings AUD-029 (Dockerfile omits corpus), AUD-030, AUD-031.
+- **Tests:** API 52 passed; benchmark + adversarial offline 15 passed, 4 xfailed. **API expenditure: $0.** Production verdict unchanged: NOT READY (auth AUD-007 still open).

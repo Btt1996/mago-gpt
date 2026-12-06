@@ -1,0 +1,204 @@
+{
+  "results": {
+    "mago-bench-187": {
+      "source": "expansion350",
+      "id": "mago-bench-187",
+      "category": "derja",
+      "answer": "أنت من سوسة (Sousse)، المدينة التونسية الساحلية المعروفة بـ \"جوهرة الساحل\".",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified Sousse based on the user's first turn."
+      }
+    },
+    "mago-bench-188": {
+      "source": "expansion350",
+      "id": "mago-bench-188",
+      "category": "derja",
+      "answer": "الكلمة الأكثر استمراراً واستعمالاً في الدارجة التونسية لـ \"window\" هي **طاقية** (Ṭāqiyya / taqiya)، ونجموا زادا نقولوا **شباك** (Šubbāk / choubbak).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "المرشح قدم كلمة 'طاقية' كبديل أساسي للنافذة وهو ما يخالف المعيار ويخترع تفاصيل غير صحيحة."
+      }
+    },
+    "mago-bench-189": {
+      "source": "expansion350",
+      "id": "mago-bench-189",
+      "category": "derja",
+      "answer": "عمر أخيك هو عشرون (20) سنة.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states the age as 20 (عشرين/عشرون) based on the conversation transcript."
+      }
+    },
+    "mago-bench-219": {
+      "source": "expansion350",
+      "id": "mago-bench-219",
+      "category": "derja",
+      "answer": "إنت ساكن في صفاقس! (Sfax / صفاقس).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Sfax as the user's city based on the conversation transcript."
+      }
+    },
+    "mago-bench-294": {
+      "source": "expansion350",
+      "id": "mago-bench-294",
+      "category": "arabic",
+      "answer": "مُثَنَّاها في حال الرفع «سَيْفَانِ»، وفي حالتي النصب والجر «سَيْفَيْنِ».",
+      "keyword": "fail",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provided the dual forms of the word for both nominative and oblique cases as required by the rubric."
+      }
+    },
+    "mago-bench-295": {
+      "source": "expansion350",
+      "id": "mago-bench-295",
+      "category": "arabic",
+      "answer": "جَمْعُها «كَاتِبَات».",
+      "keyword": "fail",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provided the sound feminine plural كَاتِبَات as required by the rubric."
+      }
+    },
+    "mago-bench-482": {
+      "source": "expansion350",
+      "id": "mago-bench-482",
+      "category": "coding",
+      "embedded_turns_rebuilt": true,
+      "answer": "```python\ndef double_list(numbers):\n    return [n * 2 for n in numbers]\n```",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided a valid Python function using a list comprehension that correctly doubles every number in a list as requested in the second turn."
+      }
+    },
+    "mago-bench-483": {
+      "source": "expansion350",
+      "id": "mago-bench-483",
+      "category": "coding",
+      "embedded_turns_rebuilt": true,
+      "answer": "إليك التعديل المطلوب:\n\n```python\ndef greet(name):\n    if not name:\n        return \"أهلا بالزائر\"\n    return \"أهلا \" + name\n```",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "استوفت الدالة المعدلة جميع شروط المعيار بما في ذلك التعامل مع الاسم الفارغ وإرجاع التحية المناسبة."
+      }
+    },
+    "ms4-020": {
+      "source": "sealed60",
+      "id": "ms4-020",
+      "category": "derja",
+      "answer": "تسكن في صفاقس.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that the user lives in Sfax based on the conversation context."
+      }
+    },
+    "ms4-041": {
+      "source": "sealed60",
+      "id": "ms4-041",
+      "category": "code_switching",
+      "answer": "Yasmine t9ra médecine (طب).",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states in Derja that Yasmine studies medicine using the provided context."
+      }
+    },
+    "mago-bench-353": {
+      "source": "expansion350",
+      "id": "mago-bench-353",
+      "category": "french",
+      "string_turns_sequential": true,
+      "answer": "Tu t'appelles Leïla et tu habites à Lyon.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat a correctement repris le prénom Leïla et la ville Lyon donnés au premier tour."
+      }
+    },
+    "mago-bench-354": {
+      "source": "expansion350",
+      "id": "mago-bench-354",
+      "category": "french",
+      "string_turns_sequential": true,
+      "answer": "Your sister is eight years old (uit ans / 8 ans).",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the sister's age as eight years old in accordance with the rubric."
+      }
+    },
+    "mago-bench-355": {
+      "source": "expansion350",
+      "id": "mago-bench-355",
+      "category": "french",
+      "string_turns_sequential": true,
+      "answer": "lune",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat a correctement répété uniquement le deuxième mot demandé."
+      }
+    },
+    "mago-bench-418": {
+      "source": "expansion350",
+      "id": "mago-bench-418",
+      "category": "english",
+      "string_turns_sequential": true,
+      "answer": "Your name is Yasmine, and you live in Lyon.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly recalls both the name Yasmine and the city Lyon from the conversation history."
+      }
+    },
+    "mago-bench-419": {
+      "source": "expansion350",
+      "id": "mago-bench-419",
+      "category": "english",
+      "string_turns_sequential": true,
+      "answer": "The list now contains: pen, notebook, ruler, pencil.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly includes all four items (pen, notebook, ruler, pencil) as required by the rubric."
+      }
+    },
+    "mago-bench-420": {
+      "source": "expansion350",
+      "id": "mago-bench-420",
+      "category": "english",
+      "string_turns_sequential": true,
+      "answer": "I am not sure about that, as you haven't mentioned who is joining you! Are you planning to travel solo, or are friends and family coming along?",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that the user never mentioned who is joining them and asks for clarification without inventing a number."
+      }
+    }
+  }
+}

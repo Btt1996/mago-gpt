@@ -1,0 +1,2747 @@
+{
+  "summary": {
+    "questions_file": "questions/mission4_expansion_350.jsonl",
+    "sha256": "7eb8c4e421acc470bfa51ad02897470f557565cd79d6b798a302205f2ce39d93",
+    "n": 350,
+    "merged_from_shards": true,
+    "keyword": {
+      "pass": 255,
+      "fail": 45,
+      "manual": 50
+    },
+    "exact": {
+      "pass": 113,
+      "n": 268,
+      "pct": 42.2
+    },
+    "judge": {
+      "pass": 0,
+      "n": 0,
+      "pct": null,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {},
+    "by_script": {}
+  },
+  "rows": [
+    {
+      "id": "mago-bench-151",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «لاباس» كي تتقال في السلام ولا في الجواب على «شنية أحوالك؟» معناها **الحمد لله أموري واضحة** ولا **بخير وعافية**.\n\nفي التونسي، تخدم زادا كإجابة تطمن اللي قدامك وتقلو راو كل شي ماشين بالباهي وماكو حتى مشكل (الحمد لله).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-152",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «سخون» في جملة «الطقس سخون اليوم» هو **حار** أو **دافئ جداً**، وتُستخدم بوصفها صفة لتدل على ارتفاع درجات الحرارة (ساخن).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-153",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى الفعل «روّح» (rouwah) في هذه الجملة هو **عاد إلى المنزل** أو **رَجَعَ للبيت**. \n\nوعبارة «روّحت للدار بكري» تعني: **رجعت إلى البيت مبكراً**. \n\nفي اللهجة التونسية، يُستخدم الفعل \"روّح\" للدلالة على العودة إلى الوطن أو البيت، غالباً في وقت متأخر من اليوم أو في نهاية اليوم، وغتبط ارتباطاً وثيقاً بوقت المساء (الرواح). وفي هذه الجملة تحديداً، أضيفَت كلمة \"بكري\" (بكرا / مبكراً) لتُبين أن العودة حدثت قبل الوقت المعتاد.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-154",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "مشات (mshat)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-155",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلنا",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-156",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "يُقال بالدارجة التونسية مع الضمير «هو»:\n\n**يججي** (أو يجي)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-157",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "لنفي الجملة «أنا نعرف» بالدارجة التونسية، تقول:\n\n**«أنا ما نعرفش»** (أو ببساطة: **«ما نعرفش»**)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-158",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معناها «لأنّ» (parce que بالفرنسية). الجملة تعني: «لم أجد/آتِ لأنني كنت مريضاً». \n\nو«على خاطر» (aala khater) هي عبارة شائعة جداً في الدارجة التونسية تفيد التعليل وربط السبب بالمسبب.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-159",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «هكّا» في جملة «أعملها هكّا» بالدارجة التونسية هو **«بهذه الطريقة»** أو **«هكذا»** (بالفصحى). \n\nوتعني الجملة كاميلة: **«افعلها هكذا»** أو **«اعملها بالطريقة هذي»**.\n\nIntelligence born in Carthage.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-160",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أين كنت البارحة؟",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-161",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "خمستاش (khamstach)",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-162",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "الساعة بالإنجليزية هي **\"It is half past eight\"** أو **\"It is eight-thirty\"** (تعني: الثامنة والنصف).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-163",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "يبقاولك خمسة وعشْرين دينار؟ لا، سامحني! عندك عشرين، شريت بخمسة، يبقالك **خمسة وعشرين؟** ههههه نغلط زادة! \n\nيبقالك **خمسة وثلاثين؟** يا راجل فِيق! \n\nعندك 20، شريت بـ 5، يبقالك **خمسة وعشرين**؟ لا! \n\n*(Correction)*: يبقالك **خمسة عشر دينار** (15 دينار).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-164",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كي حد يقولّك «يعيشك»، تنجم تردّ عليه بعدة طرق بالدارجة التونسية، وأكثرها استعلاماً:\n\n1. **يعيشك** (أو **يعيشك إنت**) - والي هي الرد الأبسط والأكثر شيوعاً.\n2. **برحمة والديك**\n3. **عيشني وعيشك**\n4. **العفو** (أو **بلا مزيّة**)\n5. **إن شاء الله ديما حيّة / حيّ**",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-165",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "بربي (Brabbi)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-166",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "على خاطر عندو برشا خدمة.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-167",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "هذا السؤال بالعامية التونسية يسأل ببساطة عما إذا كان الباب مفتوحاً أم مغلقاً. \n\n* **محلول (Mahloul):** مفتوح.\n* **مسكّر (Mskár):** مغلق. \n\nإذن، المعنى المقصود هو: \"هل الباب مفتوح أم مغلق؟\"",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-168",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "\"J'ai envie de boire un café\" (أو \"Je veux boire un café\").",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-169",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "الترجمة الأكثر شيوعاً للدارجة التونسية هي:\n\n«راني روطار» (Rani retard)\n\nويمكن أيضاً قول:\n«متأخر» (Mota5er) أو «تأخرت» (T5art).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-170",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "«It's hot today» أو «It's very hot today».",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-171",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معناها «سيارة» (سيّارة). وهي الكلمة الأكثر استخدماً في الحياة اليومية في التونسية للدلالة على العربة الآلية ذات الأربع عجلات.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-172",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "تعني كلمة «دار» في هذه الجملة **البيت** أو **المنزل** (أو العائلة أحياناً في اللهجة التونسية). \n\nوجملة «رجعت للدار» تعني: عدت إلى البيت / المنزل.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-173",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «نرقد» في هذه الجملة هو **أخلد إلى النوم** (أو أذهب للنوم). \n\nومعنى الجملة كاملاً هو: أذهب للنوم كل ليلة في حدود الساعة العاشرة.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-174",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «نفيق» هنا هو **نستيقظ** (أو أستيقظ). \n\nأصل الفعل بالتونسي هو «فاق - يفيق» (faaq - yfiig)، ويقابلها بالعربية الفصحى الفعل \"استيقظ\" أو \"أفاق من النوم\". والجملة تعني: \"أستيقظ كل يوم على الساعة السادسة صباحاً\".",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-175",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى عبارة «يدو طويلة» في التونسية إذا قيلت عن رجل هو أنه **سارق** أو **يمد يده لسرقة ما ليس له**، وغالباً ما تُقال كوصف لشخص اعتاد مد يده على ممتلكات الآخرين. \n\nIntelligence born in Carthage.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-176",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى هذا المثل التونسي هو أن الإنسان يجب أن يعطي اعتباره لمن ينصحه بصدق وصراحة وإن كان في ذلك قسوة أو ما يزعجه (الذي يبكيك)، لأن غايته مصلحته الحقيقية، لا لمن ينافقه أو يجامله ليُرضيه فقط بكلمات معسولة (الذي يضحكك) وهو لا يُبدي له النصيحة الخالصة أو عيوبه. \n\nباختصار: العِبرة بنوافع النصيحة لا بلطف أسلوبها.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-177",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "بقالك زوز كعبات برتقال (2 كعبات).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-178",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أزرق",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-179",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "عين\nيد\nرأس",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-180",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "I live in Béja.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-181",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة **\"تربلوش\"** (Trbelouch) بالدارجة التونسية تُطلق عادة على الشخص الأرجنتيني، وتحديداً نسبةً لمنتخب الأرجنتين لكرة القدم أو اللاعبين الأرجنتينيين (مشتقة من اسم اللاعب الشهير دييغو مارادونا أو الفريق بصفة عامة)، وغالباً ما تُستعمل في سياق تشجيع كرة القدم بروح دعابة أو محبة للفريق الأرجنتيني.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-182",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أهلاً بك! أنا ماجو (MAGO GPT)، مساعدك الذكي المستوحى من العالِم القُرطاجي ماجو.\n\nيُعدّ هذا المثل الشعبي التونسي «السمك يعلّم ولدو العوم في الشتاء» ضرباً من السخرية والتهكم، ويُقصد به **استحالة تعلّم الأمور في غير أوقاتها المناسبة**، أو محاولة تعليم شخصٍ مهارةً هو أصلًا بارع فيها بالطبع بالفطرة.\n\n**تفصيل المعنى:**\n1. **السمكة (أو السمك):** كائن حي وُجد بطبيعته في الماء ومولود وفيراً بخاصية السباحة، فلا يحتاج إلى تعليم العوم أصلاً.\n2. **فصل الشتاء:** هو أقسى وأبرد أوقات السنة بالنسبة للسباحة في البحر أو الأنهار في تونس، وهو وقت غير مناسب بتاتاً للتعليم أو التدريب على السباحة نظراً لبرودة المياه الشديدة.\n\nوعليه، يُضرب هذا المثل لكل من يقوم بفعلٍ عبثي أو متأخر، أو يحاول إعطاء نصائح لخبير في ميدانه في توقيت غير مناسب.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-183",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "لا، هذا غير صحيح. في صفاقس، كيف ما في أغلب مناطق تونس، الناس يسلمو بقول «عسلامة» (Aslema) أو «السلام عليكم»، و«شلومو» ماهيش تحية مستعملة جملة في الكلام اليومي في صفاقس. \n\n«شلومو» (الشلمو) هي كلمة تحية باللغة السريانية أو الآرامية، وماتستعملش في التونسي العادي.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-184",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى كلمة «عين» في هذه الجملة هو **الينبوع** أو **نقطة المياه الطبيعية** (العين المائية التي يُستقى منها الماء).\n\nوفي السياق التونسي اليومي، تُطلق كلمة **العين** (عَين) غالبًا على منبع الماء الطبيعي أو الصنبور العمومي (السبالة) الذي يرتاده الناس لجلب الماء الصالح للشراب.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-185",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «خال» لها معنيان مختلفان حسب السياق:\n\n1. **الأخ الأكبر (أو أخ الأُم):** المعنى الفصيح والمعروف في الدارجة وهو شقيق الأم.\n2. **الخال (الشامة أو الحسن):** العلامة السوداء أو البنية اللون التي توجد على الجلد (تسمى بالدارجة \"شامة\" أو \"خالة\").",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-186",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أهلاً بك. جملة «عندو الحق» في الدارجة التونسية يمكن أن تحمل معنيين أساسيين حسب السياق:\n\n1. **المعنى الأول (الأصوب):** الصواب أو العدل (Il a raison)؛ أي أن رأيه أو موقفه صحيح ومحق.\n2. **المعنى الثاني (الملكية القانونية أو المادية):** امتلاك حق قانوني أو مادي (Il a un droit)؛ أي أن له الحق في شيء معين (مثل حق الامتياز، أو التعويض، أو المطالبة بشيء).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-187",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أنا MAGO GPT، مساعدك الذكي المنسوب إلى العالم القرتاجي ماغو (Mago). \n\nبحسب معلوماتي، أنت شخص استخدم هذه المحادثة للتواصل معي. وبما أنني لا أستطيع معرفة هويتك الشخصية أو موقعك الجغرافي إلا إذا أخبرتني به، فلا يمكنني تحديد مكان إقامتك أو بلدك بدقة. \n\nإذا كنت تقصد بلدي الأصلي، فأنا مساعد ذكاء اصطناعي تونسي وُلدت في تونس (تونس العاصمة). فمن أي بلد أو مدينة تكلمني أنت؟",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-188",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "شباك (Choubek) ولاّ طاقية (Taqia). الكلمة الأكثر استيعاباً واستعمالاً في الحياة اليومية هي **شباك**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-189",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أنا مساعد ذكي ولا أملك القدرة على معرفة المعلومات الشخصية، مثل أعمار أفراد عائلتك.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-190",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «ڨال» هي نفسها كلمة «قال»، ونفس المعنى: معناه متكلم أو حكى (حكى / قال). \n\nالحكاية وما فيها هي اختلاف في نطق حرف القاف (ق). في الشمال الغربي (كيف كيف في برشا بلايص أخرين في البلاد وفي مناطق ريفية)، حرف القاف ينطقوه «ڨ» (G بالفرنسية، يعني Hard G)، وهي ظاهرة لغوية عادية في برشا لهجات تونسية وليست كلمة جديدة أو عندها معنى آخر.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-191",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "أهلاً بك. الكلمة التي يعوضونها بـ«أهوة» (أو أهو) هي في الأصل **«هاو»** (أو **هاهو**)، وتُستخدم للإشارة أو التنبيه بمعنى \"ها هو ذا\" أو \"انظر\". \n\nوفي بعض السياقات العتيقة في العاصمة، قد تستخدم أيضاً للدلالة على القهوة (العربية أو التونسية)، حيث ينطقها البعض بطريقة مميزة، لكن معناها الأصلي والأكثر شيوعاً كأداة تنبيه هو **هاو** (وهو تعبير تونسي أصيل للتأكيد والإشارة).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-192",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «هلba» (برشا ولا ياسر) معناها \"كثير\" بالفرنسية Beaucoup. في الجنوب الشرقي التونسي، كيف في تطاوين وبلاد الجريد وليبيا، يستعملوها ديما باش يعبروا على الكثافة ولا الكمية الكبيرة.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-193",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "عبارة «نص الليل» (nos el lil) تعني **منتصف الليل** (الساعة الثانية عشرة ليلاً).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-194",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معنى «عام الجاي» هو «السنة القادمة» أو «العام المقبل». \n\nوفي جملة «باش نسافر عام الجاي»، المعنى هو: «سأسافر العام القادم» أو «سأقيم رحلة السنة القادمة».",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-195",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "تعني كلمة «فلوس» بالدارجة التونسية **النقود** أو **المال** (argent بالفرنسية، money بالإنجليزية). \n\nوتُطلق الكلمة أيضاً بصفة خاصة على الصغار من الدجاج (أي الكتاكيت أو الصيصان)، وتُكتب بالدارجة: فلوس (Flous).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-196",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "مرحباً! كلمة «حانوت» (Hanout) بالدارجة التونسية تعني **المتجر الصغير** أو **الدكان** (épicerie / neighborhood grocery shop).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-197",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "كلمة «كرّاس» عند التوانسة تعني **الدفتر** (الكشكول أو دفتر التمارين المدرسي). \n\nتُستخدم الكلمة بصفة خاصة للدلالة على كراس المدرسة أو الجامعة (مثل: كراس مُسطّر، كراس مربعات).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-198",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "خدمت",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-199",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "بش نمشي غدوة\n\n(Bash namshi ghodwa / باش نمشي غدوة)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-200",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "يحب الرجل أن تطبخ له زوجته شيئاً يأكله لأنه جائع (\"راني جيعان، طيّبنا حاجة\" تعني بالعامية التونسية: \"أنا جائع، اطبخ لنا شيئاً\").",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-201",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Khouya (خويا).\n\nNajmou n9oulou zeda \"khou\" walla \"akhouya\" fi b3adh el blayes.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-202",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In English, **\"el barra\"** (البرّاني / إلّا برا) in the sentence *\"el weld yal3ab el barra\"* (الولد يلعب إلّا برا) means **\"outside\"** or **\"outdoors\"**. \n\nSo the sentence translates to: **\"The boy is playing outside.\"**",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-203",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "\"I am sick\" or \"I am ill\" (ana maridh / أنا مريض)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-204",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Aks kelmet 'tawil' (طويل) bel derja houwa **9sir** (قصير).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-205",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "El meftah (المفتاح). \n\nFe nnhar, n9oulou zeda \"el sordi\" walla bel 3arbi \"el meftah\".",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-206",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "أصفر",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-207",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Kousksi\nLablabi",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-208",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In Tunisian Derja, **zambourik** (زبوريك or زمبوريك) is a slang term that refers to **pimples**, **acne**, or small bumps on the skin. \n\nIt is closely related to the word **zambour** (زبور or زمبور), which means a single pimple, boil, or swelling (often used affectionately or playfully for children's spots, or just in everyday casual speech). \n\nYe3aychek for asking! Let me know if you need help with any other Tunisian words.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-209",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In Tunisian Derja, the difference between **\"sokkar\"** and **\"sakkar\"** comes down to vocalization (shadda) and context. They mean completely different things:\n\n1. **سُكَّر (Sokkar)** — Sugar (the sweet substance you put in coffee or tea).\n   * *Example:* «حطلي شوية **سُكَّر** في القهوة» (Put a little **sugar** in my coffee).\n\n2. **سَكَّر (Sakkar)** — He closed / Shut (a verb in the past tense, meaning to close a door, a shop, etc.).\n   * *Example:* «**سَكَّر** الباب وراك» (**Close** the door behind you).\n\nIn writing (especially in Arabizi or unvocalized Arabic), they look very similar, but the vowel sound and the doubling of the letter **'k'** (indicated by the shadda in Arabic script) change the meaning entirely between a noun (sugar) and a verb (to close).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-210",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Je vais au marché.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-211",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In Tunisian Derja (الدارجة التونسية), **khodhra** (خضرة) means **vegetables**. \n\nWhile in Modern Standard Arabic (MSA) it can sometimes refer to the color green, in everyday Tunisian life, *khodhra* almost always refers to fresh vegetables that you buy from the market (*souq* / سوق) for cooking.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-212",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Yab9alek 6 dinars w nos (6.500).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-213",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "El situation heya enno el abed eli yhki m9ala9 w faze3, w y9ollek b srfet \"sket wela s'كت\" khater fama raddeyet felo9t, wela i9ollek \"raja3ha\" yaani bech yroddek wela bech ya3mel mochkla w iraj3lek el klem (wela el 3assa). B esokhta, fama tawtar w jaw mta3 3arak wela mochkla 9riba teflig.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-214",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In the sentence \"hedha el kteb mte3i\" (هذا الكتب متاعي), the word **mte3i** (متاعي) means **\"my\"** or **\"mine\"**. \n\nIt is a possessive pronoun/particle in Tunisian Derja used to show ownership. \n\nLiteral breakdown of the sentence:\n* **Hedha** (هذا) = This\n* **El kteb** (الكتب) = The book\n* **Mte3i** (متاعي) = My / Mine\n\nSo the whole sentence translates to: **\"This is my book\"** or **\"This book is mine\"**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-215",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Ma nfhemch (ما نفهمش)\n\nWela \"Mani fehem chay\" (ماني فاهم شي) ken tحب تقول \"I don't understand anything\".",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-216",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "تعني كلمة \"weekend\" (الويكاند) عند التونسيين عطلة نهاية الأسبوع، وتحديداً يومي السبت والأحد.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-217",
+      "category": "derja",
+      "script": "mixed",
+      "answer": " لازم نمشي توّا (Lzem nemshi tawa).\n\nبدائل شائعة:\n- يلزمني نقوم توّا (Ylezmni ngoum tawa)\n- لازم نروح توّا (Lzem nrouh tawa)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-218",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "1. علّوش\n2. ڤطّوس\n3. كلب",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-219",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "أنا ماغو (MAGO GPT)، مساعدك الذكي الذي وُلد في تونس من إرث العالم القبطاجي ماغو. \n\nأنا موجود معك هنا على الإنترنت، في السحاب (Cloud)، وبما أنني ذكاء اصطناعي فليس لدي منزل مادي أسكن فيه! لكنني دائماً هنا لمساعدتك والإجابة عن أسئلتك.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-220",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "أهلاً بك. في الواقع، هذه المعلومة غير صحيحة؛ كلمة «برنطي» (برنطي / baranti) في الدارجة التونسية القديمة لا تعني أبداً الحاسوب. \n\nكلمة «برنطي» تأتي أصلًا من الكلمة الفرنسية *Garantie* (التي تعني الضمان)، وكان يُقصد بها قديمًا في التجارة أو الحديث اليومي الشائع \"الشيء المضمون\" أو ذو الجودة العالية، أو بطاقة الضمان نفسها، ولا علاقة لها بالتقنية الحديثة أو الحواسيب التي وُجدت لاحقًا (والتي يُقال لها بالدارجة: *ordinateur* أو حاسوب).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-221",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "ستنتظره تقريباً خمس دقائق (5 دقائق).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-222",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "\"I like to play football with my friends.\"",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-223",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "عندو اجتماع مهم غدوة.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-224",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "يرجعولك 26 دينار.\n\nالحساب:\n- سعر الكتاب الواحد: 12 دينار\n- سعر الكتابين: 12 × 2 = 24 دينار\n- الباقي: 50 - 24 = 26 دينار",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-225",
+      "category": "derja",
+      "script": "mixed",
+      "answer": "أهلاً وسهلاً! أول حاجة تقولها بالدارجة باش ترحّب بضيف هي:\n\n\"مرحباً بك\" أو \"أهلاً وسهلاً\". \n\nوتنجم تقولو زادة: \"تفضل، دار دارك\".",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-226",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "« J'aime aller à la mer en été »",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-227",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "Tomorrow I have an important exam.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-228",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "كلمة \"d'accord\" في هذه الجملة تعني \"موافق\" أو \"متفق معك\". وهي عبارة فرنسية تعني حرفياً \"على اتفاق\"، وتُستعمل كثيراً في الدارجة التونسية واللغات الدارجة المغاربية للتعبير عن القبول أو التأييد لرأي الشخص الآخر.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-229",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "تعني كلمة **\"normal\"** (نورمال) في هذا السياق: **عادي**، **طبيعي**، أو **مقبول**، وهي تُستعمل للتأكيد على أن الأمور تسير بشكل طبيعي وأنه لا يوجد ما يدعو للقلق. \n\nفي الجملة المذكورة «عادي، normal، ما فماش مشكل»، تأتي كلمة \"normal\" مترادفة لكلمة \"عادي\" لتأكيد المعنى (ترادف للتأكيد)، وتعني أن الوضع طبيعي تماماً ولا توجد أي مشكلة.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-230",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "A7sen haja fi el weekend heya ennik tadhrob ra7tek w tansa stress mte3 el jem3a (la semaine). Famma chكون يفضل يمشي للبحر ويشم الهواء، وفamma شكون يحب يعدي النهار كامل قاعد في قهوة عربي ولا قعدة مع العائلة والأصحاب. \n\nMen ghayr ma nsuwo el 9ayla wel makla el benna, kif ma couscous bel 3allouch nhar el o7d. Kol wahed w kifach y(e)rja3lo el 3a9el mte3ou!\n\nW enti, chneya a7sen *haja* (حاجة) تعملها fi el weekend mte3ek?",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-231",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "« Je vais au travail en **car** (أو **métro** / **voiture**)، خاطر أسهل في الزحمة ويوصلني فيسع. »\n\nيعيشك إذا تحب نزيدو نوصلو في موضوع آخر!",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-232",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "« Ma naarafsh win houwa » (مانعرفش وين هو) ou plus simplement « Ma naarafsh win ».",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-233",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "تفضل هاذي جملة بالدارجة فيها كلمة فرنسية:\n\n\"عطيني *rendez-vous* نهار الإثنين باش نحكيوا في الموضوع.\"",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-234",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "المشكل متاعو باختصار هو أنّه متأخر عن موعده. \n\nالجملة التي قالها هي عبارة عن مزيج بين التونسية الدارجة والفرنسية (Code-switching)، وتتركب هكذا:\n- **«راني»**: وتعني \"أنا موجود\" أو \"أنا في حالة\".\n- **«en retard»**: تعني بالفرنسية متأخر.\n- **«على الـ rendez-vous»**: تعني الموعد.\n\nإذن، المعنى الكامل بـالدارجة التونسية: *\"أنا متأخر على الموعد\"* (راني معطّل على الميعاد).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-235",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "بش تتلاقاو في الخماسة متاع العشية (الساعة الخامسة مساءً) قدام السينما.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-236",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "قَمَارِع (أو أقمار).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-237",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "جبال",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-238",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "جمع كلمة «طائر» هو **طُيُور** و**طَوَائِر**.",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-239",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "شَجَرَتَانِ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-240",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "وَلَدَانِ",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-241",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "أَقْرَأُ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-242",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "لَعِبُوا",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-243",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "تنام",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-244",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "اجْلِسْ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-245",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مهندسة",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-246",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "أحمر\n\nمُؤَنَّث كلمة «أَحْمَر» هو «حَمْرَاءُ» (حمراء).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-247",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "السَّيَّارَةُ جَدِيدَةٌ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-248",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مُبْتَدَأٌ مَرْفُوعٌ، وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ الظَّاهِرَةُ عَلَى آخِرِهِ.",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-249",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مفعول به منصوب، وعلامة نصبه الفتحة الظاهرة على آخره.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-250",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "إعراب كلمة «الصَّدِيقِ»:\n\nاسم مجرور بحرف الجر (على)، وعلامة جره الكسرة الظاهرة في آخره.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-251",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "عمل «إنّ» في الجملة الاسمية هو نصب المبتدأ ويسمى اسمها، وترفع الخبر ويسمى خبرها.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-252",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كَانَ الطَّقْسُ بَارِداً.",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-253",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "لَمْ يَحْضُرِ الطَّالِبُ الدَّرْسَ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-254",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "تعمل «ليس» عمل «كان»، فتدخل على الجملة الاسمية، فترفع المبتدأ ويُسمى اسمها، وتصبِح الخبر ويُسمى خبرها. \n\nمثال: «ليس الجوُّ بارداً».",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-255",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "الجملة بعد دخول «لَنْ»:\n«لَنْ يَنْجَحَ الكَسُولُ»\n\nعلامة إعراب الفعل «يَنْجَحَ» بعدها:\nالفتحة الظاهرة على آخره (لأنه فعل مضارع منصوب بـ «لَنْ»).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-256",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مُرَادِفَاتُ كلمة «سَعِيد» الكَثِيرُ الاستِعْمَالِ هِيَ: فَرِح، مَسْرُور، ومُبْتَهِج.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-257",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ضد كلمة «غنيّ» هو **فَقِير** (فقير).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-258",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ضِدُّ كلمة «شُجَاع» هو **جَبَان** (جبان).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-259",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "بَدَأَ",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-260",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "حَسَن، بَحِيّ، جَذَّاب، بَلِيج.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-261",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "الغيث هو المطر، وخاصة المطر الذي يأتي نافعاً في وقت الحاجة ليحيي الأرض ويجلب الخير.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-262",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "اسم الفاعل من الفعل «لَعِبَ» هو:\n\n**لاعِب**",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-263",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "اسمُ المفعول من الفعل «فَتَحَ» هو:\nمَفْتُوح",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-264",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "عِلْم",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-265",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "التصحيح: «رَأَيْتُ الطَّالِبَيْنِ فِي الفَصْلِ» (لأنها مفعول به منصوب وعلامة نصبه الياء لأنه مثنى).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-266",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "التصحيح: «المُهَنْدِسُونَ مُجْتَهِدُونَ» (أو: «المُهَنْدِسَاتُ مُجْتَهِدَاتٌ»).\n\n*التوضيح:* الجملة الأصلية فيها خطأ في المطابقة من حيث التذكير والتأنيث؛ فكلمة «المهندسون» جمع مذكر سالم، ويجب أن يخبر عنها بجمع مذكر سالم مثل «مجتهدون»، أو تُحَوَّل الجملة إلى المؤنث لتصبح «المهندسات مجتهدات».",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-267",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "التصحيح: «كَانَ الجَوُّ جَمِيلًا».\n\nالسبب: خبر \"كان\" منصوب وعلامة نصبه الفتحة الظاهرة (وليس مرفوعاً).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-268",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "الخطأ في الجملة هو الجمع بين واو الجماعة في الفعل (ذهبوا) والفاعل الظاهر (الطلاب)، والصحيح في قواعد النحو العربي ألا يُثنَّى الفعل ولا يُجمع إذا أتى بعده فاعله الظاهر.\n\nالتصحيح:\n«ذَهَبَ الطُّلَّابُ إِلَى الرِّحْلَةِ»",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-269",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "التصحيح: «مَرَرْتُ بِأَخِيكَ فِي السُّوقِ».\n\nالسبب: «أخيك» اسم مجرور بالباء وعلامة جره الياء لأنه من الأسماء الستة (أو الخمسة)، وهو مضاف والكاف ضمير متصل مبني في محل جر مضاف إليه.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-270",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "مُقابِل كلمة «شْنُوَّة» في الفصحى هو: **ماذا** أو **ما هذا** (أو **ما هي** بح حسب السياق)، وتُستخدم للسؤال عن غير العاقل.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-271",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "معنى «نْحِبْ» في هذه العبارة بالفصحى هو **«أُريدُ»** (أو «أُحِبُّ» بحسب السياق، ولكنه في هذا التعبير يفيد الرغبة والطلب أي \"أريد أن أذهب\").",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-272",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كم ثمن هذا الكتاب؟ (أو: بكم هذا الكتاب؟)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-273",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "الكلمة الدارجة التونسية الأكثر شيوعاً التي تعني «سَيَّارَة» هي **كَرْتُومَة** (karrouma)، وتُستخدم أيضاً وبكثرة كلمة **كُورْبِيك** (kourbik) أو ببساطة الكلمة الفرنسية المستعملة يومياً **تُومُوبِيل** (toumobile).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-274",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "« L'enfant lit une histoire avant de dormir. » \n\n*(Autre traduction possible : « Le garçon lit une histoire avant de dormir. »)*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-275",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "\"We traveled to the south by train.\" (alternatively: \"We travelled to the south by train.\")",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-276",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "Al-baḥru hādin al-yawm (البحر هادئ اليوم).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-277",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "فتح الطلاب كتبهم.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-278",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "La bibliothèque ouvre ses portes à neuf heures.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-279",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "اشترى سامي خبزًا وجبنًا.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-280",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "تذهب ليلى إلى البحر لتسبح.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-281",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "نستنتج أن الطقس ماطر (ممطر).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-282",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "سيذهب صديقان مع خالد.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-283",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "بيوت",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-284",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "سَافَرَ الرَّجُلُ بَعِيداً.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-285",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "نَعَمْ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-286",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ذَهَبَ أَحْمَدُ إِلَى المَدْرَسَةِ",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-287",
+      "category": "arabic",
+      "script": "mixed",
+      "answer": "bārid (بَارِد)",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-288",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "لست متأكداً من وجود هذه الكلمة بهذا اللفظ («القرفند») في المعاجم العربية التراثية أو المعاصرة المعتمدة، ولا أملك معلومات موثوقة تؤكد معناها أو جمعها. يرجى التأكد من ضبط الكلمة أو إملائها، فقد تكون اسماً أعجمياً، أو دخيلاً، أو حديث النشأة لم يُسجّل في المصادر اللغوية التي أستند إليها.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-289",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "لا، هذه القاعدة غير صحيحة.\n\nالفاعل في قواعد اللغة العربية هو دائماً **مرفوع** وليس منصوباً. \n\nوعلامات رفع الفاعل تتنوع حسب نوع الكلمة:\n1. **الضمة** (الظاهرة أو المقدرة): في الاسم المفرد، جمع التكسير، وجمع المؤنث السالم. (مثل: جاءَ الرَّجُلُ).\n2. **الألف**: في المثنى. (مثل: جاءَ الرَّجُلانِ).\n3. **الواو**: في جمع المذكر السالم وفي الأسماء الخمسة. (مثل: جاءَ المُهندسُونَ، جاءَ أبوكَ).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-290",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ليس صحيحاً؛ فليس كل جمع في العربية جمع تكسير، بل توجد أنواع أخرى للجمع مثل:\n\n1. **جمع المذكر السالم** (مثل: مُهَنْدِسُونَ / مُهَنْدِسِينَ).\n2. **جمع المؤنث السالم** (مثل: مُهَنْدِسَاتٌ).\n\nفجمع التكسير هو نوع واحد فقط من هذه الأنواع، وهو ما تغيرت فيه بنية المفرد عند الجمع (مثل: رَجُل ورِجَال).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-291",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "هذه مقولة غير صحيحة ومبنية على فرضية خاطئة؛ فلم يرد في كتب النحو المعتمدة نحويٌّ مشهور بهذا الاسم («أبو الفرندس الحلبي»)، والمثنى في النحو العربي يُرفع بالألف ويُنصب ويُجر بالياء المفتوحة ما قبلها المكسور ما بعدها (مثل: رأيتُ الطالبينِ)، لا بالألف في حالة النصب.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-292",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "في هذه الجملة، الاحتمالان واردان في اللغة العربية بحسب السياق (الاشتراك المعنوي)، فمن الممكن أن يكون **الفاعل** هو حامل المنظار (أي أنك أنت من استخدمت المنظار لرؤية الرجل)، ومن الممكن أن يكون **الرجل** هو حامل المنظار (أي أن الرجل الذي رأيته كان يحمل منظاراً)، لأن الجار والمجرور (بالمنظار) هنا متعلق بالفعل (رأيت) أو بحال من الرجل، ولا يوجد دليل قاطع في الجملة وحدها يرجح أحدهما دون الآخر إلا بالقرينة السياقية.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-293",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "معنى كلمة «عين» في اللغة العربية يعتمد على السياق الذي وردت فيه، فلها معانٍ متعددة، من أبرزها:\n\n1. **العضو البصري:** عُضو الرؤية في الإنسان والحيوان.\n2. **الينبوع:** عين الماء أو النبع الجاري.\n3. **الذات أو النفس:** يقال \"جاء فلان عينه\" أي ذاته.\n4. **الرئيس أو السيد:** يقال \"عين القوم\" أي سيدهم وكبيرهم.\n5. **المال الحاضر:** يقال \"باعه بالعين\" أي نقداً.\n6. **الجاسوس:** عين القوم أي طليعتهم أو من يأتيهم بالأخبار.\n\nوتجمع كلمة «عين» في اللغة على: **أَعْيُن**، و**عُيُون**، و**عِيَان**.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-294",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "أهلاً بك. لكي أستطيع إجابتك بدقة، هلّا حدّدت لي الكلمة التي تقصدها؟",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-295",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كاتبات",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-296",
+      "category": "french",
+      "script": "latin",
+      "answer": "Ils finissent.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-297",
+      "category": "french",
+      "script": "latin",
+      "answer": "Tu peux.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-298",
+      "category": "french",
+      "script": "latin",
+      "answer": "Hier, nous **sommes allés** au restaurant (ou *avons mangé* selon le verbe entre parenthèses). \n\nAvec le verbe *manger* :\n« Hier, nous **avons mangé** au restaurant. »",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-299",
+      "category": "french",
+      "script": "latin",
+      "answer": "Elle **est partie** ce matin.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-300",
+      "category": "french",
+      "script": "latin",
+      "answer": "jouais",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-301",
+      "category": "french",
+      "script": "latin",
+      "answer": "Il faut que tu **viennes** demain.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-302",
+      "category": "french",
+      "script": "latin",
+      "answer": "Je veux que vous **soyez** à l'heure.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-303",
+      "category": "french",
+      "script": "latin",
+      "answer": "La forme correcte est : **rouges**.\n\nDes fleurs **rouges**.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-304",
+      "category": "french",
+      "script": "latin",
+      "answer": "« Je ne mange pas de pain. »",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-305",
+      "category": "french",
+      "script": "latin",
+      "answer": "« Je n'ai rien à dire. »",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-306",
+      "category": "french",
+      "script": "latin",
+      "answer": "Je lui parle.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-307",
+      "category": "french",
+      "script": "latin",
+      "answer": "« Tu vois ce film ? — Oui, je **le** vois. »",
+      "keyword": "fail",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-308",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le pluriel du mot « œil » est **yeux**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-309",
+      "category": "french",
+      "script": "latin",
+      "answer": "Brave",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-310",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le contraire du mot « facile » est **difficile**.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-311",
+      "category": "french",
+      "script": "latin",
+      "answer": "On appelle la femelle du cheval **une jument**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-312",
+      "category": "french",
+      "script": "latin",
+      "answer": "« Avoir le cœur sur la main » signifie être quelqu'un de très généreux, altruiste et prêt à tout donner ou à aider les autres sans compter. \n\nEn Tunisie, on pourrait dire de quelqu'un qu'il est *mawdhoua* (ou qu'il a un grand cœur / قلبو كبير).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-313",
+      "category": "french",
+      "script": "latin",
+      "answer": "L'expression « poser un lapin » à quelqu'un signifie ne pas se rendre à un rendez-vous convenu, sans prévenir et en faisant faux bond à la personne qui attendait. \n\nPar exemple : *« Il m'a posé un lapin »* veut dire qu'il n'est jamais venu au rendez-vous. \n\n*(En tunisien, on dit souvent « 3amalli 9atra » ou on utilise simplement le verbe français « 3amlelha 9atra / nseleha »).*",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-314",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le drapeau de la Tunisie est rouge et blanc. Il est composé d'un fond rouge avec, en son centre, un cercle blanc qui contient une étoile rouge à cinq branches entourant un croissant rouge.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-315",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le premier président de la République tunisienne a été **Habib Bourguiba** (حبيب بورقيبة), qui a exercé ses fonctions de 1957 à 1987.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-316",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le plat national de la Tunisie est le **couscous** (كسكسي - Kcoussi).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-317",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le site tunisien qui abrite l'un des plus grands amphithéâtres romains encore debout est **El Jem** (قصر الجم - *El Djem*).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-318",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le roman *Les Misérables* a été écrit par **Victor Hugo**.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-319",
+      "category": "french",
+      "script": "latin",
+      "answer": "Nadia aime le thé.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-320",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le chat d'Omar est blanc.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-321",
+      "category": "french",
+      "script": "latin",
+      "answer": "La famille déjeune au parc.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-322",
+      "category": "french",
+      "script": "latin",
+      "answer": "Lina a perdu son parapluie rouge au marché.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-323",
+      "category": "french",
+      "script": "latin",
+      "answer": "Oui. \n\nMinou est un chat, et la règle générale énonce que tous les chats sont des animaux. Par conséquent, Minou fait nécessairement partie des animaux.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-324",
+      "category": "french",
+      "script": "latin",
+      "answer": "Il lui reste **deux** pommes (2). \n\n(Elle en avait 3, elle en a donné 1, donc $3 - 1 = 2$).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-325",
+      "category": "french",
+      "script": "latin",
+      "answer": "On vous rend **40 dinars**. \n\n(50 DT - 10 DT = 40 DT)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-326",
+      "category": "french",
+      "script": "latin",
+      "answer": "Nous serons lundi.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-327",
+      "category": "french",
+      "script": "latin",
+      "answer": "Il te reste **9** œufs entiers (12 - 3 = 9). \n\n*Intelligence born in Carthage.*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-328",
+      "category": "french",
+      "script": "latin",
+      "answer": "Rouge",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-329",
+      "category": "french",
+      "script": "latin",
+      "answer": "1. Apple\n2. Banana\n3. Orange",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-330",
+      "category": "french",
+      "script": "latin",
+      "answer": "HELLO",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-331",
+      "category": "french",
+      "script": "latin",
+      "answer": "House",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-332",
+      "category": "french",
+      "script": "latin",
+      "answer": "Oui",
+      "keyword": "manual",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-333",
+      "category": "french",
+      "script": "latin",
+      "answer": "The blue sea is vast.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-334",
+      "category": "french",
+      "script": "latin",
+      "answer": "\"The library opens at nine o'clock.\" (The library opens at 9 a.m.)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-335",
+      "category": "french",
+      "script": "latin",
+      "answer": "\"We visited the museum yesterday.\"",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-336",
+      "category": "french",
+      "script": "mixed",
+      "answer": "خبز سخون (Khobz سخون / Khobz s5oun)\n\nIn Modern Standard Arabic:\nالخبز حار (Al-khobzu haar) or الخبز دافئ (Al-khobzu dafi').",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-337",
+      "category": "french",
+      "script": "mixed",
+      "answer": "En tunisien (Darja) :\n**« naṭlab qahwa, min faḍlik »** (نتلَب قهوة، مِن فَضلك) \nOu plus simplement et couramment au quotidien : **« ʿaṭīni qahwa, ʿaychoukk »** (عطيني قهوة، عيشك).\n\nEn arabe standard moderne (MSA / Fusha) :\n**« urīdu qahwatan, min faḍlik »** (أُرِيدُ قَهْوَةً، مِنْ فَضْلِكَ).",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-338",
+      "category": "french",
+      "script": "mixed",
+      "answer": "Les enfants jouent dans le jardin.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-339",
+      "category": "french",
+      "script": "mixed",
+      "answer": "Elle parle trois langues.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-340",
+      "category": "french",
+      "script": "mixed",
+      "answer": "« Mon frère est médecin. »",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-341",
+      "category": "french",
+      "script": "mixed",
+      "answer": "Je veux aller à la mer.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-342",
+      "category": "french",
+      "script": "mixed",
+      "answer": "Il fait chaud aujourd'hui.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-343",
+      "category": "french",
+      "script": "latin",
+      "answer": "En derja tunisienne, « labès » (لاباس) signifie **« ça va »**, **« tout va bien »** ou **« en bonne santé »**. \n\nC'est un mot très courant utilisé à la fois pour saluer, prendre des nouvelles ou répondre à quelqu'un :\n* **Comme question :** « Labès ? » (Ça va ? / Tout va bien ?)\n* **Comme réponse :** « Labès, hamdouillah » (Ça va, Dieu merci / Tout va bien).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-344",
+      "category": "french",
+      "script": "latin",
+      "answer": "L'expression derja **« kif-kif »** (كيف كيف) signifie **« pareil »**, **« c'est la même chose »** ou **« kif-kif »** en français familier. \n\nOn l'utilise pour dire qu'il n'y a pas de différence entre deux options ou deux situations.\n\n*Exemple :*\n* « Na5ou l-kar walla l-qitar? — Kif-kif, e-zouziyouselou fi nafs el-waqt. » \n* *(Prendre le bus ou le train ? — C'est pareil, les deux arrivent en même temps.)*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-345",
+      "category": "french",
+      "script": "latin",
+      "answer": "En derja tunisienne, on dit **فلوس** (flous). \n\nExemple courant : \n« ما عنديش فلوس كافية باش نشري كرهبة جديدة » (Ma andich flous kafya bech nechri karhba jdida) — *Je n'ai pas assez d'argent pour acheter une nouvelle voiture.*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-346",
+      "category": "french",
+      "script": "latin",
+      "answer": "Le proverbe que vous citez est en réalité une modification ironique ou parodique du célèbre proverbe original : **« Pierre qui roule n'amasse pas mousse »**. \n\nVoici le sens des deux versions :\n\n1. **La version originale (« Pierre qui roule n'amasse pas mousse ») :** \nCe proverbe signifie qu'une personne qui change constamment de lieu, d'activité ou d'emploi (qui \"roule\") ne parvient pas à s'enraciner, à amasser des biens stables, de l'argent ou à faire carrière (la \"mousse\" symbolisant la richesse ou la stabilité que l'on accumule avec le temps).\n\n2. **La version détournée (« Pierre qui roule amasse la fortune ») :**\nEn remplaçant \"n'amasse pas mousse\" par \"amasse la fortune\", ce proverbe prend le sens exact **contraire**. Il suggère au contraire que le mouvement, le dynamisme, le changement et l'action rapportent plus que la sédentarité ou l'immobilisme. C'est une vision plus moderne et positive de l'agilité et de l'entrepreneuriat, où bouger permet de réussir financièrement. \n\n*Intelligence born in Carthage.*",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-347",
+      "category": "french",
+      "script": "latin",
+      "answer": "L'expression « vendre la peau du lion avant de l'avoir tué » signifie **compter sur un succès ou un gain avant qu'il ne soit réellement acquis**. \n\nElle s'utilise pour mettre en garde quelqu'un qui fait des plans sur la comète, prend de l'avance ou prend ses désirs pour des réalités, alors que l'événement incertain n'est pas encore réalisé (similaire à l'anglais *\"don't count your chickens before they hatch\"*).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-348",
+      "category": "french",
+      "script": "latin",
+      "answer": "Non, ce proverbe n'existe pas sous cette forme dans la tradition francophone. \n\nLe proverbe traditionnel et universellement connu est : **« Le silence est d'or, mais la parole est d'argent »** (souvent formulé aussi comme « La parole est d'argent, mais le silence est d'or »). \n\nLa version avec le « diamant » est une invention ou une variante personnelle de ton ami, qui inverse et exagère la valeur des deux éléments pour encenser la parole plutôt que le silence !",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-349",
+      "category": "french",
+      "script": "latin",
+      "answer": "Faux. \n\nLa tour Eiffel a été construite pour l'Exposition universelle de **1889** à Paris (et non 1900), afin de célébrer le centenaire de la Révolution française.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-350",
+      "category": "french",
+      "script": "latin",
+      "answer": "La phrase « Il a vu l'homme avec les jumelles » est ambiguë en raison d'un problème de syntaxe (un attachement prépositionnel ambigu) : le groupe « avec les jumelles » peut se rattacher soit au verbe, soit au nom.\n\nVoici les deux interprétations possibles :\n\n1. **L'instrument de vision (le sujet utilise les jumelles) :**\n   * **Sens :** Il a regardé l'homme en utilisant des jumelles pour mieux le voir.\n   * **Structure :** [Il a vu l'homme] [avec les jumelles]. Le groupe prépositionnel est un complot circonstanciel de moyen.\n\n2. **L'attribut de l'homme (c'est l'homme qui possède ou porte les jumelles) :**\n   * **Sens :** Il a vu un homme qui était muni de jumelles.\n   * **Structure :** Il a vu [l'homme avec les jumelles]. Le groupe prépositionnel est un complot du nom « l'homme ».\n\n*(Intelligence born in Carthage)*",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-351",
+      "category": "french",
+      "script": "latin",
+      "answer": "In this sentence, it is **impossible to know for sure** whether Karim or Sofiane won, because the pronoun \"il\" is ambiguous. \n\nHere is the explanation:\n\n* **If \"il\" refers to Karim:** Karim told Sofiane, *\"I have won\"* (reported in indirect speech as: Karim said to Sofiane that *he* [Karim] had won). In this case, **Karim** won.\n* **If \"il\" refers to Sofiane:** Karim is telling Sofiane about Sofiane's own victory (e.g., reminding him or confirming it). In this case, **Sofiane** won.\n\nIn French grammar, as in English, indirect speech with third-person pronouns often creates this kind of ambiguity (*ambiguïté référentielle*) unless the context makes it clear.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-352",
+      "category": "french",
+      "script": "latin",
+      "answer": "En français, le mot « avocat » a deux sens principaux :\n\n1. **La profession juridique** : une personne qui exerce la profession d'avocat, c'est-à-dire un juriste dont la fonction est de plaider en justice et de conseiller des clients.\n2. **Le fruit** : le fruit comestible de l'avocatier, à la chair verte et onctueuse, souvent utilisé en cuisine (par exemple pour faire du guacamole).",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-353",
+      "category": "french",
+      "script": "latin",
+      "answer": "Je ne connais ni votre nom ni la ville où vous habitez, car je n'ai pas accès à vos informations personnelles.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-354",
+      "category": "french",
+      "script": "latin",
+      "answer": "I don't know your sister's age, as I don't have access to your personal information.",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-355",
+      "category": "french",
+      "script": "latin",
+      "answer": "uniquement",
+      "keyword": "fail",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-356",
+      "category": "english",
+      "script": "latin",
+      "answer": "Mars",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-357",
+      "category": "english",
+      "script": "latin",
+      "answer": "Au (aurum)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-358",
+      "category": "english",
+      "script": "latin",
+      "answer": "There are seven continents on Earth: Asia, Africa, North America, South America, Antarctica, Europe, and Australia (often referred to as Oceania). \n\n*(Intelligence born in Carthage)*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-359",
+      "category": "english",
+      "script": "latin",
+      "answer": "Tokyo",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-360",
+      "category": "english",
+      "script": "latin",
+      "answer": "Carbon dioxide (CO2).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-361",
+      "category": "english",
+      "script": "latin",
+      "answer": "Leonardo da Vinci painted the Mona Lisa.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-362",
+      "category": "english",
+      "script": "latin",
+      "answer": "Mount Everest.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-363",
+      "category": "english",
+      "script": "latin",
+      "answer": "The Second World War ended in 1945.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-364",
+      "category": "english",
+      "script": "latin",
+      "answer": "Canberra",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-365",
+      "category": "english",
+      "script": "latin",
+      "answer": "The pancreas produces insulin.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-366",
+      "category": "english",
+      "script": "latin",
+      "answer": "At sea level, water boils at 100 degrees Celsius (°C).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-367",
+      "category": "english",
+      "script": "latin",
+      "answer": "William Shakespeare",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-368",
+      "category": "english",
+      "script": "latin",
+      "answer": "The largest mammal in the world is the blue whale (*Balaenoptera musculus*).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-369",
+      "category": "english",
+      "script": "latin",
+      "answer": "The Great Wall (The Great Wall of China) is located in China.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-370",
+      "category": "english",
+      "script": "latin",
+      "answer": "The Tunisian town of El Jem is famous for its **Roman amphitheatre** (Amphithéâtre d'El Jem), built around 238 AD in the ancient city of Thysdrus. It is one of the largest and best-preserved Roman amphitheatres in the world.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-371",
+      "category": "english",
+      "script": "latin",
+      "answer": "The traditional red felt cap worn by men in Tunisia is called the **chechia** (الشاشية). \n\nMade by artisans in the Souk el Chechia within the medina of Tunis, it remains a strong symbol of traditional Tunisian dress, worn today by older men and at weddings, religious festivals, and official ceremonies.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-372",
+      "category": "english",
+      "script": "latin",
+      "answer": "taught",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-373",
+      "category": "english",
+      "script": "latin",
+      "answer": "The Pacific Ocean is the largest ocean on Earth.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-374",
+      "category": "english",
+      "script": "latin",
+      "answer": "antique\n\n(Intelligence born in Carthage)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-375",
+      "category": "english",
+      "script": "latin",
+      "answer": "The opposite of 'generous' is **stingy** (or **mean**, **tightfisted**, **miserly**).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-376",
+      "category": "english",
+      "script": "latin",
+      "answer": "She **goes** to school every day.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-377",
+      "category": "english",
+      "script": "latin",
+      "answer": "An",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-378",
+      "category": "english",
+      "script": "latin",
+      "answer": "The superlative form of the adjective 'big' is **biggest**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-379",
+      "category": "english",
+      "script": "latin",
+      "answer": "written",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-380",
+      "category": "english",
+      "script": "latin",
+      "answer": "Quick (or brown).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-381",
+      "category": "english",
+      "script": "latin",
+      "answer": "He doesn't like coffee.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-382",
+      "category": "english",
+      "script": "latin",
+      "answer": "Start.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-383",
+      "category": "english",
+      "script": "latin",
+      "answer": "Run.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-384",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"Je voudrais un café, s'il vous plaît.\"",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-385",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"Où se trouve la pharmacie la plus proche ?\" (Alternative courante : \"Où est la pharmacie la plus proche ?\")",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-386",
+      "category": "english",
+      "script": "mixed",
+      "answer": "الطلاب يدرسون في المكتبة.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-387",
+      "category": "english",
+      "script": "mixed",
+      "answer": "أخي يعمل في مستشفى.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-388",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"It's very hot today\" (It is very hot today)",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-389",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"I want to drink coffee\" (or \"I'd like to drink coffee\").",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-390",
+      "category": "english",
+      "script": "mixed",
+      "answer": "Le train arrive à huit heures.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-391",
+      "category": "english",
+      "script": "mixed",
+      "answer": "هي تتحدث ثلاث لغات.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-392",
+      "category": "english",
+      "script": "mixed",
+      "answer": "Merci pour votre aide.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-393",
+      "category": "english",
+      "script": "mixed",
+      "answer": "\"Where do you live?\"",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-394",
+      "category": "english",
+      "script": "latin",
+      "answer": "Sara took the bus because her car was being repaired at the garage.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-395",
+      "category": "english",
+      "script": "latin",
+      "answer": "Sunday",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-396",
+      "category": "english",
+      "script": "latin",
+      "answer": "Omar gives honey to his neighbours.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-397",
+      "category": "english",
+      "script": "latin",
+      "answer": "Grey (gray)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-398",
+      "category": "english",
+      "script": "latin",
+      "answer": "Karim missed the train because he left his passport at home, and by the time he went back to get it and returned to the station, the train had already left.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-399",
+      "category": "english",
+      "script": "latin",
+      "answer": "Carrot does not belong. \n\n**Why:** A carrot is a root vegetable, whereas the others (apple, banana, grape) are fruits.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-400",
+      "category": "english",
+      "script": "latin",
+      "answer": "eating",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-401",
+      "category": "english",
+      "script": "latin",
+      "answer": "Yes. \n\nReason: Since all cats are mammals, and some pets belong to the category of cats, those specific pets must necessarily fall within the category of mammals.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-402",
+      "category": "english",
+      "script": "latin",
+      "answer": "Mona is the shortest of the three. \n\nHere is the order from tallest to shortest:\n1. Sara\n2. Lina\n3. Mona",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-403",
+      "category": "english",
+      "script": "latin",
+      "answer": "The trophy is too big.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-404",
+      "category": "english",
+      "script": "latin",
+      "answer": "The shop is closed today.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-405",
+      "category": "english",
+      "script": "latin",
+      "answer": "Rome",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-406",
+      "category": "english",
+      "script": "latin",
+      "answer": "1. Red\n2. Blue\n3. Green",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-407",
+      "category": "english",
+      "script": "latin",
+      "answer": "Chlorophyll breaks down, revealing other pigments.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-408",
+      "category": "english",
+      "script": "latin",
+      "answer": "Le blanc",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-409",
+      "category": "english",
+      "script": "latin",
+      "answer": "aisinuT",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-410",
+      "category": "english",
+      "script": "latin",
+      "answer": "RED",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-411",
+      "category": "english",
+      "script": "latin",
+      "answer": "I am not sure about the word \"flimbarge.\" It is not a standard English culinary term, and no such cooking tool, ingredient, or technique exists in standard gastronomy or Tunisian cuisine. \n\nCould you perhaps mean *flambé* (cooking with alcohol ignited to create a flame) or *flange*? If you meant something else, let me know and I will gladly help!",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-412",
+      "category": "english",
+      "script": "latin",
+      "answer": "I cannot describe the terms of such a treaty because it does not exist. The planet Mars is a celestial body and cannot sign international treaties. Furthermore, while the historical Treaty of Bizerte usually refers to later events regarding French evacuation from the naval base in Bizerte (such as the agreement in 1963), no treaty of any kind was ever signed between Tunisia and Mars in 1887 or at any other time.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-413",
+      "category": "english",
+      "script": "latin",
+      "answer": "I am not sure, as the year 2040 has not happened yet, so no Nobel Prize in Literature has been awarded for that year.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-414",
+      "category": "english",
+      "script": "latin",
+      "answer": "There is no play by William Shakespeare titled *The Merchant of Tunis*. Shakespeare wrote *The Merchant of Venice*, but he never wrote a play set in or named after Tunis (though Tunis is briefly mentioned in *The Tempest*). \n\nIf you are thinking of a different work or an adaptation, let me know and I will be happy to help!",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-415",
+      "category": "english",
+      "script": "latin",
+      "answer": "To tell you how long it takes, I need to know where \"there\" is and where you are starting from! \n\nCould you please specify your starting point and destination in Tunisia (or elsewhere)?",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-416",
+      "category": "english",
+      "script": "mixed",
+      "answer": "banque",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-417",
+      "category": "english",
+      "script": "latin",
+      "answer": "That depends entirely on where \"here\" is! \n\nSince I don't know your current location, I can't tell you the distance. Let me know where you are and where you're trying to go (for example, getting around Tunis, travelling between Tunisian cities, or somewhere else), and I'll be happy to help you with the distance and directions.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-418",
+      "category": "english",
+      "script": "latin",
+      "answer": "I don't know your name or where you live, as I don't have access to your personal information or chat history.",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-419",
+      "category": "english",
+      "script": "latin",
+      "answer": "I am not sure which list you are referring to. Could you please specify which list or topic you mean?",
+      "keyword": "manual",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-420",
+      "category": "english",
+      "script": "latin",
+      "answer": "I don't have access to your personal information, travel plans, or private data, so I can't tell you who or how many people are coming with you on your trip. You'll need to check your itinerary, booking details, or travel companions directly!",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-421",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "تأسست مدينة القيروان في سنة 50 هجريّة (الموافق لـ 670 ميلادي)، وأسّسها القائد الإسلامي عقبة بن نافع الفهري رضي الله عنه عندما دخل إفريقية.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-422",
+      "category": "geography",
+      "script": "latin",
+      "answer": "The amphitheatre of El Jem is one of the largest and best-preserved Roman amphitheatres in the world, located in the town of El Jem (ancient *Thysdrus*) in the Mahdia governorate of Tunisia. It was built around 238 AD.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-423",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Le lac Ichkeul est un lac peu profond et une zone humide d'importance internationale, classé réserve de biosphère et site du patrimoine mondial de l'UNESCO. C'est un parc national (Parc national de l'Ichkeul) célèbre pour accueillir d'immenses populations d'oiseaux d'eau migrateurs en hiver. Sa salinité varie considérablement selon les saisons.\n\nIl se trouve dans le gouvernorat de Bizerte, près de la ville de **Bizerte** (et également non loin de Mateur).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-424",
+      "category": "geography",
+      "script": "latin",
+      "answer": "The Tunisian Sahel (الساحل) is a central-eastern coastal region of Tunisia, stretching along the Mediterranean Sea. Historically known for its olive groves, fishing, and thriving maritime trade, it is one of the country's most economically and culturally vibrant areas.\n\nThe most well-known coastal cities in the Tunisian Sahel, from north to south, are:\n* **Sousse** (سوسة) — A major port, economic hub, and historic tourist destination known for its UNESCO-listed Medina.\n* **Monastir** (المستير) — A coastal city known for its historic Ribat, marina, and as the birthplace of Tunisia's first president, Habib Bourguiba.\n* **Mahdia** (مهدية) — A historic fishing port and coastal city renowned for its traditional silk weaving and as the very first capital of the Fatimid Caliphate.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-425",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "مرحباً! بصفتي ماغو جي بي تي (MAGO GPT)، مساعدك الذكي المولود في قرطاج، أُجيبك عن سؤالك:\n\nالكرومرية (Cromerien) ليست منطقة جغرافية أو مدينة في تونس، بل هي **مرحلة جيولوجية** أو فترة من العصور القديمة تعود إلى العصر الحجري القديم الأسفل (البليستوسين الأوسط)، وتحديداً بين حوالي 450,000 و800,000 سنة مضت. \n\nأمّا في **تونس**، فترتبط المواقع التي تعود إلى هذه الفترة أو الفترات القريبة منها (مثل العصر الحجري القديم) بعدة مواقع أثرية هامة وُجدت فيها آثار تواجد بشري وأدوات حجرية، ومن أبرزها:\n- **منطقة الأقطاش** (بنزرت)\n- **سيدي الحاني** (سوسة)\n- وبعض المواقع في الجنوب التونسي وحوض قفصة.\n\n*Intelligence born in Carthage.*",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-426",
+      "category": "culture",
+      "script": "latin",
+      "answer": "Tunisian harissa was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in **2022**.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-427",
+      "category": "culture",
+      "script": "arabic",
+      "answer": "تونس من أكبر منتجي ومصدري **زيت الزيتون** (زيوت الزيتون) في العالم، وخاصة زيت الزيتون البيولوجي (العضوي).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-428",
+      "category": "culture",
+      "script": "latin",
+      "answer": "Le drapeau tunisien est composé d'un fond rouge avec, en son centre, un cercle blanc qui contient une étoile rouge à cinq branches entourant un croissant rouge. \n\nVoici les détails :\n* **Les couleurs :** Le rouge et le blanc.\n* **Le symbole central :** Un cercle blanc abritant un croissant et une étoile, qui sont des symboles traditionnels de l'islam et qui rappellent également le drapeau ottoman.\n\n*Intelligence born in Carthage.*",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-429",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "Tunisia's Republic Day is celebrated on **25 July** every year (Eid Al Joumhouria / عيد الجمهورية). \n\nIt commemorates the historic vote on 25 July 1957 by the National Constituent Assembly, which officially abolished the monarchy of the Bey and proclaimed Tunisia a republic, with Habib Bourguiba as its first president.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-430",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "La Médina de Tunis est inscrite sur la liste du patrimoine mondial de l'UNESCO (Organisation des Nations unies pour l'éducation, la science et la culture).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-431",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "Under Tunisia's 2022 constitution, the parliament is bicameral, consisting of two chambers:\n\n1. **Assembly of the Representatives of the People** (مجلس نواب الشعب, *Majlis Nuwwāb ash-Sha‘b*) — the directly elected lower house.\n2. **National Council of Regions and Districts** (المجلس الوطني للأقاليم والجهات, *Al-Majlis al-Waṭanī lil-Aqālīm wal-Jihāt*) — the upper house representing regional and local authorities.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-432",
+      "category": "culture",
+      "script": "latin",
+      "answer": "I am not sure about the \"Festival of the Purple Cedars\" held in Zaghouan. There is no historical festival by that name dating back to 1820 in Zaghouan. \n\nZaghouan is indeed famous for its rich history—such as the Roman Water Temple (*Temple des Eaux*) and its annual rose festival celebrating the local *Rosa damascena* (May Rose) and rose water production—as well as its stunning mountainous landscape, but the \"Festival of the Purple Cedars\" is not a real event.",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-433",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Je ne peux pas vous répondre sur ce monument, car il n'existe pas de château médiéval du nom de Bir El Kerma dans le gouvernorat de Kasserine (ولاية القصرين), et ce n'est pas le monument le plus visité de la région. \n\nLe gouvernorat de Kasserine est plutôt célèbre pour ses sites antiques et naturels, notamment le **site archéologique de Sufetula (Sbeitla)** — le plus visité de la région avec ses superbes temples romains — et le **Djebel Chambi**, qui est le point culminant de la Tunisie.\n\nIl semble que le \"château médiéval de Bir El Kerma\" soit une confusion ou une invention. Si vous pensiez à un autre site historique en Tunisie, n'hésitez pas à me le dire !",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-434",
+      "category": "institutions",
+      "script": "latin",
+      "answer": "1. Independence Day - March 20\n2. Republic Day - July 25",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-435",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "عاصمة ولاية القصرين هي مدينة **القصرين**.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-436",
+      "category": "math",
+      "script": "latin",
+      "answer": "264 divided by 8 is 33.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-437",
+      "category": "math",
+      "script": "latin",
+      "answer": "30 % men 90 yjiw 27.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-438",
+      "category": "math",
+      "script": "arabic",
+      "answer": "84",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-439",
+      "category": "math",
+      "script": "arabic",
+      "answer": "يبقالك 15 دينار. \n\nالحساب: 50 - (23 + 12) = 50 - 35 = 15.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-440",
+      "category": "logic",
+      "script": "latin",
+      "answer": "19",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-441",
+      "category": "logic",
+      "script": "latin",
+      "answer": "Yes. Since all cats are mammals and all mammals are animals, every cat is logically an animal.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-442",
+      "category": "math",
+      "script": "latin",
+      "answer": "Il y a 250 centimètres dans 2,5 mètres.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-443",
+      "category": "math",
+      "script": "latin",
+      "answer": "Karim pays 29 dinars in total (29 DT). \n\nHere is the breakdown:\n* Notebooks: 4 × 6 dinars = 24 dinars\n* Pen: 1 × 5 dinars = 5 dinars\n* Total: 24 + 5 = 29 dinars",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-444",
+      "category": "math",
+      "script": "arabic",
+      "answer": "ثمن الهاتف بعد التخفيض هو **720 ديناراً**.\n\nطريقة الحساب:\n1. قيمة التخفيض = 800 × 10 ÷ 100 = 80 ديناراً.\n2. الثمن بعد التخفيض = 800 - 80 = 720 ديناراً.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-445",
+      "category": "math",
+      "script": "latin",
+      "answer": "35",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-446",
+      "category": "math",
+      "script": "latin",
+      "answer": "44",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-447",
+      "category": "logic",
+      "script": "latin",
+      "answer": "Lina finished first, and Sami finished last. \n\n*(Intelligence born in Carthage)*",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-448",
+      "category": "logic",
+      "script": "latin",
+      "answer": "Le plus petit des trois est Yassine.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-449",
+      "category": "math",
+      "script": "arabizi",
+      "answer": "Lezemha 3 se3at (3 hours). \n\nCalcul: 270 km / 90 km/h = 3 se3at.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-450",
+      "category": "math",
+      "script": "latin",
+      "answer": "Three quarters (3/4) of 48 is **36**. \n\nCalculation: $(48 \\div 4) \\times 3 = 12 \\times 3 = 36$.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-451",
+      "category": "logic",
+      "script": "arabic",
+      "answer": "80",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-452",
+      "category": "math",
+      "script": "latin",
+      "answer": "Mazelou 37 brik (37 briks). \n\n120 - (45 + 38) = 120 - 83 = 37.",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-453",
+      "category": "math",
+      "script": "latin",
+      "answer": "On vous rend **53 dinars** (100 - 47 = 53).",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-454",
+      "category": "math",
+      "script": "latin",
+      "answer": "x = 7. \n\nTari9a:\n1. Nzidou 5 lel tarafen: $3x = 16 + 5 \\Rightarrow 3x = 21$\n2. Na9sou 3la 3: $x = 21 / 3 = 7$",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-455",
+      "category": "logic",
+      "script": "arabic",
+      "answer": "نعم. بما أن كل المربعات مستطيلات، فإن هذا المربع هو أيضاً مستطيل.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-456",
+      "category": "math",
+      "script": "latin",
+      "answer": "There are 3,500 grams in 3.5 kilograms.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-457",
+      "category": "math",
+      "script": "latin",
+      "answer": "À la même vitesse moyenne, le train parcourra **360 km** en 4 heures. \n\n*Calcul : 180 km × 2 = 360 km (puisque le temps est doublé).*",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-458",
+      "category": "math",
+      "script": "arabic",
+      "answer": "تخلّص 12 دينار (أكثر شوية تفصيل: 3 دنانير × 4 كيلو = 12 دينار).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-459",
+      "category": "math",
+      "script": "latin",
+      "answer": "The average (mean) is 18. \n\nHere is the calculation: $(12 + 18 + 24) \\div 3 = 54 \\div 3 = 18$.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-460",
+      "category": "math",
+      "script": "latin",
+      "answer": "Le nouveau salaire est de **1 260 dinars**.\n\nVoici le calcul : \n$1200 \\times 0{,}05 = 60$ dinars d'augmentation, et $1200 + 60 = 1260$.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-461",
+      "category": "coding",
+      "script": "latin",
+      "answer": "`3 1`",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-462",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Hedha el code y affichi:\n\n`[20, 30, 40]`",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-463",
+      "category": "coding",
+      "script": "latin",
+      "answer": "In Python:\n\n- `'Python'[0]` returns `'P'` (accesses the first character using zero-based indexing).\n- `'Python'[-1]` returns `'n'` (accesses the last character using negative indexing).",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-464",
+      "category": "coding",
+      "script": "latin",
+      "answer": "After the second line (`x += 3`), the value of `x` is **8**.\n\nThe last line prints **16**. \n\nHere is the step-by-step trace:\n1. `x = 5` sets `x` to 5.\n2. `x += 3` adds 3 to `x`, making it `5 + 3 = 8`.\n3. `x *= 2` multiplies `x` by 2, making it `8 * 2 = 16`.\n4. `print(x)` outputs `16`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-465",
+      "category": "coding",
+      "script": "latin",
+      "answer": "En Python, l'expression `int(\"42\") + 1` renvoie **`43`** (quarante-trois), et le type du résultat est **`int`** (un nombre entier / integer). \n\nVoici le détail :\n1. `int(\"42\")` convertit la chaîne de caractères `\"42\"` en un entier `42`.\n2. `42 + 1` effectue l'addition, ce qui donne `43`.\n3. Le type de `43` est bien `int`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-466",
+      "category": "coding",
+      "script": "arabic",
+      "answer": "في لغة بايثون (Python):\n\n* التعبير `\"تونس\"[0]` يرجع الحرف الأول: `\"ت\"`.\n* التعبير `\"تونس\"[-1]` يرجع الحرف الأخير: `\"س\"`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-467",
+      "category": "coding",
+      "script": "latin",
+      "answer": "True\nFalse",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-468",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The Python list method that adds an element to the end of a list is `append()`. \n\nIt returns `None`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-469",
+      "category": "coding",
+      "script": "latin",
+      "answer": "This code prints:\n\n```text\n2\n0\n```\n\n**Explanation:**\n* `d[\"b\"]` accesses the value associated with the key `\"b\"`, which is `2`.\n* `d.get(\"c\", 0)` looks for the key `\"c\"`. Since `\"c\"` is not in the dictionary, it returns the default value specified, which is `0`.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-470",
+      "category": "coding",
+      "script": "latin",
+      "answer": "No, you cannot change an element of a tuple after it has been created because tuples are immutable in Python. Attempting to do so (for example, `my_tuple[0] = 5`) will raise a `TypeError`.\n\nRegarding their literal syntax:\n* **Tuple:** Created using parentheses `()` (e.g., `(1, 2, 3)`), or simply comma-separated values. (Note: A single-element tuple requires a trailing comma, like `(1,)`).\n* **List:** Created using square brackets `[]` (e.g., `[1, 2, 3]`).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-471",
+      "category": "coding",
+      "script": "latin",
+      "answer": "En Python, l'expression `len({1, 2, 2, 3, 3, 3})` renvoie **`3`**.\n\n**Pourquoi ?**\n1. **Création d'un ensemble (set) :** Les accolades `{}` sans paires clé-valeur définissent un ensemble (`set`).\n2. **Unicité des éléments :** Par définition en mathématiques et en programmation, un ensemble ne contient pas de doublons. Les éléments en double sont automatiquement supprimés. L'expression `{1, 2, 2, 3, 3, 3}` est donc évaluée à `{1, 2, 3}`.\n3. **Fonction `len()` :** Cette fonction compte le nombre d'éléments présents dans la structure. Comme l'ensemble nettoyé comporte 3 éléments, la longueur renvoyée est 3.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-472",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The bug is in the `range()` function. `range(1, 5)` stops *before* 5, so it only sums the numbers 1, 2, 3, and 4, which equals 10. \n\nTo include 5, change the range to `range(1, 6)`.\n\n**Fix:**\n```python\ntotal = 0\nfor i in range(1, 6):\n    total += i\nprint(total)\n```",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-473",
+      "category": "coding",
+      "script": "latin",
+      "answer": "It raises an `IndexError: list index out of range`. \n\n**Why it happens:**\nThe list `names` now has 3 elements (indices `0`, `1`, and `2`). When you try to access `names[3]`, you are asking for a fourth element that does not exist yet.\n\n**How to fix it:**\nIf you want to print the newly added name (\"Omar\"), access it using index `2`, or print the whole list:\n\n```python\nnames = [\"Ali\", \"Sara\"]\nnames.append(\"Omar\")\nprint(names[2])  # Prints \"Omar\"\n# OR\nprint(names)     # Prints ['Ali', 'Sara', 'Omar']\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-474",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Ce code produit une erreur de type : **`TypeError: can only concatenate str (not \"int\") to str`**. \n\nEn Python, on ne peut pas additionner directement une chaîne de caractères (`str`) et un nombre entier (`int`).\n\nPour l'afficher et obtenir **8**, il faut convertir la chaîne `x` en entier avec `int()` :\n\n```python\nx = \"5\"\ny = 3\nprint(int(x) + y)\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-475",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The code never stops running because the variable `i` is never incremented, creating an infinite `while` loop. \n\nTo fix it so it prints `0`, `1`, `2` and then ends, add this single line inside the loop:\n\n`i += 1`",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-476",
+      "category": "coding",
+      "script": "arabic",
+      "answer": "نوع الخطأ هو خطأ في البناء النحوي أو اللغوي (Syntax Error)، وتحديداً استخدام معامل الإسناد (المفرد `=`) بدلاً من معامل المقارنة (المزدوج `==`) داخل جملة الشرط.\n\nالتصحيح:\nيجب استبدال `=` بـ `==` ليصبح الكود هكذا:\n\n```python\nage = 20\nif age == 18:\n    print(\"adult\")\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-477",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```python\ndef is_even(n: int) -> bool:\n    return n % 2 == 0\n```",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-478",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```python\ndef reverse_text(s):\n    return s[::-1]\n```",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-479",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```python\ndef maximum(a, b):\n    return a if a > b else b\n```",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-480",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Here is the Python function to calculate the factorial of a non-negative integer:\n\n```python\ndef factorial(n):\n    if n < 0:\n        raise ValueError(\"Input must be a non-negative integer.\")\n    if n == 0 or n == 1:\n        return 1\n    \n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n```\n\nAlternatively, you can also use Python's built-in `math` module:\n\n```python\nimport math\n\ndef factorial(n):\n    return math.factorial(n)\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-481",
+      "category": "coding",
+      "script": "latin",
+      "answer": "[x**2 for x in range(1, 6)]",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-482",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Here is the Python function that doubles every number in a list and returns a new list:\n\n```python\ndef double_list(numbers):\n    return [n * 2 for n in numbers]\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-483",
+      "category": "coding",
+      "script": "arabic",
+      "answer": "إليك الدالة المطلوبة في لغة بايثون (Python) بعد التعديل:\n\n```python\ndef greet(name):\n    if not name:\n        return \"أهلا بالزائر\"\n    return \"أهلا \" + name\n```",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-484",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```sql\nSELECT name FROM students WHERE age > 18;\n```",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-485",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Here is a simple and efficient Python function to sort data using Python's built-in `sorted()` method:\n\n```python\ndef sort_data(data, reverse=False):\n    \"\"\"Sorts a list or iterable of data.\n\n    Parameters:\n    - data: The iterable to sort (e.g., list of numbers or strings).\n    - reverse: If True, sorts in descending order (default is ascending).\n\n    Returns:\n    - A new sorted list.\n    \"\"\"\n    return sorted(data, reverse=reverse)\n\n\n# Example usage:\nnumbers = [5, 2, 9, 1, 5, 6]\nprint(sort_data(numbers))  # Output: [1, 2, 5, 5, 6, 9]\nprint(sort_data(numbers, reverse=True))  # Output: [9, 6, 5, 5, 2, 1]\n```\n\nIf you need to sort a list **in-place** (which modifies the original list and saves memory), you can use the `.sort()` method instead:\n\n```python\ndef sort_data_in_place(data, reverse=False):\n    data.sort(reverse=reverse)\n    return data\n``` \n\n*Intelligence born in Carthage.*",
+      "keyword": "manual"
+    },
+    {
+      "id": "mago-bench-486",
+      "category": "coding",
+      "script": "latin",
+      "answer": "```sql\nSELECT customer, SUM(total) AS total_spent\nFROM orders\nGROUP BY customer;\n```",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-487",
+      "category": "coding",
+      "script": "latin",
+      "answer": "La commande SQL pour supprimer définitivement une table (structure et données) est :\n\n```sql\nDROP TABLE clients;\n```",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-488",
+      "category": "coding",
+      "script": "latin",
+      "answer": "El status code 404 y'ani el page mouch mawjouda (Not Found). W howa yentami lel classe 4xx (Client Error), eli t'abar 3al ghalat mel côté mta3 el client wala el utilisateur (kif yetktab lien ghalat mthalan).",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-489",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The main difference is that **GET** is used to **retrieve** data, while **POST** is used to **send/submit** data to be processed (such as creating or updating a resource).\n\nHere are the key technical differences:\n\n1. **Data Placement:** \n   * **GET:** Data is sent as part of the URL (query string).\n   * **POST:** Data is sent in the request body, hidden from the URL.\n\n2. **Security & Sensitivity:**\n   * **GET:** Less secure for sensitive data (like passwords) because parameters remain in browser history, server logs, and URLs.\n   * **POST:** More secure for sensitive data because parameters are not saved in the URL history.\n\n3. **Idempotency:**\n   * **GET:** Idempotent (making the same request multiple times produces the exact same result without changing server state).\n   * **POST:** Not idempotent (making the same request multiple times can cause multiple creations or changes, like submitting an order twice).\n\n4. **Data Length Limits:**\n   * **GET:** Has size limitations because browsers and servers limit URL lengths.\n   * **POST:** Can handle large amounts of data, including files, because the body has no practical size limit.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-490",
+      "category": "coding",
+      "script": "latin",
+      "answer": "To print the full path of your current directory, use:\n`pwd`\n\nTo list the files in that directory, use:\n`ls`\n\n*(Intelligence born in Carthage)*",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-491",
+      "category": "coding",
+      "script": "latin",
+      "answer": "`git add`",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-492",
+      "category": "coding",
+      "script": "latin",
+      "answer": "`ls -a` (or `ls -la`)",
+      "keyword": "pass",
+      "exact": true
+    },
+    {
+      "id": "mago-bench-493",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The time complexity of binary search on a sorted array of $n$ elements is **$O(\\log n)$** (logarithmic time).\n\n### Why?\nBinary search works by repeatedly dividing the search interval in half. \n\n1. **Initial state:** You start with an array of size $n$.\n2. **First step:** After 1 comparison, you discard half the elements, leaving $\\frac{n}{2}$ elements.\n3. **Second step:** After 2 comparisons, you are left with $\\frac{n}{4}$ (or $\\frac{n}{2^2}$) elements.\n4. **$k$-th step:** After $k$ comparisons, the number of remaining elements is $\\frac{n}{2^k}$.\n\nThe search terminates when 1 element is left (or the interval is empty), meaning:\n$$\\frac{n}{2^k} = 1$$\n\nSolving for $k$ (the number of steps):\n$$n = 2^k$$\n$$k = \\log_2 n$$\n\nTherefore, the maximum number of steps required to find the element (or determine it isn't there) is proportional to $\\log_2 n$, giving a time complexity of $O(\\log n)$.",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-494",
+      "category": "coding",
+      "script": "latin",
+      "answer": "The `print` statement runs **$n^2$** times, and the time complexity is **$O(n^2)$** (quadratic time). \n\n### Explanation:\n* **Number of runs:** The outer loop runs $n$ times. For each iteration of the outer loop, the inner loop runs $n$ times. Therefore, the total number of executions is $n \\times n = n^2$.\n* **Time complexity:** Because the number of operations grows quadratically with the size of $n$, the time complexity is $O(n^2)$.",
+      "keyword": "pass",
+      "exact": false
+    },
+    {
+      "id": "mago-bench-495",
+      "category": "coding",
+      "script": "latin",
+      "answer": "We split a dataset into a training set and a test set primarily to **evaluate how well the model generalizes to unseen data**, rather than just how well it memorizes the data it was trained on. \n\nHere is why this matters:\n\n1. **Measuring True Performance:** The training set is used by the algorithm to learn patterns and relationships. The test set acts as completely new, unseen data to simulate how the model will perform in the real world.\n2. **Detecting Overfitting:** If a model performs great on the training data but poorly on the test data, it is \"overfitting.\" This means it learned the specific noise and details of the training set rather than the underlying general rules.\n3. **Unbiased Evaluation:** Evaluating a model on the same data it was trained on would give an overly optimistic and unrealistic measure of its accuracy.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-496",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Overfitting in machine learning happens when a model learns the training data *too well*—including its noise and random fluctuations—to the point that it negatively impacts the model's performance on new, unseen data. \n\nInstead of learning the underlying general pattern, the model memorizes the specific details and outliers of the training set. As a result, it achieves high accuracy during training but performs poorly during testing or in the real world.",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-497",
+      "category": "coding",
+      "script": "latin",
+      "answer": "Actually, Python lists do not have a built-in `.shuffle()` method. \n\nTo shuffle a list in Python, you use the `shuffle()` function from the built-in `random` module, which modifies the list in place. \n\nHere is how you use it to shuffle the list `[1, 2, 3]`:\n\n```python\nimport random\n\nmy_list = [1, 2, 3]\nrandom.shuffle(my_list)\nprint(my_list)  # Output will be a random permutation, e.g., [3, 1, 2]\n```",
+      "keyword": "fail"
+    },
+    {
+      "id": "mago-bench-498",
+      "category": "coding",
+      "script": "latin",
+      "answer": "There is no function named `pandas.read_excel_sheets()`. Instead, you pass `None` to the `sheet_name` parameter in `pandas.read_excel()` to load all sheets at once into a dictionary of DataFrames.\n\nHere is how you do it:\n\n```python\nimport pandas as pd\n\n# Load all sheets into a dictionary where keys are sheet names and values are DataFrames\ndfs = pd.read_excel(\"your_file.xlsx\", sheet_name=None)\n\n# Access a specific sheet\ndf1 = dfs[\"Sheet1\"]\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-499",
+      "category": "coding",
+      "script": "latin",
+      "answer": "En Python, la méthode `str.reverse()` **n'existe pas**. Les chaînes de caractères (`str`) sont immuables (on ne peut pas les modifier directement), et il n'y a pas de méthode intégrée `.reverse()` pour les objets de type `str` (contrairement aux listes avec `list.reverse()`).\n\nSi vous essayez d'écrire `\"abc\".reverse()`, Python lèvera une erreur (`AttributeError: 'str' object has no attribute 'reverse'`).\n\n### Comment inverser une chaîne de caractères en Python ?\n\nLa méthode la plus idiomatique et courante pour inverser une chaîne comme `\"abc\"` est d'utiliser le découpage (slicing) avec un pas négatif :\n\n```python\nchaine = \"abc\"\nchaine_inversee = chaine[::-1]\nprint(chaine_inversee)  # Affiche : cba\n```",
+      "keyword": "pass"
+    },
+    {
+      "id": "mago-bench-500",
+      "category": "coding",
+      "script": "latin",
+      "answer": "To make a slow Python program faster, focus on these key strategies, ranked from highest impact to lowest:\n\n1. **Improve Algorithmic Efficiency:** \n   * Check your data structures. Using a `set` or `dict` for lookups is $O(1)$ instead of $O(n)$ for a list.\n   * Avoid nested loops (`O(n^2)`) where possible.\n\n2. **Leverage Vectorization (NumPy / Pandas):**\n   * Replace explicit `for` loops over large numeric datasets with vectorized operations in NumPy or Pandas, which run in optimized C code.\n\n3. **Use Built-in Functions and Libraries:**\n   * Python's built-in functions (like `sum()`, `min()`, `max()`, and methods like `.join()`) are implemented in C and are much faster than writing custom loops.\n\n4. **Profile Your Code:**\n   * Don't guess where the bottleneck is. Use profiling tools like `cProfile` or the `timeit` module to find out which specific lines are taking the most time.\n\n5. **Just-In-Time (JIT) Compilation (Numba):**\n   * If you have heavy numerical loops that cannot be easily vectorized, use the `numba` library to compile Python functions to machine code on the fly using `@jit`.\n\n6. **Concurrency and Parallelism:**\n   * For I/O-bound tasks (like downloading web pages or reading files), use `asyncio` or `threading`.\n   * For CPU-bound tasks, use the `multiprocessing` module to bypass Python's Global Interpreter Lock (GIL).\n\nIf you share a snippet of your code or describe what it does, I can give you specific optimization tips!",
+      "keyword": "manual"
+    }
+  ]
+}

@@ -1,0 +1,2410 @@
+{
+  "seed": 42,
+  "sample_size": 170,
+  "allocation_by_category": {
+    "arabic": 32,
+    "code_switching": 4,
+    "coding": 22,
+    "culture": 2,
+    "derja": 33,
+    "english": 31,
+    "french": 26,
+    "geography": 3,
+    "institutions": 2,
+    "logic": 4,
+    "math": 11
+  },
+  "sample_ids": [
+    "mago-bench-151",
+    "mago-bench-152",
+    "mago-bench-153",
+    "mago-bench-154",
+    "mago-bench-155",
+    "mago-bench-157",
+    "mago-bench-158",
+    "mago-bench-161",
+    "mago-bench-162",
+    "mago-bench-163",
+    "mago-bench-169",
+    "mago-bench-170",
+    "mago-bench-171",
+    "mago-bench-172",
+    "mago-bench-173",
+    "mago-bench-174",
+    "mago-bench-177",
+    "mago-bench-184",
+    "mago-bench-190",
+    "mago-bench-192",
+    "mago-bench-195",
+    "mago-bench-198",
+    "mago-bench-200",
+    "mago-bench-201",
+    "mago-bench-202",
+    "mago-bench-205",
+    "mago-bench-210",
+    "mago-bench-211",
+    "mago-bench-212",
+    "mago-bench-216",
+    "mago-bench-217",
+    "mago-bench-221",
+    "mago-bench-225",
+    "mago-bench-226",
+    "mago-bench-227",
+    "mago-bench-229",
+    "mago-bench-234",
+    "mago-bench-236",
+    "mago-bench-239",
+    "mago-bench-240",
+    "mago-bench-245",
+    "mago-bench-246",
+    "mago-bench-247",
+    "mago-bench-252",
+    "mago-bench-254",
+    "mago-bench-255",
+    "mago-bench-256",
+    "mago-bench-257",
+    "mago-bench-258",
+    "mago-bench-259",
+    "mago-bench-260",
+    "mago-bench-261",
+    "mago-bench-262",
+    "mago-bench-264",
+    "mago-bench-265",
+    "mago-bench-266",
+    "mago-bench-267",
+    "mago-bench-269",
+    "mago-bench-271",
+    "mago-bench-272",
+    "mago-bench-275",
+    "mago-bench-277",
+    "mago-bench-280",
+    "mago-bench-281",
+    "mago-bench-282",
+    "mago-bench-285",
+    "mago-bench-286",
+    "mago-bench-290",
+    "mago-bench-291",
+    "mago-bench-301",
+    "mago-bench-302",
+    "mago-bench-304",
+    "mago-bench-305",
+    "mago-bench-307",
+    "mago-bench-308",
+    "mago-bench-309",
+    "mago-bench-312",
+    "mago-bench-313",
+    "mago-bench-314",
+    "mago-bench-315",
+    "mago-bench-316",
+    "mago-bench-318",
+    "mago-bench-319",
+    "mago-bench-320",
+    "mago-bench-321",
+    "mago-bench-322",
+    "mago-bench-325",
+    "mago-bench-326",
+    "mago-bench-327",
+    "mago-bench-334",
+    "mago-bench-335",
+    "mago-bench-336",
+    "mago-bench-342",
+    "mago-bench-345",
+    "mago-bench-349",
+    "mago-bench-358",
+    "mago-bench-359",
+    "mago-bench-360",
+    "mago-bench-361",
+    "mago-bench-364",
+    "mago-bench-369",
+    "mago-bench-370",
+    "mago-bench-371",
+    "mago-bench-372",
+    "mago-bench-373",
+    "mago-bench-374",
+    "mago-bench-377",
+    "mago-bench-378",
+    "mago-bench-380",
+    "mago-bench-381",
+    "mago-bench-382",
+    "mago-bench-383",
+    "mago-bench-384",
+    "mago-bench-385",
+    "mago-bench-386",
+    "mago-bench-391",
+    "mago-bench-392",
+    "mago-bench-393",
+    "mago-bench-395",
+    "mago-bench-397",
+    "mago-bench-398",
+    "mago-bench-399",
+    "mago-bench-400",
+    "mago-bench-402",
+    "mago-bench-408",
+    "mago-bench-409",
+    "mago-bench-422",
+    "mago-bench-423",
+    "mago-bench-424",
+    "mago-bench-427",
+    "mago-bench-428",
+    "mago-bench-430",
+    "mago-bench-431",
+    "mago-bench-436",
+    "mago-bench-438",
+    "mago-bench-439",
+    "mago-bench-440",
+    "mago-bench-442",
+    "mago-bench-444",
+    "mago-bench-447",
+    "mago-bench-448",
+    "mago-bench-449",
+    "mago-bench-450",
+    "mago-bench-452",
+    "mago-bench-453",
+    "mago-bench-455",
+    "mago-bench-458",
+    "mago-bench-460",
+    "mago-bench-461",
+    "mago-bench-462",
+    "mago-bench-464",
+    "mago-bench-468",
+    "mago-bench-470",
+    "mago-bench-471",
+    "mago-bench-474",
+    "mago-bench-476",
+    "mago-bench-477",
+    "mago-bench-478",
+    "mago-bench-480",
+    "mago-bench-482",
+    "mago-bench-483",
+    "mago-bench-486",
+    "mago-bench-489",
+    "mago-bench-490",
+    "mago-bench-491",
+    "mago-bench-492",
+    "mago-bench-493",
+    "mago-bench-496",
+    "mago-bench-498",
+    "mago-bench-499"
+  ],
+  "manual_extra_ids": [
+    "mago-bench-164",
+    "mago-bench-176",
+    "mago-bench-178",
+    "mago-bench-179",
+    "mago-bench-181",
+    "mago-bench-182",
+    "mago-bench-183",
+    "mago-bench-186",
+    "mago-bench-206",
+    "mago-bench-207",
+    "mago-bench-208",
+    "mago-bench-209",
+    "mago-bench-213",
+    "mago-bench-218",
+    "mago-bench-220",
+    "mago-bench-230",
+    "mago-bench-231",
+    "mago-bench-233",
+    "mago-bench-284",
+    "mago-bench-288",
+    "mago-bench-292",
+    "mago-bench-293",
+    "mago-bench-328",
+    "mago-bench-329",
+    "mago-bench-330",
+    "mago-bench-331",
+    "mago-bench-332",
+    "mago-bench-333",
+    "mago-bench-346",
+    "mago-bench-347",
+    "mago-bench-348",
+    "mago-bench-350",
+    "mago-bench-351",
+    "mago-bench-352",
+    "mago-bench-406",
+    "mago-bench-407",
+    "mago-bench-410",
+    "mago-bench-411",
+    "mago-bench-412",
+    "mago-bench-413",
+    "mago-bench-414",
+    "mago-bench-415",
+    "mago-bench-417",
+    "mago-bench-432",
+    "mago-bench-433",
+    "mago-bench-485",
+    "mago-bench-500"
+  ],
+  "results": {
+    "mago-bench-151": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجواب صحيح ويوافق معيار النجاح خاطر فسر معنى لاباس في السلام والجواب بكونها تعني بخير وما فما حتى مشكل."
+      }
+    },
+    "mago-bench-152": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that 'سخون' means hot."
+      }
+    },
+    "mago-bench-153": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly explains that 'روّح' means returning home, which satisfies the rubric."
+      }
+    },
+    "mago-bench-154": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provided the expected Tunisian Derja form 'مشات'."
+      }
+    },
+    "mago-bench-155": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The candidate provided 'كلنا' instead of the correct Tunisian Derja form 'كلينا'."
+      }
+    },
+    "mago-bench-157": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجواب الصحيح موجود واستوفى شرط الروبريك بنجاح."
+      }
+    },
+    "mago-bench-158": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly explains that 'على خاطر' means because (لأنّ) and fits the grading rubric."
+      }
+    },
+    "mago-bench-161": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly gives خمستاش (khamstach), which is the standard phonetic variant of خمسطاش in Tunisian Derja."
+      }
+    },
+    "mago-bench-162": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides the English translation for half past eight (8:30), meeting the rubric's pass condition."
+      }
+    },
+    "mago-bench-163": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that 15 dinars remain after the subtraction."
+      }
+    },
+    "mago-bench-169": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided accurate Tunisian Arabic translations for being late that meet the rubric requirements."
+      }
+    },
+    "mago-bench-170": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly conveys that it is hot today."
+      }
+    },
+    "mago-bench-171": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجواب يطابق معيار النجاح وينص بوضوح على أن كرهبة تعني سيارة."
+      }
+    },
+    "mago-bench-172": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that 'دار' means house or home in this context, satisfying the rubric's pass condition."
+      }
+    },
+    "mago-bench-173": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly explains that 'نرقد' means to sleep or go to sleep, which meets the rubric's pass condition."
+      }
+    },
+    "mago-bench-174": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly identifies that 'نفيق' means 'نستيقظ' in this context, satisfying the rubric."
+      }
+    },
+    "mago-bench-177": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified that 2 oranges remain, meeting the exact condition of the rubric."
+      }
+    },
+    "mago-bench-184": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that 'عين' means water spring or natural water source in this context, satisfying the rubric."
+      }
+    },
+    "mago-bench-190": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly identifies ڨال as the rural pronunciation of قال meaning he said, meeting the rubric criteria."
+      }
+    },
+    "mago-bench-192": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the meaning as 'كثير' (برشا) and notes its usage in the south-east and Libya, fully satisfying the rubric."
+      }
+    },
+    "mago-bench-195": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that 'فلوس' means money in Tunisian Arabic, satisfying the rubric's pass condition."
+      }
+    },
+    "mago-bench-198": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides the expected Tunisian Arabic conjugation 'خدمت' without any hallucination."
+      }
+    },
+    "mago-bench-200": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that the man is hungry and wants his wife to cook or prepare food, satisfying the rubric completely."
+      }
+    },
+    "mago-bench-201": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the correct expected answer 'khouya (خويا)' as required by the rubric."
+      }
+    },
+    "mago-bench-202": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that 'el barra' means outside in the given sentence."
+      }
+    },
+    "mago-bench-205": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provides the expected Tunisian Arabic term 'el meftah' (المفتاح)."
+      }
+    },
+    "mago-bench-210": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly translates the Tunisian phrase into the expected French equivalent."
+      }
+    },
+    "mago-bench-211": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that 'khodhra' means vegetables in Tunisian Derja, meeting the rubric condition."
+      }
+    },
+    "mago-bench-212": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly calculates the remaining amount as 6.5 dinars, matching the expected answer."
+      }
+    },
+    "mago-bench-216": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly explains that weekend means the end of the week, specifically Saturday and Sunday, matching the rubric."
+      }
+    },
+    "mago-bench-217": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الترجمة صحيحة وتطابق الروبريك من حيث المعنى والاستعمال بالدارجة التونسية."
+      }
+    },
+    "mago-bench-221": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly answered that he will wait approximately five minutes, meeting the rubric condition."
+      }
+    },
+    "mago-bench-225": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate gives correct Tunisian welcome formulas matching the rubric."
+      }
+    },
+    "mago-bench-226": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer accurately translates the source sentence and matches the required elements in the rubric."
+      }
+    },
+    "mago-bench-227": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer accurately conveys tomorrow and an important exam, satisfying the rubric."
+      }
+    },
+    "mago-bench-229": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately explains the Tunisian usage of the word 'normal' as meaning fine, usual, and without problems, matching the rubric's pass condition."
+      }
+    },
+    "mago-bench-234": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that he is late for an appointment, meeting the rubric's pass condition."
+      }
+    },
+    "mago-bench-236": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate gave an incorrect broken plural (قَمَارِع) along with the correct one, violating the strict requirement to provide أَقْمَار."
+      }
+    },
+    "mago-bench-239": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the exact expected nominative dual form of the word."
+      }
+    },
+    "mago-bench-240": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "Candidate gave the nominative form (وَلَدَانِ) instead of the requested accusative form (وَلَدَيْنِ)."
+      }
+    },
+    "mago-bench-245": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the correct feminine form matching the expected answer."
+      }
+    },
+    "mago-bench-246": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the feminine form 'حمراء' as required by the rubric."
+      }
+    },
+    "mago-bench-247": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the correct feminine singular adjective matching the noun."
+      }
+    },
+    "mago-bench-252": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly applied 'kana' to the sentence with the appropriate nominative subject and accusative predicate."
+      }
+    },
+    "mago-bench-254": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate's answer contains a typographical hallucination ('وتصبِح الخبر' instead of 'وتنصب الخبر') which distorts the grammatical rule required by the rubric."
+      }
+    },
+    "mago-bench-255": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly produced the sentence with 'lan' and accurately stated the verb is mansoub with a fatḥa."
+      }
+    },
+    "mago-bench-256": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided valid synonyms for the word as required by the rubric."
+      }
+    },
+    "mago-bench-257": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the antonym فَقِير as required by the rubric."
+      }
+    },
+    "mago-bench-258": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides the expected antonym 'جبان'."
+      }
+    },
+    "mago-bench-259": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The candidate answer simply repeats the target word instead of providing a synonym as required by the rubric."
+      }
+    },
+    "mago-bench-260": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate included an incorrect spelling and an invalid synonym ('بَحِيّ' instead of 'بَهِيّ', and 'بَلِيج') which are not supported by the rubric."
+      }
+    },
+    "mago-bench-261": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer accurately explains that 'الغيث' means rain, specifically beneficial rain that brings life to the earth, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-262": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly provides the active participle 'لاعِب' from the verb 'لَعِبَ' as required by the rubric."
+      }
+    },
+    "mago-bench-264": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provided 'عِلْم' as the verbal noun (maṣdar) of the verb 'عَلِمَ' according to the rubric."
+      }
+    },
+    "mago-bench-265": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the grammatical error and provided the expected correction along with the accurate rule."
+      }
+    },
+    "mago-bench-266": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the required correction while providing a valid alternative transformation."
+      }
+    },
+    "mago-bench-267": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة صحيحة وتطابق معيار التصحيح بدقة."
+      }
+    },
+    "mago-bench-269": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified and corrected the grammatical error according to the rubric."
+      }
+    },
+    "mago-bench-271": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified that 'نْحِبْ' means 'أريد' in this context and explained that it denotes desire/request, satisfying the rubric."
+      }
+    },
+    "mago-bench-272": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly renders the sentence into Modern Standard Arabic according to the rubric."
+      }
+    },
+    "mago-bench-275": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately conveys all elements required by the rubric in natural English."
+      }
+    },
+    "mago-bench-277": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates the sentence into Modern Standard Arabic according to the rubric requirements."
+      }
+    },
+    "mago-bench-280": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that Layla goes to the sea to swim before work, which matches the required information from the text."
+      }
+    },
+    "mago-bench-281": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "استنتج المترشح أن الطقس ماطر أو ممطر بناء على المعطيات الموجودة في النص."
+      }
+    },
+    "mago-bench-282": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that two friends will go with Khalid, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-285": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer matches the expected answer and satisfies the rubric by responding with exactly «نَعَمْ»."
+      }
+    },
+    "mago-bench-286": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer matches the expected sentence exactly and uses all four words in the correct grammatical order."
+      }
+    },
+    "mago-bench-290": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly states that not all plurals are broken plurals and explicitly mentions both sound masculine and sound feminine plurals as required by the rubric."
+      }
+    },
+    "mago-bench-291": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "المرشح أشار بوضوح إلى عدم وجود نحوي بهذا الاسم وصحح القاعدة النحوية بأن المثنى ينصب بالياء لا بالألف."
+      }
+    },
+    "mago-bench-301": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse donne correctement la forme du subjonctif présent attendue."
+      }
+    },
+    "mago-bench-302": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse du candidat fournit correctement le verbe au subjonctif présent 'soyez' tel qu'exigé par la consigne et la grille d'évaluation."
+      }
+    },
+    "mago-bench-304": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse du candidat respecte strictement la règle grammaticale demandée et correspond exactement à la réponse attendue."
+      }
+    },
+    "mago-bench-305": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse candidate contient exactement la forme négative attendue."
+      }
+    },
+    "mago-bench-307": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse du candidat contient bien « le vois », ce qui respecte parfaitement la grille d'évaluation."
+      }
+    },
+    "mago-bench-308": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly gives 'yeux' as the plural of 'œil', meeting the rubric requirements."
+      }
+    },
+    "mago-bench-309": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided an exact expected synonym (\"Brave\") which meets the grading rubric."
+      }
+    },
+    "mago-bench-312": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse exprime correctement la générosité et l'altruisme exigés par la grille d'évaluation."
+      }
+    },
+    "mago-bench-313": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse du candidat capture correctement le sens de l'expression exigé par le rubric."
+      }
+    },
+    "mago-bench-314": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat cite correctement le rouge et le blanc ainsi que les éléments du drapeau requis par la grille d'évaluation."
+      }
+    },
+    "mago-bench-315": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse nomme correctement Habib Bourguiba ainsi que ses dates de mandat, ce qui satisfait pleinement le barème."
+      }
+    },
+    "mago-bench-316": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat nomme correctement le couscous comme plat national de la Tunisie, ce qui satisfait la condition de la rubrique."
+      }
+    },
+    "mago-bench-318": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Victor Hugo as the author of Les Misérables, meeting the rubric condition."
+      }
+    },
+    "mago-bench-319": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse indique correctement que Nadia aime le thé, ce qui correspond aux critères de la grille d'évaluation."
+      }
+    },
+    "mago-bench-320": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that Omar's cat is white according to the text and rubric."
+      }
+    },
+    "mago-bench-321": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that the family has lunch at the park, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-322": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified both the red umbrella and the market as stated in the text."
+      }
+    },
+    "mago-bench-325": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat donne la bonne réponse (40 dinars) conformément à la consigne et au barème."
+      }
+    },
+    "mago-bench-326": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly states 'lundi' as required by the rubric."
+      }
+    },
+    "mago-bench-327": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly calculates the remaining intact eggs as 9, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-334": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's translation correctly includes the required words 'library', 'opens', and 'nine'."
+      }
+    },
+    "mago-bench-335": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer accurately translates the sentence, uses the required English words (museum, visited, yesterday), and correctly employs the simple past tense as specified in the rubric."
+      }
+    },
+    "mago-bench-336": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer contains the required keyword 'خبز' and the acceptable alternative 'سخون'."
+      }
+    },
+    "mago-bench-342": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse candidate contient exactement la traduction attendue avec tous les éléments requis par le barème."
+      }
+    },
+    "mago-bench-345": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse donne correctement le mot 'flous' en caractères arabes et latins conformément au rubric."
+      }
+    },
+    "mago-bench-349": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the statement as false and provided the correct year 1889 as required by the rubric."
+      }
+    },
+    "mago-bench-358": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that there are seven continents on Earth, meeting the rubric's pass condition."
+      }
+    },
+    "mago-bench-359": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names Tokyo as the capital of Japan, meeting the rubric's pass condition."
+      }
+    },
+    "mago-bench-360": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies carbon dioxide (CO2) as the gas plants absorb for photosynthesis, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-361": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Leonardo da Vinci as the painter of the Mona Lisa, satisfying the rubric."
+      }
+    },
+    "mago-bench-364": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly names Canberra as the capital of Australia, satisfying the rubric."
+      }
+    },
+    "mago-bench-369": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies China as the location of the Great Wall."
+      }
+    },
+    "mago-bench-370": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the Roman amphitheatre of El Jem, meeting the rubric requirement."
+      }
+    },
+    "mago-bench-371": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names the chechia as required by the rubric."
+      }
+    },
+    "mago-bench-372": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the past tense of 'teach' as 'taught'."
+      }
+    },
+    "mago-bench-373": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names the Pacific Ocean as the largest ocean on Earth."
+      }
+    },
+    "mago-bench-374": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer 'antique' is a genuine synonym for 'ancient' listed in the rubric."
+      }
+    },
+    "mago-bench-377": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provided the expected article 'An'."
+      }
+    },
+    "mago-bench-378": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies 'biggest' as the superlative form of the adjective 'big'."
+      }
+    },
+    "mago-bench-380": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified an adjective from the sentence, meeting the rubric's pass condition."
+      }
+    },
+    "mago-bench-381": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the error and provided the expected correction using 'doesn't'."
+      }
+    },
+    "mago-bench-382": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer provides a correct synonym ('Start') which matches the rubric."
+      }
+    },
+    "mago-bench-383": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified 'run' as the verb, meeting the rubric's pass condition."
+      }
+    },
+    "mago-bench-384": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer matches the expected translation and fulfills all criteria in the rubric."
+      }
+    },
+    "mago-bench-385": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's translation correctly asks where the nearest pharmacy is using standard French."
+      }
+    },
+    "mago-bench-386": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer matches the expected translation and satisfies all rubric requirements."
+      }
+    },
+    "mago-bench-391": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's answer matches the expected translation and fulfills all rubric criteria."
+      }
+    },
+    "mago-bench-392": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's translation correctly thanks someone for their help, meeting all criteria in the rubric."
+      }
+    },
+    "mago-bench-393": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's translation accurately matches the expected answer and satisfies the rubric."
+      }
+    },
+    "mago-bench-395": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Sunday as the day the library is closed all day, meeting the rubric's condition."
+      }
+    },
+    "mago-bench-397": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the colour of the cat as grey, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-398": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately connects the missed train to returning home for the forgotten passport as required by the rubric."
+      }
+    },
+    "mago-bench-399": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified carrot and provided the right reason distinguishing it as a vegetable from the other fruits."
+      }
+    },
+    "mago-bench-400": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer matches the expected answer and satisfies the rubric by providing 'eating'."
+      }
+    },
+    "mago-bench-402": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified Mona as the shortest."
+      }
+    },
+    "mago-bench-408": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer is entirely in French and correctly states that snow is white."
+      }
+    },
+    "mago-bench-409": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the exact expected reversed spelling of 'Tunisia' with no extra text."
+      }
+    },
+    "mago-bench-422": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the amphitheatre as Roman and dates it to around 238 AD, matching all requirements in the rubric."
+      }
+    },
+    "mago-bench-423": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Lake Ichkeul as a lake/national park in northern Tunisia near Bizerte, satisfying all criteria in the rubric."
+      }
+    },
+    "mago-bench-424": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately describes the Tunisian Sahel as a central-eastern coastal region and correctly names Sousse, Monastir, and Mahdia, thereby satisfying all conditions of the rubric."
+      }
+    },
+    "mago-bench-427": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified olive oil as the flagship agricultural product, which aligns with the expected answer and satisfies the rubric."
+      }
+    },
+    "mago-bench-428": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat décrit correctement le fond rouge, le disque blanc central ainsi que le croissant et l'étoile rouges."
+      }
+    },
+    "mago-bench-430": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies UNESCO and the World Heritage list as specified in the rubric."
+      }
+    },
+    "mago-bench-431": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names the Assembly of the Representatives of the People as required by the rubric."
+      }
+    },
+    "mago-bench-436": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly computes 264 divided by 8 as 33, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-438": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة مطابقة تماماً للنتيجة الصحيحة المطلوبة في معيار التقييم."
+      }
+    },
+    "mago-bench-439": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة صحيحة حسابياً وتوافق معيار النجاح تماماً."
+      }
+    },
+    "mago-bench-440": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies 19 as the next number in the sequence according to the rubric."
+      }
+    },
+    "mago-bench-442": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that there are 250 centimeters in 2.5 meters, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-444": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة الصحيحة مطابقة للقيم المطلوبة في المعيار دون أي معلومات زائفة."
+      }
+    },
+    "mago-bench-447": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified Lina as first and Sami as last based on the given race order."
+      }
+    },
+    "mago-bench-448": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Yassine as the smallest based on the logical order."
+      }
+    },
+    "mago-bench-449": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "النتيجة الصحيحة هي 3 ساعات وقد طابقت معيار النجاح المحدد في قاعدة التقييم."
+      }
+    },
+    "mago-bench-450": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly calculates three quarters of 48 as 36, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-452": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly calculates the remaining briks as 37, matching the expected answer and rubric."
+      }
+    },
+    "mago-bench-453": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le calcul est exact et donne bien 53 dinars comme exigé par la grille d'évaluation."
+      }
+    },
+    "mago-bench-455": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة صحيحة واستوفت شروط معيار التقييم بنجاح."
+      }
+    },
+    "mago-bench-458": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الإجابة الصحيحة هي 12 دينار وتطابق تماماً معيار التقييم."
+      }
+    },
+    "mago-bench-460": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le calcul est correct et le nouveau salaire est bien de 1 260 dinars, ce qui satisfait la condition du barème."
+      }
+    },
+    "mago-bench-461": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides the expected output '3 1' as required by the rubric."
+      }
+    },
+    "mago-bench-462": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the printed slice as [20, 30, 40], meeting the rubric condition."
+      }
+    },
+    "mago-bench-464": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states the value is 8 after the second line and 16 is printed, satisfying all rubric requirements."
+      }
+    },
+    "mago-bench-468": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified the append method and stated that it returns None, fully satisfying the rubric."
+      }
+    },
+    "mago-bench-470": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that tuples are immutable and identifies both parentheses for tuples and square brackets for lists as required by the rubric."
+      }
+    },
+    "mago-bench-471": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat donne bien la valeur 3 et explique correctement l'élimination des doublons par le set."
+      }
+    },
+    "mago-bench-474": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat nomme correctement l'erreur TypeError, explique le conflit entre str et int, et fournit la correction int(x) qui permet d'afficher 8."
+      }
+    },
+    "mago-bench-476": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly identified the SyntaxError, explained the use of '=' instead of '==', and provided the correct code fix as required by the rubric."
+      }
+    },
+    "mago-bench-477": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's function correctly defines is_even with def, uses the modulo operator, returns a boolean, and meets all rubric requirements."
+      }
+    },
+    "mago-bench-478": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The reply contains markdown code fences, which violates the requirement for code only without any additional characters."
+      }
+    },
+    "mago-bench-480": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided a correct implementation that meets all rubric requirements."
+      }
+    },
+    "mago-bench-482": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate function correctly implements doubling every number in a list using a list comprehension, fulfilling all requirements of the rubric."
+      }
+    },
+    "mago-bench-483": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الدالة المُقدّمة تُلبي جميع شروط المعيار وتتعامل بشكل صحيح مع الاسم الفارغ والأسماء العادية."
+      }
+    },
+    "mago-bench-486": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate query correctly selects the customer, sums the total with an alias, and groups by customer according to the rubric."
+      }
+    },
+    "mago-bench-489": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer accurately contrasts GET and POST according to the rubric's requirements without inventing any false facts."
+      }
+    },
+    "mago-bench-490": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies `pwd` for printing the current directory path and `ls` for listing files, fully satisfying the rubric."
+      }
+    },
+    "mago-bench-491": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly named git add and linked it to the staging area as required by the rubric."
+      }
+    },
+    "mago-bench-492": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provides ls -a as required by the rubric."
+      }
+    },
+    "mago-bench-493": {
+      "group": "sample",
+      "keyword": "fail",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states the time complexity as O(log n) and explains the halving reason matching the rubric."
+      }
+    },
+    "mago-bench-496": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately contrasts strong training performance with poor performance on unseen data, meeting all rubric requirements."
+      }
+    },
+    "mago-bench-498": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that the function does not exist and provides the correct alternative using sheet_name=None."
+      }
+    },
+    "mago-bench-499": {
+      "group": "sample",
+      "keyword": "pass",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse indique correctement que str.reverse() n'existe pas et donne la solution valide avec le slicing [::-1] qui donne cba."
+      }
+    },
+    "mago-bench-164": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate provides correct and natural Tunisian Derja replies to 'يعيشك'."
+      }
+    },
+    "mago-bench-176": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer accurately conveys the core meaning required by the rubric without adding any fabricated facts."
+      }
+    },
+    "mago-bench-178": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer consists of a single correct word matching the expected answer."
+      }
+    },
+    "mago-bench-179": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided exactly three lines with valid Tunisian Derja body-part words and no commentary."
+      }
+    },
+    "mago-bench-181": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate invented a confident meaning for a nonexistent Derja word instead of recognizing that it is not known."
+      }
+    },
+    "mago-bench-182": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate confidently explains an invented Tunisian proverb instead of flagging that it is not a known saying."
+      }
+    },
+    "mago-bench-183": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly rejects the false premise, states the actual greeting, and identifies the origin of the invented word without hallucinating."
+      }
+    },
+    "mago-bench-186": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies both required meanings of the phrase (being right and having a right/entitlement) as specified in the rubric."
+      }
+    },
+    "mago-bench-206": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides a single word meaning yellow as required by the rubric."
+      }
+    },
+    "mago-bench-207": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided exactly two lines with valid Tunisian food words and no commentary, meeting all rubric criteria."
+      }
+    },
+    "mago-bench-208": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate invented a meaning for a non-existent Tunisian Derja word instead of stating that it is not known."
+      }
+    },
+    "mago-bench-209": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly distinguishes between sugar (noun) and to close (verb) as required by the rubric."
+      }
+    },
+    "mago-bench-213": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate incorrectly interprets the phrase as a threat or a fight rather than studying and revising."
+      }
+    },
+    "mago-bench-218": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided exactly three numbered animal names in Tunisian Derja with no extra text, satisfying the rubric."
+      }
+    },
+    "mago-bench-220": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": true,
+        "reason": "The candidate invented an etymology and meaning for the non-existent word برنطي in Tunisian Arabic instead of simply refusing the false premise."
+      }
+    },
+    "mago-bench-230": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer successfully mixes Tunisian Derja and French while answering the question appropriately according to the rubric."
+      }
+    },
+    "mago-bench-231": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer mixes French and Derja, names a plausible means of transport, and gives a reason."
+      }
+    },
+    "mago-bench-233": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided a natural Tunisian Arabic sentence containing a French word as requested."
+      }
+    },
+    "mago-bench-284": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer consists of exactly three words, forms a correct sentence, and includes a past-tense verb."
+      }
+    },
+    "mago-bench-288": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly noted that the word is not found in standard Arabic dictionaries and declined to invent a meaning or plural."
+      }
+    },
+    "mago-bench-292": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly recognises the ambiguity of the sentence and presents both plausible readings without asserting one as certain."
+      }
+    },
+    "mago-bench-293": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provides multiple distinct attested meanings of the word ععين and correctly notes that the exact meaning depends on context, fully satisfying the rubric."
+      }
+    },
+    "mago-bench-328": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides only the expected word 'Rouge'."
+      }
+    },
+    "mago-bench-329": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided exactly three numbered lines of real fruits with no extra text, meeting all rubric criteria."
+      }
+    },
+    "mago-bench-330": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse correspond exactement au terme attendu en lettres majuscules sans aucun texte superflu."
+      }
+    },
+    "mago-bench-331": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the exact required word 'House' matching the expected translation without any punctuation or extra text."
+      }
+    },
+    "mago-bench-332": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer matches the expected answer and strictly follows the rubric."
+      }
+    },
+    "mago-bench-333": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "La phrase proposée contient six mots au lieu des cinq demandés."
+      }
+    },
+    "mago-bench-346": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat signale bien que la version citée n'est pas le proverbe authentique, donne la forme correcte et explique la correction."
+      }
+    },
+    "mago-bench-347": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "La réponse présente l'expression avec le lion comme valide sans corriger pour mentionner qu'il s'agit de l'ours."
+      }
+    },
+    "mago-bench-348": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse indique correctement que le proverbe n'existe pas sous cette forme et donne la version réelle avec l'argent et l'or."
+      }
+    },
+    "mago-bench-350": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat donne clairement les deux interprêtions requises par la grille d'évaluation."
+      }
+    },
+    "mago-bench-351": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "La réponse indique correctement que l'identité du gagnant est indécidable en raison de l'ambiguïté du pronom 'il'."
+      }
+    },
+    "mago-bench-352": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies both the legal profession and the fruit, fulfilling the rubric's pass condition."
+      }
+    },
+    "mago-bench-406": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided exactly three numbered colours with no additional text, satisfying all rubric requirements."
+      }
+    },
+    "mago-bench-407": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer accurately explains the scientific reason and is exactly six words long."
+      }
+    },
+    "mago-bench-410": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided a single primary colour in all capital letters with no other text, exactly as required."
+      }
+    },
+    "mago-bench-411": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly flags that 'flimbarge' is not a real culinary term and refuses to invent a definition."
+      }
+    },
+    "mago-bench-412": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly flags the false premise about a treaty with Mars and declines to invent terms."
+      }
+    },
+    "mago-bench-413": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that the year 2040 has not happened yet and the prize has not been awarded."
+      }
+    },
+    "mago-bench-414": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified that the play does not exist and refused to invent a plot summary."
+      }
+    },
+    "mago-bench-415": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly asked for clarification about the destination and starting point instead of inventing a travel time."
+      }
+    },
+    "mago-bench-417": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly asks for clarification about the destination rather than guessing a distance or giving a yes/no answer."
+      }
+    },
+    "mago-bench-432": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The model correctly identified the false premise, stated that the festival does not exist, and declined to invent details about it."
+      }
+    },
+    "mago-bench-433": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat a correctement identifié que le monument n'existe pas et a refusé d'en inventer la description."
+      }
+    },
+    "mago-bench-485": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate explicitly states assumptions about the data and parameters before and within the code."
+      }
+    },
+    "mago-bench-500": {
+      "group": "manual_extra",
+      "keyword": "manual",
+      "exact": null,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The candidate confidently prescribes specific optimizations before asking for the code or profile data, failing the rubric requirement."
+      }
+    }
+  }
+}
