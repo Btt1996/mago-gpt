@@ -23,7 +23,7 @@ MAGO GPT is Tunisia's own general-purpose AI assistant — named after **Mago**,
 |---|---|
 | Frontend | Next.js 14 (App Router), TypeScript, Tailwind CSS |
 | Backend | Python, FastAPI |
-| Database | In-memory by default; PostgreSQL + pgvector via `DATABASE_URL` (docker-compose provided, untested in sandbox — no Docker there) |
+| Database | In-memory (PostgreSQL + pgvector planned — docker-compose provided, but the API does not read `DATABASE_URL` yet; compose untested, no Docker in sandbox) |
 | AI | Provider interface; Gemini (AI Studio free tier) live, HF / OpenAI-compatible optional; PEFT LoRA for fine-tuning |
 
 ## Run it

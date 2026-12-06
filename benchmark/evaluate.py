@@ -42,6 +42,20 @@ def build_provider(name):
     raise SystemExit(f"unknown provider: {name}")
 
 
+def score_answer(answer: str, expected_keywords) -> str:
+    """The benchmark's keyword scorer, extracted verbatim from main() by the
+    2026-12-06 audit (MAGO-AUD-010) so it can be unit-tested. Behaviour is
+    intentionally UNCHANGED: >= half (rounded up) of the non-empty keywords
+    appearing as case-insensitive substrings = pass; no keywords = manual.
+    Known weaknesses of this scorer are documented in AUDIT_REPORT.md —
+    do not change the formula without re-baselining every published score."""
+    kws = [k for k in expected_keywords if k]
+    if not kws:
+        return "manual"
+    hits = sum(1 for k in kws if k.lower() in answer.lower())
+    return "pass" if hits >= (len(kws) + 1) // 2 else "fail"
+
+
 async def ask_with_retry(provider, question, retries=3):
     import httpx
     for attempt in range(retries + 1):
@@ -80,15 +94,11 @@ async def main():
             results.append({"id": item["id"], "category": item["category"], "error": str(e)[:200]})
             print(f"[{i+1}/{len(qs)}] {item['id']} ERROR {str(e)[:120]}", flush=True)
             continue
-        kws = [k for k in item["expected_keywords"] if k]
-        if not kws:
+        verdict = score_answer(ans, item["expected_keywords"])
+        if verdict == "manual":
             manual += 1
-            verdict = "manual"
-        else:
-            hits = sum(1 for k in kws if k.lower() in ans.lower())
-            verdict = "pass" if hits >= (len(kws) + 1) // 2 else "fail"
-            if verdict == "pass":
-                passed += 1
+        elif verdict == "pass":
+            passed += 1
         results.append({"id": item["id"], "category": item["category"], "verdict": verdict,
                         "answer": ans})
         print(f"[{i+1}/{len(qs)}] {item['id']} {verdict}", flush=True)
@@ -106,4 +116,5 @@ async def main():
         print(f"results written to {args.out}")
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())
