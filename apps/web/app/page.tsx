@@ -15,10 +15,14 @@ export default function Page() {
   const [input, setInput] = useState('');
   const [lang, setLang] = useState('auto');
   const [busy, setBusy] = useState(false);
+  const [provider, setProvider] = useState('');
   const [err, setErr] = useState('');
   const endRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => { try { const s = JSON.parse(localStorage.getItem('mago-convs') || '[]'); setConvs(s); if (s[0]) setActive(s[0].id); } catch {} }, []);
+  // Audit fix (MAGO-AUD-008): the header previously hardcoded "Demo provider"
+  // even when the API was serving a live model. Show the real provider.
+  useEffect(() => { fetch(`${API}/health`).then(r => r.json()).then(j => setProvider(j.provider || '')).catch(() => setProvider('')); }, []);
   useEffect(() => { localStorage.setItem('mago-convs', JSON.stringify(convs)); endRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [convs]);
   const conv = convs.find(c => c.id === active);
 
@@ -39,9 +43,14 @@ export default function Page() {
     try {
       const r = await fetch(`${API}/api/chat/stream`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: text, language: lang }) });
       if (!r.ok || !r.body) throw new Error(`API ${r.status} — is the backend running on ${API}?`);
-      const reader = r.body.getReader(); const dec = new TextDecoder(); let acc = '';
+      const reader = r.body.getReader(); const dec = new TextDecoder(); let acc = ''; let buf = '';
+      // Audit fix (MAGO-AUD-009): decode with stream:true and keep the partial
+      // line tail in `buf` — previously a frame split across TCP chunks (or a
+      // multi-byte Arabic char split across chunks) was silently dropped.
       for (;;) { const { done, value } = await reader.read(); if (done) break;
-        for (const line of dec.decode(value).split('\n')) { if (line.startsWith('data: ')) { try { const j = JSON.parse(line.slice(6)); if (j.token) { acc += j.token; update(target.id, [...msgs.slice(0, -1), { role: 'assistant', content: acc }]); } } catch {} } } }
+        buf += dec.decode(value, { stream: true });
+        const lines = buf.split('\n'); buf = lines.pop() || '';
+        for (const line of lines) { if (!line.startsWith('data: ')) continue; let j: any = null; try { j = JSON.parse(line.slice(6)); } catch { continue; } if (j.token) { acc += j.token; update(target.id, [...msgs.slice(0, -1), { role: 'assistant', content: acc }]); } if (j.error) throw new Error(j.error); } }
       if (!acc) throw new Error('Empty response from API');
     } catch (e: any) { setErr(e.message || 'Request failed'); update(target.id, msgs.slice(0, -1)); }
     setBusy(false);
@@ -61,7 +70,7 @@ export default function Page() {
           <select value={lang} onChange={e => setLang(e.target.value)} className="bg-panel rounded px-2 py-1 text-sm border border-[#2c2145]">
             <option value="auto">Auto</option><option value="derja">Derja</option><option value="arabic">العربية</option><option value="french">Français</option><option value="english">English</option>
           </select>
-          <span className="text-xs opacity-60">Demo provider — connect a model key in the API for live answers</span>
+          <span className="text-xs opacity-60">{provider ? `Provider: ${provider}${provider === 'demo' ? ' — connect a model key in the API for live answers' : ''}` : 'Provider: …'}</span>
         </header>
         <div className="flex-1 overflow-auto p-4 space-y-4 max-w-3xl w-full mx-auto">
           {!conv || conv.messages.length === 0 ? (<div className="text-center mt-16"><div className="text-3xl font-bold text-gold">Ahla bik 👋</div><p className="opacity-70 mt-2">Ask in Derja, Arabic, French or English — code-switching welcome.</p></div>) : null}

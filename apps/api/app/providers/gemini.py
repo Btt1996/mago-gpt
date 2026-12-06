@@ -34,8 +34,11 @@ class GeminiProvider(BaseProvider):
 
     @staticmethod
     def _extract_text(data: dict) -> str:
+        # AUDIT FIX (MAGO-AUD-004): `data.get("candidates", [{}])` raised IndexError
+        # when the key existed but was an empty list (e.g. safety-blocked replies
+        # that carry only promptFeedback). `or [{}]` covers both shapes.
         parts = (
-            data.get("candidates", [{}])[0]
+            (data.get("candidates") or [{}])[0]
             .get("content", {})
             .get("parts", [])
         )
