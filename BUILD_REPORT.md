@@ -90,3 +90,14 @@ Full 50-question run, 0 errors, 2 manual-review (excluded from both scores, same
 - One early probe reply (gemini-3.5-flash-lite, before the MAGO system prompt was applied in the probe) invented a folk etymology for "Mago" — a reminder that system-prompt grounding matters and the benchmark, not anecdotes, is the quality measure.
 - Sandbox quirk: httpx crashes on bracketed IPv6 entries in `NO_PROXY` (`[::1]`); `benchmark/evaluate.py` sanitises `NO_PROXY` at startup. Harmless elsewhere.
 - Still not deployed (parent's step); conversations still in-memory.
+
+---
+
+## Update 2026-12-06 — Fix sprint: AUD-005 (multi-turn memory) + AUD-007 partial (rate limiting)
+
+- **AUD-005 FIXED.** The web UI now creates a server conversation (`POST /api/conversations`) on first send, stores its id with the local conversation, and sends `conversation_id` with every stream request — the model finally has multi-turn memory in the real product. API contract: unknown `conversation_id` → 404 (no silent context-free creation); new `POST /api/conversations/{cid}/rewind` powers Regenerate without duplicating the last exchange. Server-id loss (API restart) recreates once **with a visible notice**; an unreachable API aborts the send visibly.
+- **AUD-007 PARTIALLY FIXED.** Per-IP rate limiting (stdlib sliding window, `MAGO_RATE_LIMIT_PER_MIN`, default 20/min) on chat, streaming chat and conversation creation — clean 429 + `Retry-After`; `/health` and `/api/models` exempt. **Still open:** authentication, conversation ownership, quota monitoring — still a public-launch blocker.
+- **Tests:** API **32 passed** (was 22; +6 memory, +4 rate-limit); benchmark scorer tests unchanged (3 passed, 4 xfailed); web build passes (99 kB / 186 kB).
+- **Live proof:** two-turn exchange through the API with the Gemini provider — turn 1 gave name (Ahmed) and city (Béja) in Derja, turn 2 recalled both correctly in Derja. Demo-provider HTTP proof also recorded (full 4-message history stored; unknown id → 404).
+- New findings filed by the audit during the sprint: AUD-026 (Send silently no-op on fresh start — fixed in the same web commit), AUD-027 (mid-stream client disconnect leaves a dangling user message — open, LOW). Details: `AUDIT_REPORT.md` §8, `AUDIT_LOG.md`.
+- Commits on local `dev`: `688d829` (API), `0c1479c` (tests), `41908da` (web), plus this docs commit. Not pushed, not deployed.

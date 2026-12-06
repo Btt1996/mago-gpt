@@ -57,3 +57,37 @@ Independent technical audit, run in parallel with development. Findings live in
 - No live Gemini calls were made in this pass (none were needed; the
   2026-12-06 live verification by the development team stands as evidence,
   with the limits noted in AUD-024). No paid services used. Nothing deployed.
+
+## 2026-12-06 — Fix-verification pass: AUD-005 + AUD-007 (partial), local `dev`
+
+- Implemented the AUD-005 correction end-to-end: web UI creates a server
+  conversation on first send, persists its id per local conversation and
+  sends `conversation_id` with every stream request; Regenerate rewinds the
+  server history via a new endpoint; server-id loss recreates once with a
+  visible user notice; unreachable API aborts visibly (no silent context-free
+  fallback). API contract tightened: unknown explicit `conversation_id` →
+  404 on `/api/chat` and `/api/chat/stream` (was: silent creation).
+- Implemented the rate-limiting half of AUD-007: per-IP sliding window
+  (stdlib only, `MAGO_RATE_LIMIT_PER_MIN` default 20/min) on chat, streaming
+  chat and conversation creation; clean 429 JSON + `Retry-After`; `/health`
+  and `/api/models` exempt. Auth/ownership/quota-monitoring explicitly left
+  open — AUD-007 marked PARTIALLY FIXED, still a launch blocker.
+- Tests: 10 new (6 memory incl. provider-boundary recording proof of
+  chat/stream parity, 404-no-creation, rewind, demo end-to-end; 4 rate-limit
+  incl. per-IP isolation and exempt endpoints). Three audit tests adapted to
+  seed conversation ids under the new contract — assertions unchanged.
+  Full re-run: API 32/32 pass; benchmark scorer tests 3 pass + 4 xfail
+  (unchanged); frontend build success (99 kB / 186 kB first load).
+- Live proofs: (1) real HTTP two-turn exchange on the demo provider — full
+  4-message history stored, unknown id 404; (2) real HTTP two-turn exchange
+  through the API with the Gemini provider (connector `dynamic_credentials`,
+  in-session only; access first proven via `list-models`, 50 models) —
+  turn 2 correctly recalled the name (أحمد) and city (باجة) given in turn 1,
+  replying in Derja. No 429 hit; calls spaced. No secret printed or stored.
+- New findings filed while fixing: AUD-026 (Send silently no-op on a fresh
+  start — fixed in the same web commit) and AUD-027 (client disconnect
+  mid-stream leaves a dangling user message → consecutive user roles next
+  turn; not fixed, roadmap decision).
+- AUDIT_REPORT.md updated: AUD-005 → FIXED, AUD-007 → PARTIALLY FIXED,
+  §5 readiness table + verdict addendum, new §8 with this pass's evidence.
+  Nothing pushed, nothing deployed, no paid services used.

@@ -71,6 +71,9 @@ def _swap(provider):
 
 def test_provider_failure_is_sanitised_502_and_history_clean():
     old = _swap(_Boom())
+    # AUD-005 fix changed the contract: an explicit conversation_id must exist
+    # (unknown id -> 404), so seed it here. Assertions below are unchanged.
+    M.conversations["audit-502"] = []
     try:
         r = c.post("/api/chat", json={"message": "hello", "conversation_id": "audit-502"})
         assert r.status_code == 502
@@ -82,6 +85,7 @@ def test_provider_failure_is_sanitised_502_and_history_clean():
 
 def test_provider_429_maps_to_429():
     old = _swap(_RateLimited())
+    M.conversations["audit-429"] = []  # seed: explicit ids must exist (AUD-005 fix)
     try:
         r = c.post("/api/chat", json={"message": "hello", "conversation_id": "audit-429"})
         assert r.status_code == 429
@@ -92,6 +96,7 @@ def test_provider_429_maps_to_429():
 
 def test_stream_failure_emits_error_frame_and_stores_nothing():
     old = _swap(_Boom())
+    M.conversations["audit-stream"] = []  # seed: explicit ids must exist (AUD-005 fix)
     try:
         with c.stream("POST", "/api/chat/stream",
                       json={"message": "hi", "conversation_id": "audit-stream"}) as r:

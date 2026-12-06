@@ -59,12 +59,14 @@ Not done / not verified: no live Gemini calls this pass (none needed); no browse
 - **Correction applied:** `(data.get("candidates") or [{}])[0]`. Commit `c055452`.
 - **Verification:** `test_gemini_extract_text_empty_candidates` passes (returns `""` for both shapes). Residual: an empty string reply is still indistinguishable from a blocked prompt at the API layer — see AUD-015.
 
-### MAGO-AUD-005 — HIGH — Architecture / conversation context — NOT FIXED
+### MAGO-AUD-005 — HIGH — Architecture / conversation context — FIXED (2026-12-06 fix sprint; see §8)
 - **Component:** `apps/web/app/page.tsx` (send path) × `apps/api/app/main.py`
 - **Problem:** The web UI never sends `conversation_id` and never sends prior messages — every request is a single isolated message (`body: JSON.stringify({ message: text, language: lang })`). Consequences: (1) the live model has **no multi-turn memory in the actual product**, despite "conversation history" being a headline feature — the history the user sees is a localStorage transcript the model never reads; (2) the API's server-side conversation store is dead code from the UI's perspective; (3) Regenerate re-sends the last user message as a brand-new conversation. The API-side design (server history keyed by conversation_id) and the UI design (client-side transcript) were never reconciled.
 - **Evidence:** `page.tsx` fetch body contains no `conversation_id`; `main.py` builds provider context exclusively from its own `conversations` dict.
 - **Recommended correction:** pick one source of truth. Simplest: UI sends its local `conversation_id` (the API accepts arbitrary string IDs) on every send and treats the server history as canonical for context; handle Regenerate by truncating server history (needs a small API addition). Alternatively make `ChatIn` accept an explicit `history` array and go stateless. Either is a behaviour change — left to the development roadmap, not patched by audit.
 - **Severity note:** graded HIGH because a core advertised behaviour (conversational memory) does not exist in the shipped UI path, not because of a crash.
+- **Fix applied (2026-12-06 fix sprint, commits `688d829` + `41908da`):** the UI now creates a server conversation via `POST /api/conversations` on first send, persists its id with the local record (localStorage + ref), and sends `conversation_id` with every `/api/chat/stream` request; each local conversation uses its own server id. The API contract was tightened to match: an explicit unknown `conversation_id` now returns **404** instead of silently creating a context-free conversation, identically on `/api/chat` and `/api/chat/stream`. Regenerate calls the new `POST /api/conversations/{cid}/rewind` endpoint first so the last exchange is not duplicated in the model's context. Server-id loss (API restart — history is in-memory) is handled by recreating the server conversation **once** and showing the user an explicit notice that earlier context is gone; an unreachable API aborts the send with the error visible and the input intact — no silent context-free fallback.
+- **Verification:** 6 new API tests (`test_conversation_memory.py`) prove at the provider boundary (recording provider) that turn 2 arrives with turn 1 (user + assistant) ahead of it, identically for chat and stream; unknown-id 404 on both endpoints with no silent creation; rewind semantics; demo two-turn history stored end-to-end. Live over real HTTP (demo provider): two turns stored as a full 4-message history, stream `done` frame carries the conversation id, unknown id → 404. **Live with the real model:** a two-turn exchange through the MAGO API with the Gemini provider (connector credential, in-session only) — turn 1 (Derja) «أهلا، أنا اسمي أحمد ومدينتي باجة», turn 2 «شنوّا اسمي وشنوّا المدينة اللي قلت عليها؟» → reply: «اسمك **أحمد**، والمدينة اللي قلت عليها هي **باجة**!» — name and city correctly recalled. Frontend: `npm run build` passes; the UI send path itself is source-reviewed + build-verified, not browser-verified (no live browser available to the auditor — same limit as AUD-008/009).
 
 ### MAGO-AUD-006 — MEDIUM — AI integration / context growth — FIXED
 - **Component:** `apps/api/app/main.py`
@@ -73,11 +75,13 @@ Not done / not verified: no live Gemini calls this pass (none needed); no browse
 - **Verification:** `test_provider_receives_windowed_history` — a 30-message history + new message sends exactly 20 to the provider while 32 remain stored.
 - **Residual:** 20 messages × up to 8000 chars can still exceed a small model's comfortable budget; a token-based window is the proper fix (roadmap).
 
-### MAGO-AUD-007 — HIGH — Security / abuse prevention — NOT FIXED
+### MAGO-AUD-007 — HIGH — Security / abuse prevention — PARTIALLY FIXED (2026-12-06 fix sprint; see §8)
 - **Component:** whole API surface
 - **Problem:** No rate limiting and no authentication anywhere (grep for rate-limit/auth code in `apps/api/app/` returns only outbound provider `Authorization` headers). Combined with server-side conversation endpoints, anyone who learns a conversation UUID can read or delete it, and anyone can burn the owner's Gemini free-tier quota with scripted calls — the quota *is* the product's operating budget. AUD-001/AUD-002 reduce the surface; they do not close this.
 - **Evidence:** source inspection + live probes (all endpoints answer unauthenticated).
 - **Recommended correction:** before any public deployment: per-IP rate limiting on `/api/chat*` (e.g. slowapi or a reverse-proxy rule), a request budget alarm on the AI Studio key, and either user accounts or unguessable, expiring conversation tokens with ownership checks. Acceptable for a localhost MVP; a hard blocker for public launch (see §5).
+- **Partial fix applied (2026-12-06 fix sprint, commit `688d829`):** per-client-IP rate limiting is now implemented in-house (stdlib sliding window, no new dependencies) as a FastAPI dependency on `POST /api/chat`, `POST /api/chat/stream` and `POST /api/conversations`: default **20 requests/minute/IP**, configurable via `MAGO_RATE_LIMIT_PER_MIN`, returning a clean `429 {"detail": "rate limit exceeded — please retry shortly"}` with a `Retry-After` header. `/health` and `/api/models` are exempt. Verified by 4 new tests (`test_rate_limit.py`): burst → 429 + Retry-After, shared budget across limited endpoints, per-IP isolation, exempt endpoints unaffected.
+- **Still open (unchanged severity rationale):** no authentication and no conversation ownership checks — anyone who learns a conversation UUID can still read or delete it; no quota/budget alarm on the AI Studio key; the limiter is per-process in-memory, so a multi-worker deployment needs a shared store (and per-IP limits are a speed bump, not abuse-proofing). **This finding remains a hard blocker for public launch.**
 
 ### MAGO-AUD-008 — MEDIUM — Transparency / UI — FIXED
 - **Component:** `apps/web/app/page.tsx` (header)
@@ -179,6 +183,19 @@ Not done / not verified: no live Gemini calls this pass (none needed); no browse
 - **Problem:** the dry run prints "config OK" after merely *reading the YAML as text* (byte count) — the config is never parsed, so a malformed or nonsensical config "passes". The non-dry-run path always exits (2 or 3) by design. This is a skeleton and is labelled as one in its README, so the gap is minor — but "config OK" overstates what was validated.
 - **Recommended correction:** parse the YAML and validate required keys in dry-run mode (pyyaml is a small, free dependency), and print which keys were checked.
 
+### MAGO-AUD-026 — LOW — Frontend / first-run UX — FIXED (found during the AUD-005 fix sprint)
+- **Component:** `apps/web/app/page.tsx` (send path)
+- **Problem:** with no conversation selected — the exact state of a first-time user — clicking Send silently did nothing: the old code called `newConv()` (an async state update) and then looked up the conversation in the *current* render's state, found nothing, and returned. The welcome screen invites a question that the app would ignore until the user happened to click "+ New conversation" first.
+- **Evidence:** source inspection of the pre-fix `send()` (`const target = convs.find(...) || conv; if (!target) return;` with `convs` empty on first run).
+- **Correction applied:** `send()` now creates the local conversation synchronously and proceeds with it (commit `41908da`).
+- **Verification:** `npm run build` passes. Not browser-verified (no live browser available) — recorded honestly, same limit as AUD-008/009.
+
+### MAGO-AUD-027 — LOW — API / history integrity on client disconnect — NOT FIXED
+- **Component:** `apps/api/app/main.py` (`/api/chat/stream` generator)
+- **Problem:** if the client disconnects mid-stream, the ASGI server cancels the generator: the user message stays in history with no assistant reply (the AUD-003 design already keeps the user message when a *partial* reply streamed). The next turn then sends two consecutive `user` messages to the provider. Providers differ in how they treat consecutive same-role messages (Gemini's API is tolerant in practice — the live two-turn proof in §8 ran on a clean history, so this shape is **not** live-verified against Gemini).
+- **Evidence:** during this sprint's live HTTP probe, a stream cut short by the client left the stored history as `[user, assistant, user]` with no closing assistant message (reproduced with `curl | head -c`).
+- **Recommended correction:** on generator cancellation (`asyncio.CancelledError`), either roll back the user message (consistent with the zero-token failure path) or store an explicit `[interrupted]` assistant placeholder so history always alternates. Behaviour decision for the roadmap; not patched in this sprint.
+
 ---
 
 ## 4. Benchmark integrity — analysis & improved methodology
@@ -200,7 +217,7 @@ Not done / not verified: no live Gemini calls this pass (none needed); no browse
 |---|---|---|
 | Conversation persistence | **Not ready** | in-memory dict; all history lost on restart (main.py) |
 | User isolation | **Not ready** | no auth; any known UUID is readable/deletable by anyone (AUD-007) |
-| API quotas / rate limits | **Not ready** | no rate limiting; free-tier quota is unmonitored and publicly burnable (AUD-007/015) |
+| API quotas / rate limits | **Partially ready** | per-IP rate limiting now live on chat + conversation creation (20/min default, AUD-007 partial fix); quota still unmonitored, no auth — still a launch blocker |
 | Logging & monitoring | **Not ready** | no logging, no metrics, no alerting anywhere in the API |
 | Error handling | **Partially ready** | after AUD-003 fixes: sanitised 422/429/502 + stream error frames; provider-internal retries still absent (AUD-015) |
 | Deployment configuration | **Not ready** | compose/Dockerfiles unexecuted, build-arg bug for the web API URL, hardcoded dev DB password (AUD-023) |
@@ -211,6 +228,7 @@ Not done / not verified: no live Gemini calls this pass (none needed); no browse
 | Test coverage of failure paths | **Partially ready** | 22 API tests incl. failure injection; no frontend tests; no E2E |
 
 **Overall production verdict: NOT READY for public users; READY for continued local/private development.** The blockers are AUD-005 (context), AUD-007 (abuse/isolation), AUD-020 (privacy) and a real deployment pass — in that order.
+**Update (2026-12-06 fix sprint):** AUD-005 is FIXED and AUD-007 is PARTIALLY fixed (rate limiting) — see §8. The remaining blockers are AUD-007's open half (authentication / conversation ownership / quota monitoring), AUD-020 (privacy), persistent storage, and a real deployment pass. The verdict itself is unchanged: **NOT READY for public users.**
 
 ## 6. Honest overall assessment
 
@@ -225,3 +243,53 @@ Not done / not verified: no live Gemini calls this pass (none needed); no browse
 
 Fixed & verified: AUD-001, 002, 003, 004, 006, 008, 009, 016, and AUD-014 (partially), plus the AUD-010 tooling prerequisite (scorer extraction + pinning tests).
 Commits on local `dev`: `0184b06` (API security/validation/errors/window), `c055452` (Gemini guard), `d1e0238` (scorer extraction), `a7855ee` (corpus pipeline), `65da87d` (web fixes), `6684d58` (audit tests), `d973dea` (doc corrections), plus this report/log commit. Nothing was pushed; nothing was deployed.
+
+## 8. Fix-verification pass — 2026-12-06 (AUD-005 fixed, AUD-007 partially fixed)
+
+Scope: implement and verify the AUD-005 correction (multi-turn memory in the
+real product) and the rate-limiting half of AUD-007, on local `dev`. No push,
+no deployment, no paid services, no secrets in any file or log.
+
+**Changes**
+- API (`688d829`): `_resolve_conversation` — explicit unknown `conversation_id`
+  → 404 on both chat endpoints (no silent creation); `POST
+  /api/conversations/{cid}/rewind` for Regenerate; per-IP sliding-window rate
+  limit (stdlib, `MAGO_RATE_LIMIT_PER_MIN`, default 20/min) as a dependency on
+  chat, streaming chat and conversation creation, 429 + `Retry-After`;
+  `/health` and `/api/models` exempt.
+- Web (`41908da`): server conversation created on first send and its id
+  persisted per local conversation; `conversation_id` sent with every stream
+  request; Regenerate rewinds server-side first; server-id loss recreates once
+  **with a visible notice**; unreachable API aborts the send visibly. Also
+  fixes the newly filed AUD-026.
+- Tests (`0c1479c`): 6 conversation-memory tests + 4 rate-limit tests. Three
+  pre-existing audit tests were adapted to seed their conversation ids (the
+  404 contract change) — their assertions are unchanged; nothing was weakened.
+
+**Test results (exact, re-run after all changes)**
+- `apps/api`: **32 passed** (22 pre-sprint + 10 new), 0 failed.
+- `benchmark/test_evaluate.py`: **3 passed, 4 xfailed** — unchanged (AUD-010
+  untouched, as instructed by scope).
+- `apps/web`: `npm run build` **success** — route `/` 99 kB, 186 kB first load.
+
+**Live verification**
+- Real HTTP, demo provider (uvicorn): create → turn 1 (chat) → turn 2
+  (stream) → stored history is the full 4-message exchange; stream `done`
+  frame carries the conversation id; unknown id → 404. (One probe cut short
+  by the client produced the dangling-user-message shape now filed as
+  AUD-027.)
+- Real HTTP, **Gemini provider** (credential via the `custom.google-ai-studio`
+  connector's `dynamic_credentials`, in-session only, never printed/stored;
+  connector access first proven with its `list-models` read: 50 models):
+  `/health` reported `provider: gemini`. Turn 1: «أهلا، أنا اسمي أحمد ومدينتي
+  باجة.» Turn 2: «شنوّا اسمي وشنوّا المدينة اللي قلت عليها؟» Reply:
+  «اسمك **أحمد**، والمدينة اللي قلت عليها هي **باجة**!» — the model recalled
+  name and city from turn 1, in Derja. This is the first end-to-end proof that
+  the shipped API path (not a provider-direct call) carries multi-turn memory
+  with the live model. No 429 was hit (calls spaced).
+
+**Status changes:** AUD-005 NOT FIXED → **FIXED**; AUD-007 NOT FIXED →
+**PARTIALLY FIXED** (rate limiting done; authentication, conversation
+ownership and quota monitoring still open and still a public-launch blocker).
+New findings filed: AUD-026 (LOW, fixed in this sprint), AUD-027 (LOW, open).
+Production verdict unchanged: NOT READY for public users.

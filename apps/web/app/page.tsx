@@ -6,7 +6,10 @@ import rehypeHighlight from 'rehype-highlight';
 
 const API = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
 type Msg = { role: string; content: string };
-type Conv = { id: string; title: string; messages: Msg[] };
+// serverId (AUD-005 fix): the API-side conversation id that carries the model's
+// multi-turn context. Created lazily on first send, stored with the local
+// record, and sent with every /api/chat/stream request for this conversation.
+type Conv = { id: string; title: string; serverId?: string; messages: Msg[] };
 const isArabic = (t: string) => /[\u0600-\u06FF]/.test(t);
 
 export default function Page() {
@@ -17,31 +20,78 @@ export default function Page() {
   const [busy, setBusy] = useState(false);
   const [provider, setProvider] = useState('');
   const [err, setErr] = useState('');
+  const [note, setNote] = useState('');
   const endRef = useRef<HTMLDivElement>(null);
+  const serverIds = useRef<Record<string, string>>({});
 
-  useEffect(() => { try { const s = JSON.parse(localStorage.getItem('mago-convs') || '[]'); setConvs(s); if (s[0]) setActive(s[0].id); } catch {} }, []);
+  useEffect(() => { try { const s = JSON.parse(localStorage.getItem('mago-convs') || '[]'); setConvs(s); if (s[0]) setActive(s[0].id); for (const c of s) if (c.serverId) serverIds.current[c.id] = c.serverId; } catch {} }, []);
   // Audit fix (MAGO-AUD-008): the header previously hardcoded "Demo provider"
   // even when the API was serving a live model. Show the real provider.
   useEffect(() => { fetch(`${API}/health`).then(r => r.json()).then(j => setProvider(j.provider || '')).catch(() => setProvider('')); }, []);
   useEffect(() => { localStorage.setItem('mago-convs', JSON.stringify(convs)); endRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [convs]);
   const conv = convs.find(c => c.id === active);
 
-  function newConv() { const c = { id: Date.now().toString(), title: 'New conversation', messages: [] as Msg[] }; setConvs([c, ...convs]); setActive(c.id); setErr(''); }
+  function newConv() { const c: Conv = { id: Date.now().toString(), title: 'New conversation', messages: [] as Msg[] }; setConvs([c, ...convs]); setActive(c.id); setErr(''); setNote(''); }
   function update(id: string, messages: Msg[]) { setConvs(cs => cs.map(c => c.id === id ? { ...c, messages, title: c.messages.length ? c.title : (messages[0]?.content.slice(0, 32) || c.title) } : c)); }
 
+  // AUD-005 fix: obtain (once) and remember the server-side conversation id for
+  // a local conversation. Throws on failure — the caller surfaces the error and
+  // aborts the send rather than silently falling back to context-free mode.
+  async function ensureServerId(c: Conv): Promise<string> {
+    const known = c.serverId || serverIds.current[c.id];
+    if (known) return known;
+    const r = await fetch(`${API}/api/conversations`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ title: c.title }) });
+    if (!r.ok) throw new Error(`API ${r.status} — could not create a server conversation. Is the backend running on ${API}?`);
+    const sid = (await r.json()).id as string;
+    serverIds.current[c.id] = sid;
+    setConvs(cs => cs.map(x => x.id === c.id ? { ...x, serverId: sid } : x));
+    return sid;
+  }
+  function forgetServerId(c: Conv) { delete serverIds.current[c.id]; setConvs(cs => cs.map(x => x.id === c.id ? { ...x, serverId: undefined } : x)); }
+
   async function send(regen = false) {
-    const cid = active || (() => { newConv(); return ''; })();
-    const target = convs.find(c => c.id === cid) || conv;
-    if (!target) return;
+    // AUD-026: previously, with no conversation selected (fresh start), Send
+    // silently did nothing. Create the local conversation synchronously.
+    let target = convs.find(c => c.id === active) || conv;
+    if (!target) { target = { id: Date.now().toString(), title: 'New conversation', messages: [] as Msg[] }; setConvs(cs => [target as Conv, ...cs]); setActive(target.id); }
     let msgs = [...target.messages];
     let text = input.trim();
     if (regen) { const lastUser = [...msgs].reverse().find(m => m.role === 'user'); if (!lastUser) return; text = lastUser.content; msgs = msgs.slice(0, msgs.lastIndexOf(lastUser)); }
     if (!text) return;
-    setInput(''); setBusy(true); setErr('');
+    setBusy(true); setErr(''); setNote('');
+    // Resolve the server conversation BEFORE touching local state: if the API
+    // is unreachable we abort with the error visible and the input intact.
+    let sid: string;
+    const hadServerId = !!(target.serverId || serverIds.current[target.id]);
+    try { sid = await ensureServerId(target); }
+    catch (e: any) { setErr(e.message || 'Could not reach the API'); setBusy(false); return; }
+    if (regen && hadServerId) {
+      // Drop the last exchange server-side too, so the re-send is a genuine
+      // regeneration and not a duplicated pair in the model's context.
+      try {
+        const rw = await fetch(`${API}/api/conversations/${sid}/rewind`, { method: 'POST' });
+        if (rw.status === 404) { // API forgot this conversation (in-memory store, restarted)
+          forgetServerId(target);
+          sid = await ensureServerId({ ...target, serverId: undefined });
+          setNote('The API no longer has this conversation (its history is kept in memory and is lost on restart). A fresh server conversation was started — the model no longer sees the earlier messages.');
+        } else if (!rw.ok) throw new Error(`API ${rw.status} — could not rewind the server conversation`);
+      } catch (e: any) { setErr(e.message || 'Regenerate failed'); setBusy(false); return; }
+    }
+    setInput('');
     msgs = [...msgs, { role: 'user', content: text }, { role: 'assistant', content: '' }];
     update(target.id, msgs);
     try {
-      const r = await fetch(`${API}/api/chat/stream`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: text, language: lang }) });
+      const doFetch = (id: string) => fetch(`${API}/api/chat/stream`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: text, language: lang, conversation_id: id }) });
+      let r = await doFetch(sid);
+      if (r.status === 404) {
+        // Server-id loss (API restarted since this page/conversation began):
+        // recreate ONCE and tell the user context was lost — never silently
+        // continue in context-free mode.
+        forgetServerId(target);
+        sid = await ensureServerId({ ...target, serverId: undefined });
+        setNote('The API no longer has this conversation (its history is kept in memory and is lost on restart). A fresh server conversation was started — the model no longer sees the earlier messages.');
+        r = await doFetch(sid);
+      }
       if (!r.ok || !r.body) throw new Error(`API ${r.status} — is the backend running on ${API}?`);
       const reader = r.body.getReader(); const dec = new TextDecoder(); let acc = ''; let buf = '';
       // Audit fix (MAGO-AUD-009): decode with stream:true and keep the partial
@@ -82,6 +132,7 @@ export default function Page() {
               </div>
             </div>))}
           {busy && <div className="text-sm opacity-60">MAGO is thinking…</div>}
+          {note && <div className="rounded bg-amber-900/40 border border-amber-700 px-3 py-2 text-sm">{note}</div>}
           {err && <div className="rounded bg-red-900/40 border border-red-700 px-3 py-2 text-sm">{err}</div>}
           <div ref={endRef} />
         </div>

@@ -1,5 +1,6 @@
-import os, json, uuid, httpx
-from fastapi import FastAPI, HTTPException
+import os, json, uuid, time, threading, httpx
+from collections import deque
+from fastapi import FastAPI, HTTPException, Depends, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field, field_validator
@@ -28,6 +29,46 @@ MAX_HISTORY_SENT = 20  # AUDIT FIX (MAGO-AUD-006): window sent to the provider; 
 
 def _provider_window(hist: list[dict]) -> list[dict]:
     return hist[-MAX_HISTORY_SENT:]
+
+# AUDIT FIX (MAGO-AUD-007, PARTIAL): per-client-IP rate limiting on the endpoints
+# that spend the owner's provider quota (chat, streaming chat, conversation
+# creation). Sliding window, stdlib only, in-memory (per-process — a multi-worker
+# deployment needs a shared store; noted in AUDIT_REPORT.md). /health and
+# /api/models are exempt. Authentication/user isolation remain OPEN (AUD-007).
+try:
+    RATE_LIMIT_PER_MIN = int(os.environ.get("MAGO_RATE_LIMIT_PER_MIN", "20"))
+except ValueError:
+    RATE_LIMIT_PER_MIN = 20
+RATE_LIMIT_WINDOW = 60.0  # seconds
+_rate_buckets: dict[str, deque] = {}
+_rate_lock = threading.Lock()
+
+def rate_limit(request: Request):
+    ip = request.client.host if request.client else "unknown"
+    now = time.monotonic()
+    with _rate_lock:
+        q = _rate_buckets.setdefault(ip, deque())
+        while q and now - q[0] >= RATE_LIMIT_WINDOW:
+            q.popleft()
+        if len(q) >= RATE_LIMIT_PER_MIN:
+            retry = max(1, int(RATE_LIMIT_WINDOW - (now - q[0])) + 1)
+            raise HTTPException(429, "rate limit exceeded — please retry shortly",
+                                headers={"Retry-After": str(retry)})
+        q.append(now)
+
+def _resolve_conversation(body: "ChatIn") -> tuple[str, list[dict]]:
+    # AUDIT FIX (MAGO-AUD-005): an explicit conversation_id must already exist —
+    # unknown IDs are a 404, not a silently created empty conversation (which
+    # made the model answer context-free while the client believed it had
+    # memory). No id at all still creates a fresh conversation.
+    if body.conversation_id is not None:
+        hist = conversations.get(body.conversation_id)
+        if hist is None:
+            raise HTTPException(404, "conversation not found")
+        return body.conversation_id, hist
+    cid = str(uuid.uuid4())
+    hist = conversations[cid] = []
+    return cid, hist
 
 def _provider_error(e: Exception) -> HTTPException:
     # Sanitised provider errors: never leak upstream internals to the client.
@@ -63,9 +104,21 @@ def models(): return {"provider": provider.name, "models": [
     {"id": os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite"), "label": "Gemini 3.5 Flash-Lite via Google AI Studio free tier (needs GEMINI_API_KEY)"},
     {"id": os.environ.get("HF_MODEL", "Qwen/Qwen2.5-7B-Instruct"), "label": "Qwen2.5-7B-Instruct via HF (needs token + paid credits — HF inference is no longer free)"}]}
 
-@app.post("/api/conversations")
+@app.post("/api/conversations", dependencies=[Depends(rate_limit)])
 def create_conv(body: ConvIn = ConvIn()):
     cid = str(uuid.uuid4()); conversations[cid] = []; return {"id": cid, "title": body.title}
+
+@app.post("/api/conversations/{cid}/rewind")
+def rewind_conv(cid: str):
+    # Supports the web UI's Regenerate (MAGO-AUD-005): drop the last exchange
+    # (trailing assistant reply + the user message that prompted it) so a
+    # re-send does not duplicate the pair in the model's context.
+    hist = conversations.get(cid)
+    if hist is None: raise HTTPException(404, "conversation not found")
+    removed = 0
+    if hist and hist[-1]["role"] == "assistant": hist.pop(); removed += 1
+    if hist and hist[-1]["role"] == "user": hist.pop(); removed += 1
+    return {"id": cid, "removed": removed, "messages": len(hist)}
 
 @app.get("/api/conversations")
 def list_convs(): return [{"id": k, "messages": len(v)} for k, v in conversations.items()]
@@ -79,10 +132,9 @@ def get_conv(cid: str):
 def del_conv(cid: str):
     conversations.pop(cid, None); return {"deleted": cid}
 
-@app.post("/api/chat")
+@app.post("/api/chat", dependencies=[Depends(rate_limit)])
 async def chat(body: ChatIn):
-    cid = body.conversation_id or str(uuid.uuid4())
-    hist = conversations.setdefault(cid, [])
+    cid, hist = _resolve_conversation(body)
     hist.append({"role": "user", "content": body.message})
     try:
         reply = await provider.chat(_provider_window(hist), body.language)
@@ -96,10 +148,9 @@ async def chat(body: ChatIn):
     from .language import detect_language
     return {"conversation_id": cid, "reply": reply, "language": detect_language(body.message), "provider": provider.name}
 
-@app.post("/api/chat/stream")
+@app.post("/api/chat/stream", dependencies=[Depends(rate_limit)])
 async def chat_stream(body: ChatIn):
-    cid = body.conversation_id or str(uuid.uuid4())
-    hist = conversations.setdefault(cid, [])
+    cid, hist = _resolve_conversation(body)
     hist.append({"role": "user", "content": body.message})
     async def gen():
         full = ""
