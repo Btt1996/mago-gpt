@@ -4,7 +4,7 @@
 
 MAGO GPT is Tunisia's own general-purpose AI assistant — named after **Mago**, the Carthaginian scientist and agricultural writer whose 28-volume work was so valued that Rome preserved it after Carthage fell. It is built for exceptional understanding of **Tunisian Derja**, Arabic, French and English, including Arabizi and Arabic/French code-switching.
 
-> Status: **Milestone 1 + 2 MVP — working, tested locally.** Runs in demo mode with no API key and no cost. Connect a Hugging Face or OpenAI-compatible key to use a real model.
+> Status: **Milestone 1 + 2 MVP — working, tested locally, with a real free model connected.** Runs in demo mode with no API key and no cost. Set `GEMINI_API_KEY` (Google AI Studio **free tier**) to use the live Gemini provider — verified live 2026-12-06, see `BUILD_REPORT.md`.
 
 ## Features (MVP)
 
@@ -12,7 +12,7 @@ MAGO GPT is Tunisia's own general-purpose AI assistant — named after **Mago**,
 - Streaming responses (SSE), markdown + code syntax highlighting
 - Copy + regenerate response, conversation history (localStorage), new conversation
 - Arabic RTL auto-direction, language selector: Auto / Derja / العربية / Français / English
-- Modular AI providers: `demo` (default, offline), `huggingface`, `openai_compatible`
+- Modular AI providers: `demo` (default, offline), `gemini` (Google AI Studio free tier — primary live provider), `huggingface`, `openai_compatible` (incl. a documented Groq free-tier preset in `.env.example`, config-only/untested)
 - MAGO Corpus: seed dataset + cleaning pipeline
 - MAGO Benchmark: 50 seed questions + honest evaluator
 - Training scaffolding: LoRA/QLoRA config + dry-run script (no model downloads)
@@ -24,7 +24,7 @@ MAGO GPT is Tunisia's own general-purpose AI assistant — named after **Mago**,
 | Frontend | Next.js 14 (App Router), TypeScript, Tailwind CSS |
 | Backend | Python, FastAPI |
 | Database | In-memory by default; PostgreSQL + pgvector via `DATABASE_URL` (docker-compose provided, untested in sandbox — no Docker there) |
-| AI | Provider interface; HF Inference / OpenAI-compatible; PEFT LoRA for fine-tuning |
+| AI | Provider interface; Gemini (AI Studio free tier) live, HF / OpenAI-compatible optional; PEFT LoRA for fine-tuning |
 
 ## Run it
 

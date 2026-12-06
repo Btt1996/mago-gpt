@@ -41,3 +41,52 @@ Built 2026-12-06 in `~/workspace/mago-gpt/`. Name: **MAGO GPT** (after Mago, Car
    - *Cloudflare Pages* — excellent for the static-exportable frontend; API must live elsewhere (HF/Render).
    - Recommended combo: web on Cloudflare Pages + API on HF Spaces.
 3. Add a real model key, run MAGO Benchmark against Qwen hosted inference, grow corpus toward 1k consented records, then first QLoRA run only with an approved compute budget.
+
+---
+
+## Update 2026-12-06 — Real FREE model brain connected (Gemini)
+
+Decision (Ahmed, 2026-12-06: "Do what's best… but stay free"): live brain = **Gemini via Google AI Studio free tier** using Ahmed's existing connected AI Studio key. No paid services, no HF credits, no new accounts.
+
+### Provider added
+- `apps/api/app/providers/gemini.py` — `GeminiProvider` (chat + **real SSE streaming** via `:streamGenerateContent?alt=sse`, parsed chunk by chunk). Selected automatically when `GEMINI_API_KEY` is set; demo remains the default with no key. `/health` and `/api/models` verified reporting `provider: gemini` with the key present.
+- Key handling: the key is read from the environment only — never hardcoded, logged, or committed. Live runs in this sandbox used the `custom.google-ai-studio` connector's `dynamic_credentials` surrogate, obtained and used in the same session (verified first with the connector's `list-models` read: 50 models).
+
+### Model chosen — by live probing, not guessing
+Full models list pulled for the account, then candidates probed with real calls:
+- `gemini-2.5-flash` → **404** "no longer available to new users" (Google's error itself recommends the 3.5 Flash-Lite line); same for `gemini-2.5-flash-lite`.
+- `gemini-3.5-flash` → replies but **truncates** (thinking tokens consume the output budget at 1024 max tokens).
+- `gemini-3.5-flash-lite` → complete, coherent Derja reply → **chosen default** (`GEMINI_MODEL` can override).
+
+### Tests
+`python -m pytest -q` → **11 passed** (6 pre-existing + 5 new mocked Gemini tests: message/role mapping, system instruction, key header, SSE parsing, 429 propagation, provider-selection precedence). No network or real key in tests.
+
+### Live verification (real calls through the provider code, 2026-12-06)
+Derja prompt: «أهلا! اشرحلي بالدارجة التونسية: شنوّا هو MAGO GPT وعلاش تسمّى على اسم ماغو؟»
+
+> أهلا! مرحبا بيك. أنا **MAGO GPT**، المساعد الذكي التونسي متاعك. باش نفهّمك بالدارجة، أنا نموذج ذكاء اصطناعي (AI) تمّ تطويري باش نفهمك ونتفاعل معاك بالطريقة اللي تحب عليها، سواء بالدارجة التونسية (بحروف عربية وإلا Arabizi)، بالعربية الفصحى، بالفرنسية، وإلا بالإنجليزية… تسمّيت على اسم **"ماغو" (Mago)**، العالم والكاتب القرطاجي العظيم… مشهور برشا في التاريخ باكتشافاته وكتبه في الفلاحة والعلوم الطبيعية، وين كتابو الشهير كان مرجع أساسي حتى عند الرومان لقرون طويلة… والشعار متاعي هو: **"Intelligence born in Carthage"**. *(full reply recorded in the run log; excerpted here)*
+
+French prompt: «Bonjour ! Explique en français ce qu'est MAGO GPT et pourquoi il porte le nom de Magon le Carthaginois.»
+
+> Bonjour ! Je suis **MAGO GPT**, l'assistant virtuel intelligent de la Tunisie… Je tire mon nom de **Magon** (ou *Mago Carthaginiensis*), un illustre agronome et scientifique carthaginois… célèbre pour avoir écrit une encyclopédie monumentale en 28 volumes sur l'agriculture… traduit en grec et en latin sur ordre du Sénat romain… *(excerpted)*
+
+Streaming smoke test through the same provider: SSE stream returned live chunks («Ahla bik»). No 429s were hit during verification.
+
+### Benchmark — Gemini vs demo stub
+`python benchmark/evaluate.py --provider gemini --delay 7` (calls spaced for the free-tier rate window; raw answers in `benchmark/results/gemini-2026-12-06.json`):
+
+| Provider | Passed | Score |
+|---|---|---|
+| demo stub | 14/48 | 29.2% |
+| **gemini-3.5-flash-lite** | **41/48** | **85.4%** |
+
+Full 50-question run, 0 errors, 2 manual-review (excluded from both scores, same method as the demo baseline). Per-category: derja 7/7, math 7/7, coding 4/4, logic 3/3, culture 7/8 — weakest: geography 1/3, arabic 1/2. Details in `benchmark/README.md`.
+
+### Groq preset
+`.env.example` documents a Groq free-tier preset (OpenAI-compatible, `https://api.groq.com/openai/v1`) — **config only, untested**: no Groq account exists yet.
+
+### Limitations
+- Free tier = rate windows + daily quotas, not unlimited; production use needs quota monitoring and the demo fallback.
+- One early probe reply (gemini-3.5-flash-lite, before the MAGO system prompt was applied in the probe) invented a folk etymology for "Mago" — a reminder that system-prompt grounding matters and the benchmark, not anecdotes, is the quality measure.
+- Sandbox quirk: httpx crashes on bracketed IPv6 entries in `NO_PROXY` (`[::1]`); `benchmark/evaluate.py` sanitises `NO_PROXY` at startup. Harmless elsewhere.
+- Still not deployed (parent's step); conversations still in-memory.

@@ -5,6 +5,8 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
 def get_provider():
+    if os.environ.get("GEMINI_API_KEY"):
+        from .providers.gemini import GeminiProvider; return GeminiProvider()
     if os.environ.get("HUGGINGFACE_API_TOKEN"):
         from .providers.huggingface import HuggingFaceProvider; return HuggingFaceProvider()
     if os.environ.get("OPENAI_API_KEY"):
@@ -29,7 +31,8 @@ def health(): return {"status": "ok", "service": "mago-gpt", "provider": provide
 @app.get("/api/models")
 def models(): return {"provider": provider.name, "models": [
     {"id": "demo", "label": "MAGO Demo (offline)"},
-    {"id": os.environ.get("HF_MODEL", "Qwen/Qwen2.5-7B-Instruct"), "label": "Qwen2.5-7B-Instruct via HF (needs token)"}]}
+    {"id": os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite"), "label": "Gemini 3.5 Flash-Lite via Google AI Studio free tier (needs GEMINI_API_KEY)"},
+    {"id": os.environ.get("HF_MODEL", "Qwen/Qwen2.5-7B-Instruct"), "label": "Qwen2.5-7B-Instruct via HF (needs token + paid credits — HF inference is no longer free)"}]}
 
 @app.post("/api/conversations")
 def create_conv(body: ConvIn = ConvIn()):
