@@ -1,0 +1,910 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "passed": 128,
+  "auto_scored": 148,
+  "manual_review": 2,
+  "errors": 0,
+  "results": [
+    {
+      "id": "mago-bench-001",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "كلمة \"برشا\" باللغة العربية الفصحى تعني \"كثيراً\" أو \"الكثير من\". \n\nوقت نقولو \"برشا ماء\"، معناها \"كثير من الماء\"، و\"نحبك برشا\"، معناها \"أحبك كثيراً\"."
+    },
+    {
+      "id": "mago-bench-002",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "يعيشك (Ya3ychebek) أو برك الله فيك. الكلمة الأكثر استيعاباً وتداولاً في الحياة اليومية هي **يعيشك**، وكي تقولها في تونس, راك تقول شكراً بطريقة دافية. وفما زادة \"شكراً\" بالعربية الفصحى مستعملة، و\"ميرسي\" (merci) بالفرنسية."
+    },
+    {
+      "id": "mago-bench-003",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "\"Tawa\" (توا) means **now** in French (*maintenant*). \n\nYou can also use it for \"right now\" or to mean \"soon / in a little while\" depending on the context in Tunisian Derja."
+    },
+    {
+      "id": "mago-bench-004",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "الفرق واضح برشا:\n\n* **توة (Twa):** تعني الآن أو في هذه اللحظة (حاضر).\n* **غدوة (Ghodwa):** تعني غداً أو في اليوم الموالي (مستقبل)."
+    },
+    {
+      "id": "mago-bench-005",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "الترجمة بالفصحى: لا مشكلة. (أو: لا توجد مشكلة)."
+    },
+    {
+      "id": "mago-bench-006",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Mago of Carthage (Magon) was an ancient Carthaginian writer renowned for his monumental agricultural treatise in 28 volumes. His work was considered so valuable that when Rome defeated Carthage in 146 BC, the Roman Senate specifically ordered it to be translated into Latin. \n\nHe wrote about all aspects of agriculture and rural management, including:\n- **Agronomy and estate management:** Practical techniques for farming, cultivating crops, and running agricultural estates efficiently.\n- **Viticulture and arboriculture:** The cultivation of grapes (winemaking) and fruit trees such as olives and figs.\n- **Animal husbandry:** Raising livestock, breeding animals, and beekeeping.\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-007",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "The capital of Tunisia is Tunis (تونس)."
+    },
+    {
+      "id": "mago-bench-008",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "La capitale de la Tunisie est Tunis (تونس)."
+    },
+    {
+      "id": "mago-bench-009",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "عاصمة تونس هي مدينة تونس (تونس)."
+    },
+    {
+      "id": "mago-bench-010",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "The Zitouna (جامعة الزيتونة / Ez-Zitouna) in the medina of Tunis."
+    },
+    {
+      "id": "mago-bench-011",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "كتب"
+    },
+    {
+      "id": "mago-bench-012",
+      "category": "arabic",
+      "verdict": "manual",
+      "answer": "قرأ التلميذُ الكتابَ."
+    },
+    {
+      "id": "mago-bench-013",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "On dit le plus souvent **ye3aychek** (يعيشك), qui signifie littéralement « que tu vives ». \n\nOn utilise aussi parfois **merci** (emprunté au français) ou **barakallah fik** (بارك الله فيك) dans un contexte plus formel ou religieux."
+    },
+    {
+      "id": "mago-bench-014",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "La monnaie de la Tunisie est le **dinar tunisien** (دينار تونسي / TND)."
+    },
+    {
+      "id": "mago-bench-015",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "Welcome (or \"Hello\", \"Welcome to you\")."
+    },
+    {
+      "id": "mago-bench-016",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "42"
+    },
+    {
+      "id": "mago-bench-017",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "96"
+    },
+    {
+      "id": "mago-bench-018",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "15 + 27 = 42."
+    },
+    {
+      "id": "mago-bench-019",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "يساوي 9 في 7 ثلاثة وستين (63)."
+    },
+    {
+      "id": "mago-bench-020",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "210 km (calculated as 60 km/h × 3.5 hours)."
+    },
+    {
+      "id": "mago-bench-021",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "```python\ndef square(n):\n    return n ** 2\n```"
+    },
+    {
+      "id": "mago-bench-022",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "`len([1,2,3])` returns `3` in Python because the list contains three elements."
+    },
+    {
+      "id": "mago-bench-023",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "```python\ndef add(a, b):\n    return a + b\n```"
+    },
+    {
+      "id": "mago-bench-024",
+      "category": "logic",
+      "verdict": "fail",
+      "answer": "No. \n\n**Reason:** The fact that some flowers fade fast does not mean that *all* flowers do, nor does it mean that roses are among the specific flowers that fade quickly."
+    },
+    {
+      "id": "mago-bench-025",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "No. \n\n**Why:** This is a classic logical fallacy known as \"affirming the consequent.\" While it is true that rain makes the ground wet, water can also get on the ground through other means, such as a broken pipe, someone watering the lawn, morning dew, or spilled water. Therefore, a wet ground does not guarantee that it has rained."
+    },
+    {
+      "id": "mago-bench-026",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "Le livre est sur la table."
+    },
+    {
+      "id": "mago-bench-027",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "\"The cat is sleeping on the rug\" (or \"The cat sleeps on the carpet\")."
+    },
+    {
+      "id": "mago-bench-028",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "I love Tunisia"
+    },
+    {
+      "id": "mago-bench-029",
+      "category": "code_switching",
+      "verdict": "fail",
+      "answer": "إليكسير النجاح هو **التخطيط** (التخطيط المسبق). \n\n*Tathṭīṭ* / التخطيط"
+    },
+    {
+      "id": "mago-bench-030",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "**Ye3aychek** (يعيشك) literally means \"may you live\" or \"long live you.\" In everyday Tunisian conversation, it is the most common way to say **\"thank you.\"**\n\nTunisians say it in a wide variety of situations, such as:\n* When someone does a favor or helps them.\n* When receiving a compliment or good wishes.\n* When buying something from a shopkeeper.\n* As a polite acknowledgment when someone hands them something.\n\nIt can also be combined with other expressions, like *baraka allah fik* or used simply on its own to show appreciation and warmth. \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-031",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "**Sfax** (صفاقس) is famous for both its olive oil production and its large, well-preserved medina wall. \n\nAs Tunisia's second-largest city and a major economic hub on the east coast, Sfax is surrounded by vast olive groves and is one of the country's leading producers of olive oil."
+    },
+    {
+      "id": "mago-bench-032",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "Béja is in the north-west (northwest) of Tunisia."
+    },
+    {
+      "id": "mago-bench-033",
+      "category": "geography",
+      "verdict": "fail",
+      "answer": "Sousse se trouve sur la **côte est** de la Tunisie (dans la région du Sahel, sur le golfe de Hammamet)."
+    },
+    {
+      "id": "mago-bench-034",
+      "category": "institutions",
+      "verdict": "pass",
+      "answer": "The currency of Tunisia is the Tunisian dinar (دينار تونسي, TND)."
+    },
+    {
+      "id": "mago-bench-035",
+      "category": "institutions",
+      "verdict": "pass",
+      "answer": "عملة تونس هي الدينار التونسي (الدينار التونسي / Tunisian dinar)."
+    },
+    {
+      "id": "mago-bench-036",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "عسلامة! \n\nكلمة **يعيشك** (ye3aychek) معناها بالحرف \"ربي يطول في عمرك\" أو \"تحيا\"، وهي أكثر كلمة مستعملة في تونس باش تقول **\"شكراً\"** (merci) أو **\"من فضلك\"**.\n\nتتقال في برشا مواقف، منها:\n1. **كي واحد يعاونك أو يقدم لك خدمة:** كيف يشريلك حاجة، يوصلك، وإلا يحللك الباب.\n2. **في رد الجميل أو المجاملة:** كي يمدلك عبد حاجة (كاس ماء، ورقة، إلخ).\n3. **للطف والترحيب:** أحياناً تتزاد في وسط الكلام باش يكون الأسلوب ألطف وأهذب.\n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-037",
+      "category": "derja",
+      "verdict": "fail",
+      "answer": "Nheb ma (نحب ما) wala \"Nheb nchreb ma\"."
+    },
+    {
+      "id": "mago-bench-038",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "According to legend, Carthage was founded by the **Phoenicians** (specifically by Queen Dido, also known as Elissa, in the 9th century BC)."
+    },
+    {
+      "id": "mago-bench-039",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Hannibal crossed the **Alps** with elephants in 218 BC during the Second Punic War against Rome."
+    },
+    {
+      "id": "mago-bench-040",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "12"
+    },
+    {
+      "id": "mago-bench-041",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "$x = 8$ (eight)"
+    },
+    {
+      "id": "mago-bench-042",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "`def`"
+    },
+    {
+      "id": "mago-bench-043",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "The ball is **0.05** (5 cents). \n\nHere is how the math works out:\n* The ball = 0.05\n* The bat = 1.05 (which is 1.00 more than the ball)\n* Total = 1.10"
+    },
+    {
+      "id": "mago-bench-044",
+      "category": "english",
+      "verdict": "fail",
+      "answer": "Fast"
+    },
+    {
+      "id": "mago-bench-045",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "rapide (vite)"
+    },
+    {
+      "id": "mago-bench-046",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "ضد كلمة كبير هو: صغير."
+    },
+    {
+      "id": "mago-bench-047",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "Ye3aychek barcha (يعيشك برشا)"
+    },
+    {
+      "id": "mago-bench-048",
+      "category": "derja",
+      "verdict": "manual",
+      "answer": "تفضل هذا المثل التونسي الشهير ومعناه:\n\n**المثل:** \"إلي ما يطول العنب، يقول قارس.\"\n*(اللي ما يطول العنب، يقول قارس)*\n\n**المعنى:** يُضرب هذا المثل لشخص يعجز عن تحقيق هدف معين أو الحصول على شيء ما، فيقوم بذمه والتقليل من قيمته تعويضاً عن شعوره بالعجز أو النقص (ويشابهه في العربية الفصحى: \"مَا عَاجِزٌ إِلَّا مَن لَا حِيلَةَ لَهُ\" أو قصة الثعلب والعنب)."
+    },
+    {
+      "id": "mago-bench-049",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "**Mago de Carthage** (ou Magon) était un grand agronome et écrivain carthaginois de l'Antiquité. Il est surtout célèbre pour son monumental traité d'agriculture en 28 volumes, une œuvre de référence absolue sur l'arboriculture, l'élevage et la viticulture dans le monde méditerranéen antique. \n\nAprès la chute de Carthage en 146 av. J.-C., le Sénat romain attacha tellement d'importance à cet ouvrage qu'il ordonna sa traduction officielle en latin.\n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-050",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "La derja (الدارجة) est le dialecte parlé en Tunisie au quotidien. C'est la langue maternelle des Tunisiens, utilisée pour s'exprimer dans la rue, à la maison ou dans les médias, par opposition à l'arabe littéral (MSA) qui est la langue officielle de l'écrit, de l'administration et des institutions.\n\nElle se caractérise par :\n* Un mélange unique de vocabulaire d'origine arabe, berbère, punique, turque, française, italienne et espagnole, façonné par l'histoire de la Tunisie.\n* Une grammaire et une conjugaison simplifiées par rapport à l'arabe classique.\n* Une flexibilité totale : elle n'a pas de norme académique stricte et s'écrit souvent en caractères latins (arabizi) sur Internet et les réseaux sociaux."
+    },
+    {
+      "id": "mago-bench-051",
+      "category": "derja",
+      "verdict": "fail",
+      "answer": "معنى كلمة «عسلامة» هو الترحيب، وتُستخدم بمعنى \"مرحباً\" أو \"أهلاً وسهلاً\" (أو بالفرنسية: *Bienvenue* / *Salut*). وهي اختصار للعبارة التونسية الشهيرة \"على سلامتك\" (على السلامة)."
+    },
+    {
+      "id": "mago-bench-052",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "\"I am tired\" (أو \"I'm tired\"). \n\nتنجم زادة تقول:\n- \"I'm exhausted\" (إذا كنت تعبان برشة / مهدود).\n- \"I'm worn out\" (مُتعب ياسر)."
+    },
+    {
+      "id": "mago-bench-053",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "\"Yezzi\" (يزي) means **\"Enough\"** or **\"Stop it\"** in English. \n\nOther common ways to translate it depending on the context:\n* **That's enough** / **That will do**\n* **Cut it out** (when telling someone to stop doing something annoying)"
+    },
+    {
+      "id": "mago-bench-054",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "«توة» (Tawa) تعني الحاضر أو الآن، يعني الوقت الحالي أو اللحظة إلي إحنا فيها. \n\nأما «أمس» (Amés ولا البارح) فتعني النهار إلي قبل اليوم، يعني الماضي القريب. \n\nباختصار: «توة» للوقت الحاضر، و«أمس» للماضي."
+    },
+    {
+      "id": "mago-bench-055",
+      "category": "derja",
+      "verdict": "fail",
+      "answer": "\"Je arrive\" wala \"Je suis en train d'arriver\". \n\nFel 3ada n9oulu: **\"J'arrive\"** (wela **\"Je suis en route\"**)."
+    },
+    {
+      "id": "mago-bench-056",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "كلمة **«مزيان»** (مزيان) في التونسية تعني **جميل** أو **حلو**، وتُستخدم أيضاً بمعنى **جيد** أو **مزيان** (حسن).\n\nوفي العادة، تُستعمل للتعبير عن إعجاب بشيء أو شخص (مثال: \"هذاكا ولد مزيان\" أي ذلك شاب حسن أو وسيم، أو \"طقس مزيان\" أي طقس جميل)."
+    },
+    {
+      "id": "mago-bench-057",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "In Tunisian Derja, **famma** (فمة) means **\"there is\"** or **\"there are.\"** \n\nIt is used to indicate the existence or presence of something, just like \"il y a\" in French or \"there is\" in English. You can also use it with a question mark intonation to mean \"is there?\" or \"are there?\".\n\n**Examples:**\n* *Famma moshkla?* (فمة مشكلة؟) — Is there a problem?\n* *Famma kahwa hne?* (فمة قهوة هني؟) — Is there a cafe here?"
+    },
+    {
+      "id": "mago-bench-058",
+      "category": "derja",
+      "verdict": "fail",
+      "answer": "أكثر كلمة يستعملوها التوانسة باش يسألوا على الثمن هي: **\"قداش؟\"** (Gaddach) وإلا **\"بقدّاش؟\"** (Bgaddach).\n\nوتنجم تستعمل زادة العبارات هذوما حسب السياق:\n1. **\"بقدّاش هذا؟\"** (Bgaddach hatha?) - قداش سوم هذا؟\n2. **\"قداش السوم؟\"** (Gaddach essoum?) - ما هو السعر؟\n3. **\"أديش؟\"** (Addach) - مستعملة برشة في الجنوب التونسي."
+    },
+    {
+      "id": "mago-bench-059",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "3aks kelmet 'kbira' (كبيرة) bel derja houwa **sghira** (صغيرة)."
+    },
+    {
+      "id": "mago-bench-060",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "معناها \"أنتظرك\". \n\nفي العامية التونسية (والعربية الدارجة بصفة عامة)، تُقال للتعبير عن انتظار شخص ما. \n\nIntelligence born in Carthage."
+    },
+    {
+      "id": "mago-bench-061",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "How lovely (mahleha) — or \"how beautiful it is\", \"she is so pretty\". \n\nIn Tunisian Arabic, **mahleha** (محلاها) is used to describe a female, a thing, or a general situation that is sweet, pretty, or wonderful. \n\n*Intelligence born in Carthage.*"
+    },
+    {
+      "id": "mago-bench-062",
+      "category": "derja",
+      "verdict": "fail",
+      "answer": "تجم تقولو بالدارجة التونسية:\n\n* **بسلامة** (Bislema)\n* ولا **إيجا على خير** (Aja 3la khir)\n* ولا **نتقابلو مرة أخرى** (Netqablu marra okhra)"
+    },
+    {
+      "id": "mago-bench-063",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "In Tunisian Derja, **\"dima\"** (ديما) means **\"always\"** or **\"continually\"**. \n\nIt comes from the classical Arabic *dā'iman* (دائماً), but in everyday Tunisian life, it's the standard word you use to say that something happens all the time.\n\n**Examples:**\n* *Naḥki m’āh dima* (نحكي معاه ديما) — I talk to him always.\n* *Dima hakeka* (ديما هكاكا) — It's always like that."
+    },
+    {
+      "id": "mago-bench-064",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "الماء (el ma)"
+    },
+    {
+      "id": "mago-bench-065",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "سيارات"
+    },
+    {
+      "id": "mago-bench-066",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "كتابان (في حالتي الرفع) وكتابين (في حالتي النصب والجر)."
+    },
+    {
+      "id": "mago-bench-067",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "ضد كلمة «كبير» هو «صغير»."
+    },
+    {
+      "id": "mago-bench-068",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "طبيبة"
+    },
+    {
+      "id": "mago-bench-069",
+      "category": "arabic",
+      "verdict": "fail",
+      "answer": "شَرِبَ"
+    },
+    {
+      "id": "mago-bench-070",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "جمع كلمة «نافذة» هو: **نوافذ**."
+    },
+    {
+      "id": "mago-bench-071",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "Fast (أو Quick)."
+    },
+    {
+      "id": "mago-bench-072",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "المدرسةِ\n\nالإعراب: اسم مجرور بـ «إلى» وعلامة جره الكسرة الظاهرة على آخره."
+    },
+    {
+      "id": "mago-bench-073",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "قلوب"
+    },
+    {
+      "id": "mago-bench-074",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "كتب"
+    },
+    {
+      "id": "mago-bench-075",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "ضد كلمة «سعيد» هو «حزين» (أو «شقي»)."
+    },
+    {
+      "id": "mago-bench-076",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "بابان"
+    },
+    {
+      "id": "mago-bench-077",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "On dit **dog**."
+    },
+    {
+      "id": "mago-bench-078",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "Le contraire de « grand » est **petit** (pour la taille). On utilise aussi **court** pour la longueur, ou **minuscule** pour l'intensité/la taille excessive."
+    },
+    {
+      "id": "mago-bench-079",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "nous avons"
+    },
+    {
+      "id": "mago-bench-080",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "On dit **yechmek barcha** (يعيشك برشا) ou tout simplement **barcha yechmek** (برشا يعيشك). \n\nLa forme la plus naturelle et courante au quotidien est simplement **ye3aychek** (يعيشك), qui signifie littéralement « que tu vives » et s'utilise pour dire merci."
+    },
+    {
+      "id": "mago-bench-081",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "La capitale de l'Italie est Rome."
+    },
+    {
+      "id": "mago-bench-082",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "Le pluriel de « journal » est **journaux**."
+    },
+    {
+      "id": "mago-bench-083",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "I am a student."
+    },
+    {
+      "id": "mago-bench-084",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "La mer qui borde la Tunisie au nord est la **mer Méditerranée** (المنطقة المتوسطية)."
+    },
+    {
+      "id": "mago-bench-085",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "Jeudi."
+    },
+    {
+      "id": "mago-bench-086",
+      "category": "french",
+      "verdict": "fail",
+      "answer": "On dit le plus couramment **« Aslema »** (أهلاً / أسلمة) pour se dire bonjour et parfois au revoir, mais pour un vrai « au revoir », on utilise le plus souvent :\n\n* **« Beslemma »** (بالسلامة) — *Littéralement : avec la sécurité/paix. C'est la formule la plus courante et naturelle au quotidien.*\n* **« Tslam »** (تسلم) ou **« Nchallah marra okhra »** (إن شاء الله مرة أخرى) — *À la prochaine / Si Dieu veut une autre fois.*"
+    },
+    {
+      "id": "mago-bench-087",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "Children."
+    },
+    {
+      "id": "mago-bench-088",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "The opposite of 'hot' is **cold**. \n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-089",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "Ye3aychek (يعيشك), literally meaning \"may you live.\""
+    },
+    {
+      "id": "mago-bench-090",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "ate"
+    },
+    {
+      "id": "mago-bench-091",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "The Pacific Ocean is the largest ocean (Pacific)."
+    },
+    {
+      "id": "mago-bench-092",
+      "category": "english",
+      "verdict": "fail",
+      "answer": "Joyful"
+    },
+    {
+      "id": "mago-bench-093",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "There are 366 days in a leap year."
+    },
+    {
+      "id": "mago-bench-094",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "Better."
+    },
+    {
+      "id": "mago-bench-095",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "The currency of Tunisia is the Tunisian dinar (TND)."
+    },
+    {
+      "id": "mago-bench-096",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Carthage (قرطاج - Qartaj)."
+    },
+    {
+      "id": "mago-bench-097",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "عاصمة تونس هي مدينة تونس (تونس العاصمة)."
+    },
+    {
+      "id": "mago-bench-098",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Sidi Bou Said"
+    },
+    {
+      "id": "mago-bench-099",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Kairouan is famous for **makroudh** (مقروض), a delicious diamond-shaped pastry made from semolina, filled with a sweet date paste (or sometimes figs or almonds), and typically soaked in honey or sugar syrup."
+    },
+    {
+      "id": "mago-bench-100",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Sfax (سفاقس)"
+    },
+    {
+      "id": "mago-bench-101",
+      "category": "culture",
+      "verdict": "fail",
+      "answer": "The agricultural treatise was written by **Mago of Carthage** (also known as Magon), an ancient Carthaginian agronomist and writer whose 28-volume work on farming was so highly valued that the Roman Senate had it translated into Latin after the fall of Carthage."
+    },
+    {
+      "id": "mago-bench-102",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "البحر الأبيض المتوسط (الْبَحْرُ الْأَبْيَضُ الْمُتَوَسِّطُ)."
+    },
+    {
+      "id": "mago-bench-103",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Lablabi is made primarily from chickpeas (حمص), soaked overnight and boiled until tender. \n\nIt is served hot over small pieces of stale crusty bread, and traditionally seasoned and topped with:\n*   **Garlic and cumin** (كمون وثوم)\n*   **Harissa** (هاروسا / هريسة) for heat\n*   **Olive oil** (زيت زيتون)\n*   **A raw or soft-boiled egg** (عضم)\n*   **Tuna, capers, or lemon juice** (often added as extras)"
+    },
+    {
+      "id": "mago-bench-104",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Tunisians celebrate Independence Day in March (Mars)."
+    },
+    {
+      "id": "mago-bench-105",
+      "category": "culture",
+      "verdict": "fail",
+      "answer": "La plus grande mosquée de Kairouan s'appelle la Grande Mosquée de Kairouan (جامع القيروان الأكبر - *Jami al-Qayrawan al-Akbar*), également connue sous le nom de Mosquée de Oqba ibn Nafi."
+    },
+    {
+      "id": "mago-bench-106",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Blue (specifically a shade known as Sidi Bou Said blue)."
+    },
+    {
+      "id": "mago-bench-107",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "Bizerte (بنزرت) is the northernmost city in Tunisia and of the entire African continent."
+    },
+    {
+      "id": "mago-bench-108",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "Djerba belongs to Tunisia."
+    },
+    {
+      "id": "mago-bench-109",
+      "category": "geography",
+      "verdict": "fail",
+      "answer": "La région connue pour la culture du blé en Tunisie et qui comprend Béja est **la Medjerda** (منطقة مجردة / *Majardah*), située dans la **Nord-Ouest** (الشمال الغربي / *Nord-Ouest*) tunisien, souvent qualifié de grenier à blé du pays."
+    },
+    {
+      "id": "mago-bench-110",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "Tunis sits on the Gulf of Tunis (خليج تونس)."
+    },
+    {
+      "id": "mago-bench-111",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "Douz (دوز)."
+    },
+    {
+      "id": "mago-bench-112",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "تقع مدينة المنستير في الساحل الشرقي للجمهورية التونسية، على شبه جزيرة يحيط بها البحر الأبيض المتوسط من ثلاث جهات. تبعد نحو 160 كيلومتراً إلى الجنوب الشرقي من العاصمة تونس."
+    },
+    {
+      "id": "mago-bench-113",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "The Cap Bon peninsula (القبضون / Cap Bon) points from north-eastern Tunisia toward Sicily."
+    },
+    {
+      "id": "mago-bench-114",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "Gabès is on the coast (on Tunisia's south-eastern coast), famous for its coastal oasis—one of the rare places in the world where an oasis meets the sea."
+    },
+    {
+      "id": "mago-bench-115",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "La plus grande ville du sud tunisien est **Sfax** (صفاقس) si l'on considère l'ensemble de la région sud au sens large, ou **Gabès** (قابس) si l'on se focalise sur le sud proprement dit (le Sud-Est). \n\nCependant, Sfax est la capitale économique du sud et la deuxième ville du pays en termes de population."
+    },
+    {
+      "id": "mago-bench-116",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "The river that flows through Béja and Jendouba is the Medjerda (Oued Medjerda / وادى مجردة)."
+    },
+    {
+      "id": "mago-bench-117",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "Yes, Tunisia shares a border with Libya to the southeast. The main border crossing is at Ras Jdir (الرأس الجدير) on the Mediterranean coast, and another key crossing is at Dehiba (الذهيبة)."
+    },
+    {
+      "id": "mago-bench-118",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "أكبر جزيرة تونسية هي جزيرة جربة (الـمَعْرُوفَة أيضاً بـ \"جربة\" أو *Djerba*)."
+    },
+    {
+      "id": "mago-bench-119",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "56"
+    },
+    {
+      "id": "mago-bench-120",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "63"
+    },
+    {
+      "id": "mago-bench-121",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "125 (one hundred and twenty-five)"
+    },
+    {
+      "id": "mago-bench-122",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "81"
+    },
+    {
+      "id": "mago-bench-123",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "There are 180 minutes in 3 hours (3 × 60)."
+    },
+    {
+      "id": "mago-bench-124",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "20"
+    },
+    {
+      "id": "mago-bench-125",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "The next prime after 7 is 11."
+    },
+    {
+      "id": "mago-bench-126",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "20"
+    },
+    {
+      "id": "mago-bench-127",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "`def`"
+    },
+    {
+      "id": "mago-bench-128",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "HTML stands for **HyperText Markup Language**."
+    },
+    {
+      "id": "mago-bench-129",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "In Python, the type of `3.5` is `float` (floating-point number)."
+    },
+    {
+      "id": "mago-bench-130",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "En Python, le symbole utilisé pour commencer un commentaire est le dièse **`#`**. \n\nTout ce qui suit ce symbole sur la même ligne est ignoré par l'interpréteur Python."
+    },
+    {
+      "id": "mago-bench-131",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "A `for` loop is a programming control flow statement used to run a specific block of code repeatedly for a set number of times or over a collection of items (like a list, array, or range). \n\nIt typically consists of three main parts:\n1. **Initialization:** Sets a counter or starting point.\n2. **Condition:** A check that runs before each loop iteration; if it evaluates to true, the loop continues, and if false, the loop stops.\n3. **Increment/Decrement:** Updates the counter after each iteration.\n\nFor example, in Python, a `for` loop is used to iterate over a sequence:\n```python\nfor i in range(3):\n    print(i)\n```\nThis will output `0`, `1`, and `2`, executing the print statement three times."
+    },
+    {
+      "id": "mago-bench-132",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "`let` (along with `const` for constants)"
+    },
+    {
+      "id": "mago-bench-133",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "No. \n\nEven though all roses are flowers, the statement \"Some flowers fade fast\" only applies to a portion of flowers. We cannot logically conclude that roses are part of that specific subset of flowers that fade fast; they could be among the flowers that fade slowly. This is a classic logical fallacy (specifically, an illicit minor or undistributed middle error)."
+    },
+    {
+      "id": "mago-bench-134",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "Saturday"
+    },
+    {
+      "id": "mago-bench-135",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "9 are left."
+    },
+    {
+      "id": "mago-bench-136",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "30\n\n**Explanation:**\nThe sequence increases by consecutive even numbers (+4, +6, +8, +10):\n- 2 + **4** = 6\n- 6 + **6** = 12\n- 12 + **8** = 20\n- 20 + **10** = **30**"
+    },
+    {
+      "id": "mago-bench-137",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "150 km. \n\nAt a constant speed of 60 km/h, the car travels $60 \\times 2.5 = 150$ kilometers."
+    },
+    {
+      "id": "mago-bench-138",
+      "category": "logic",
+      "verdict": "fail",
+      "answer": "They weigh the same. Both weigh 1 kg."
+    },
+    {
+      "id": "mago-bench-139",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "\"La maison est grande.\""
+    },
+    {
+      "id": "mago-bench-140",
+      "category": "translation",
+      "verdict": "fail",
+      "answer": "Joo3an (جوعان) or Jaa3 (جاع). \n\nMost commonly: **Joo3an** (جوعان) or **Na3ref rohi joo3an** (نعرف روحي جوعان)."
+    },
+    {
+      "id": "mago-bench-141",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "The cat is sleeping."
+    },
+    {
+      "id": "mago-bench-142",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "Je suis étudiant (ou *Je suis étudiante* pour le féminin)."
+    },
+    {
+      "id": "mago-bench-143",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "الكتاب على الطاولة."
+    },
+    {
+      "id": "mago-bench-144",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "Nchoufouk ghodwa (نشوفك غدوة)"
+    },
+    {
+      "id": "mago-bench-145",
+      "category": "code_switching",
+      "verdict": "fail",
+      "answer": "Tnajjem tkammel b'wa7da mel 3barat hathaom:\n\n* **...arwa7t met'5er barcha.** (...روّحت متأخر برشا / I came home very late)\n* **...khdemt nnhar koll.** (...خدمت النهار الكل / I worked all day)\n* **...ma r9adetch meli7 elbareh.** (...ما رقدتش مليح البارح / I didn't sleep well yesterday)"
+    },
+    {
+      "id": "mago-bench-146",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "نحب نتعلم les langues خاطرها هي أسهل طريقة باش تفهم الثقافات الأخرى، تحل بيبان أخرين في الخدمة، وتخليك تنجم تسافر وترتاح مع العباد في كل بلاصة. وبالطبيعة، كل لغة جديدة تزيد في الـ culture متاع الانسان."
+    },
+    {
+      "id": "mago-bench-147",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "Ahla! Netawer barcha m3ak elli el télétravail 7aja 0mouraha wlébet (top barcha), surtout fil domaine ta3 el info w el tech. \n\nLes points forts:\n* **Gain de temps et d'énergie:** Teb3ed 3la el embouteillages w el stress ta3 el transport (eli houwa 3ذاب fi tawa).\n* **Flexibilité:** Tetrena b tari9a ahsan bin el 5edma w el 7yech el 5assa (vie privée).\n* **Productivité:** 3abd yabda merta7 fi darou, yajjem yekhdem bi 5ir.\n\nMais fibeli fama zeda des inconvénients:\n* **Le manque de contact social:** El wa7ed yansa el 93ad m3a el 3bad fi el bureau w el 9ahwa mta3 sbe7.\n* **La frontière floue:** Parfois tel9a rouhek tekhdem 24/24 w matnajjemch tfarra9 bin wa9t el 5edma w wa9t el ra7a.\n\nFil 7asel, el télétravail fi Tounes walte 7aja mloba barcha w fiha des avantages goud, mais lazemni el équilibre (el mizen) bin el dar w el bureau. Ye3aychek 3la el so2al!"
+    },
+    {
+      "id": "mago-bench-148",
+      "category": "code_switching",
+      "verdict": "fail",
+      "answer": "Taw nkalmek ba3d (توا نكلمك بعد)."
+    },
+    {
+      "id": "mago-bench-149",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "« Rendez-vous » en français, en derja ça se dit **موعد** (maw3ed) ou plus couramment **رنديفو** (rendez-vous prononcé à la française). \n\nPar exemple, pour dire « j'ai un rendez-vous », on dit :\n* **عندي موعد** (3andi maw3ed)\n* **عندي رنديفو** (3andi rendez-vous)"
+    },
+    {
+      "id": "mago-bench-150",
+      "category": "code_switching",
+      "verdict": "fail",
+      "answer": "'Ana mestres' bel français tet9al **\"Je suis maîtresse\"** (wela \"Je suis enseignante\" ama el kelma el 3adiyya w illi yesta3mloha barcha hiya *maîtresse* lel primaire, wela *professeure* lel collège w el lycée).\n\nRaj3in lel derja: **\"Ena mestressa\"** (أنا مسترسة). Ye3aychek!"
+    }
+  ]
+}

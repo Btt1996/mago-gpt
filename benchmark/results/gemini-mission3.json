@@ -1,0 +1,310 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "passed": 41,
+  "auto_scored": 48,
+  "manual_review": 2,
+  "errors": 0,
+  "results": [
+    {
+      "id": "mago-bench-001",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "معناها \"كثيراً\" أو \"كثير\"."
+    },
+    {
+      "id": "mago-bench-002",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "يعيشك (Yaayechk).\n\nوتجم زادة تقول \"يعطيك الصحة\" (Ya'tik essaha) والا \"بالكدا\" والا ببساطة \"ميرسي\" (merci) اللي تستعمل برشة في التونسية."
+    },
+    {
+      "id": "mago-bench-003",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "In French, **tawa** (توا) means **\"maintenant\"** (now). \n\nDepending on the context, it can also mean **\"tout de suite\"** (right away / right now)."
+    },
+    {
+      "id": "mago-bench-004",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "الفرق واضح برشا:\n\n* **توة (Twa):** تعني الآن أو في هذه اللحظة الحالية.\n* **غدوة (Ghdwa):** تعني غداً أو في اليوم الموالي."
+    },
+    {
+      "id": "mago-bench-005",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "لا مشكلة."
+    },
+    {
+      "id": "mago-bench-006",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Mago of Carthage (also known as Magon) was a famous Carthaginian agricultural writer and agronomist. \n\nHe wrote a monumental treatise on agriculture and estate management consisting of **28 volumes**. His work covered a wide range of practical subjects essential to farming and rural life in the ancient Mediterranean, including:\n* Crop cultivation (such as viticulture, olive growing, and fruit trees)\n* Livestock breeding and veterinary care\n* Beekeeping and poultry farming\n* Gardening and land management\n\nMago's work was so highly regarded for its scientific and practical value that after the fall of Carthage in 146 BC, the Roman Senate specifically ordered his 28 books to be translated into Latin. \n\n*(Intelligence born in Carthage)*"
+    },
+    {
+      "id": "mago-bench-007",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Tunis is the capital of Tunisia."
+    },
+    {
+      "id": "mago-bench-008",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "La capitale de la Tunisie est Tunis."
+    },
+    {
+      "id": "mago-bench-009",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "عاصمة تونس هي مدينة تونس."
+    },
+    {
+      "id": "mago-bench-010",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "The historic university in the medina of Tunis is the **Zitouna** (known in Arabic as جامع الزيتونة *Jami' al-Zaytuna* or simply *Ez-Zitouna*). Founded in the 8th century, it is both a historic mosque and one of the oldest centers of Islamic learning in the world."
+    },
+    {
+      "id": "mago-bench-011",
+      "category": "arabic",
+      "verdict": "pass",
+      "answer": "كتب"
+    },
+    {
+      "id": "mago-bench-012",
+      "category": "arabic",
+      "verdict": "manual",
+      "answer": "قرأ التلميذُ الكتابَ."
+    },
+    {
+      "id": "mago-bench-013",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "En derja tunisienne, la façon la plus courante de dire « merci » est **ye3aychek** (يعيشك), qui signifie littéralement « que tu vives ». \n\nOn utilise aussi très fréquemment le mot français **merci**, prononcé à la tunisienne, ainsi que **shokran** (شكراً) pour un registre plus formel."
+    },
+    {
+      "id": "mago-bench-014",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "La monnaie de la Tunisie est le **dinar tunisien** (TND)."
+    },
+    {
+      "id": "mago-bench-015",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "\"Ahla bik\" translates to **\"Welcome\"** or **\"Nice to meet you\"** (literally \"Family to you\" or \"Welcome to you\"). \n\nIn everyday conversation, it is commonly used as a warm greeting meaning \"Welcome\" or \"Hello there.\""
+    },
+    {
+      "id": "mago-bench-016",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "42"
+    },
+    {
+      "id": "mago-bench-017",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "96"
+    },
+    {
+      "id": "mago-bench-018",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "15 + 27 = 42"
+    },
+    {
+      "id": "mago-bench-019",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "9 في 7 يساوي 63."
+    },
+    {
+      "id": "mago-bench-020",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "210 km. \n\nAt 60 km per hour, the distance traveled in 3.5 hours is $60 \\times 3.5 = 210$ km."
+    },
+    {
+      "id": "mago-bench-021",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "```python\ndef square(n):\n    return n ** 2\n```"
+    },
+    {
+      "id": "mago-bench-022",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "It returns `3`."
+    },
+    {
+      "id": "mago-bench-023",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "Voici une fonction Python simple qui additionne deux nombres :\n\n```python\ndef additionner(a, b):\n    return a + b\n\n\n# Exemple d'utilisation :\nresultat = additionner(5, 3)\nprint(resultat)  # Affiche 8\n```"
+    },
+    {
+      "id": "mago-bench-024",
+      "category": "logic",
+      "verdict": "fail",
+      "answer": "No. \n\n**Reason:** The fact that all roses are flowers and some flowers fade fast does not mean that roses are among the specific flowers that fade fast. The subset of flowers that fade fast may not include any roses at all."
+    },
+    {
+      "id": "mago-bench-025",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "No. \n\n**Why:** This is a classic logical fallacy known as \"affirming the consequent.\" While rain *causes* the ground to be wet, rain is not the *only* thing that can wet the ground. Other causes—such as a broken sprinkler, a burst pipe, morning dew, or someone washing the street—could also explain why the ground is wet without any rain having fallen."
+    },
+    {
+      "id": "mago-bench-026",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "Le livre est sur la table."
+    },
+    {
+      "id": "mago-bench-027",
+      "category": "translation",
+      "verdict": "fail",
+      "answer": "The cat is sleeping on the rug."
+    },
+    {
+      "id": "mago-bench-028",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "أحب تونس -> I love Tunisia"
+    },
+    {
+      "id": "mago-bench-029",
+      "category": "code_switching",
+      "verdict": "fail",
+      "answer": "إليك أهم حاجة: **التخطيط** (ولا **l'étude de marché**). \n\nأهم حاجة هي تفهم المارشي والعباد شنية تحب قبل ما تبدأ تصرف فلوسك ووقتك."
+    },
+    {
+      "id": "mago-bench-030",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "**Ye3aychek** (يعيشك) literally means \"may you live\" or \"long live you.\" \n\nIn everyday Tunisian life, it is the most common and natural way to say **\"thank you.\"** \n\nTunisians say *ye3aychek* in a wide variety of situations, such as:\n* When someone does a favor or helps you out.\n* When someone gives you something (like food, money, or a gift).\n* When a shopkeeper hands you your change or your purchase.\n* As a polite acknowledgment when receiving a compliment or good wishes.\n\nIt can also be combined with other words for emphasis, such as *barcha ye3aychek* (برشا يعيشك - \"thank you very much\") or *ye3aychek w ynawwar ayyametek* (يعيشك وينور ايامك - \"may you live and may your days be bright\")."
+    },
+    {
+      "id": "mago-bench-031",
+      "category": "geography",
+      "verdict": "pass",
+      "answer": "**Sfax** (صفاقس) is the Tunisian city famous for its large medina wall and as a major hub for olive oil production. Located on the east coast, Sfax is Tunisia's second-largest city and is surrounded by vast olive groves that make it the country's leading center for olive oil."
+    },
+    {
+      "id": "mago-bench-032",
+      "category": "geography",
+      "verdict": "fail",
+      "answer": "Béja is in the north-west of Tunisia."
+    },
+    {
+      "id": "mago-bench-033",
+      "category": "geography",
+      "verdict": "fail",
+      "answer": "Sousse se trouve sur la **côte est** de la Tunisie (dans la région du Sahel, sur le golfe de Hammamet)."
+    },
+    {
+      "id": "mago-bench-034",
+      "category": "institutions",
+      "verdict": "pass",
+      "answer": "The currency of Tunisia is the Tunisian dinar (TND)."
+    },
+    {
+      "id": "mago-bench-035",
+      "category": "institutions",
+      "verdict": "fail",
+      "answer": "الدينا التونسي."
+    },
+    {
+      "id": "mago-bench-036",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "كلمة **\"يعيشك\"** (Ye3aychek) تعني حرفياً \"يعيشك\" أو \"طول الله في عمرك\"، وهي أهم وأكثر كلمة مستعملة في الدارجة التونسية باش تقول \"شكراً\" أو \"متشكر\".\n\n**وقتاش تتقال؟**\nتتقال في برشا مواقف، خاصةً:\n1. **كي واحد يعملك معروف أو يساعدك:** كيفما شكون يعاونك في حاجة وإلا يعطيك حاجة.\n2. **كي تقبل حاجة:** كيف واحد يقدم لك قهوة وإلا حاجة تشربها، تقولو \"يعيشك\".\n3. **في آخر المجرى ولا المعاملة:** كيف تمشي للشارع وتطلب حاجة من بائع أو إداري ويقضيها لك، تختم كلامك بـ \"يعيشك\"."
+    },
+    {
+      "id": "mago-bench-037",
+      "category": "derja",
+      "verdict": "pass",
+      "answer": "Nheb ma' - نحب ماء"
+    },
+    {
+      "id": "mago-bench-038",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "According to legend, Carthage was founded by the **Phoenicians** (specifically from the city of Tyre), led by Queen Dido (also known as Elissa), in the 9th century BC."
+    },
+    {
+      "id": "mago-bench-039",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Hannibal is famous for crossing the **Alps** with elephants in 218 BC during the Second Punic War against Rome."
+    },
+    {
+      "id": "mago-bench-040",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "12"
+    },
+    {
+      "id": "mago-bench-041",
+      "category": "math",
+      "verdict": "pass",
+      "answer": "$x = 8$\n\nTo find $x$, subtract 7 from both sides of the equation:\n$x = 15 - 7$\n$x = 8$"
+    },
+    {
+      "id": "mago-bench-042",
+      "category": "coding",
+      "verdict": "pass",
+      "answer": "In Python, the keyword that defines a function is `def`."
+    },
+    {
+      "id": "mago-bench-043",
+      "category": "logic",
+      "verdict": "pass",
+      "answer": "The ball is **0.05** (5 cents). \n\nHere is why: if the ball is 0.05, the bat costs 1.05 (which is 1.00 more than the ball). Together, 1.05 + 0.05 = 1.10."
+    },
+    {
+      "id": "mago-bench-044",
+      "category": "english",
+      "verdict": "pass",
+      "answer": "Fast.\n\nOther common synonyms include quick, swift, and speedy."
+    },
+    {
+      "id": "mago-bench-045",
+      "category": "french",
+      "verdict": "pass",
+      "answer": "Rapide : **vite** (ou **prompt**, **véloce** selon le contexte)."
+    },
+    {
+      "id": "mago-bench-046",
+      "category": "arabic",
+      "verdict": "fail",
+      "answer": "ضد كلمة كبير هو: صغیر."
+    },
+    {
+      "id": "mago-bench-047",
+      "category": "translation",
+      "verdict": "pass",
+      "answer": "Ye3aychek barcha (يعيشك برشا)"
+    },
+    {
+      "id": "mago-bench-048",
+      "category": "derja",
+      "verdict": "manual",
+      "answer": "من أشهر الأمثال التونسية:\n\n**\"إللي ما يطول العنب، يقول قارس.\"**\n\n**معناه:** يُضرب هذا المثل للشخص عجز عن تحقيق غاية معيّنة أو الحصول على شيء أراده، فراح يذمّه ويقلل من شأنه تعلّةً لضعفه أو عجزه. وهو يشابه المثل العربي الفصيح \"تَمْرَةُ البُسْتَانِ حامِضَةٌ\"."
+    },
+    {
+      "id": "mago-bench-049",
+      "category": "culture",
+      "verdict": "pass",
+      "answer": "Mago de Carthage (ou Magon) était un grand agronome et savant carthaginois qui a vécu autour du IIe siècle av. J.-C. \n\nIl est surtout connu pour avoir écrit un monumental traité d'agriculture en 28 volumes. Cet ouvrage était si précieux et réputé dans le monde antique que, après la destruction de Carthage en 146 av. J.-C., le Sénat romain a ordonné qu'il soit traduit en latin.\n\nC'est d'ailleurs en hommage à son héritage scientifique que je porte le nom de MAGO GPT, l'assistant intelligent né à Carthage !"
+    },
+    {
+      "id": "mago-bench-050",
+      "category": "code_switching",
+      "verdict": "pass",
+      "answer": "La derja tunisienne (العامية التونسية ou الدارجة) est la langue vernaculaire parlée au quotidien par les Tunisiens. \n\nC'est un mélange unique issu d'un riche substrat historique :\n* **Base sémitique** : issue de l'arabe parlé introduit lors des conquêtes islamiques.\n* **Forte influence amazighe (berbère)** : présente dans le vocabulaire quotidien et la toponyme.\n* **Emprunts méditerranéens** : un grand nombre de mots viennent du berbère, du maltais, du turc (période ottomane), ainsi que du français et de l'italien en raison de la proximité géographique et historique.\n\nLa derja est principalement une langue orale, utilisée dans la rue, à la maison, à la télévision et sur les réseaux sociaux. Elle diffère sensiblement de l'arabe littéral (ou arabe standard moderne) tant au niveau de la grammaire, de la conjugaison que de la prononciation, au point qu'un locuteur d'un autre pays du Moyen-Orient peut avoir du mal à la comprendre sans habitude."
+    }
+  ]
+}

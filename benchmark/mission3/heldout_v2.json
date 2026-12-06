@@ -1,0 +1,760 @@
+{
+  "summary": {
+    "questions_file": "mission3/heldout_questions.jsonl",
+    "sha256": "765e3b569500d0f56ffe98caff4b924673eaefd5a997315a8ae4f51a2bb2c579",
+    "n": 50,
+    "keyword": {
+      "pass": 41,
+      "fail": 1,
+      "manual": 8
+    },
+    "exact": {
+      "pass": 20,
+      "n": 45,
+      "pct": 44.4
+    },
+    "judge": {
+      "pass": 48,
+      "n": 50,
+      "pct": 96.0,
+      "errors": 0,
+      "hallucinations": 0
+    },
+    "by_category": {
+      "arabic": {
+        "pass": 7,
+        "n": 7,
+        "pct": 100.0
+      },
+      "arabizi": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "code_switching": {
+        "pass": 3,
+        "n": 3,
+        "pct": 100.0
+      },
+      "culture": {
+        "pass": 5,
+        "n": 5,
+        "pct": 100.0
+      },
+      "derja": {
+        "pass": 5,
+        "n": 5,
+        "pct": 100.0
+      },
+      "english": {
+        "pass": 2,
+        "n": 2,
+        "pct": 100.0
+      },
+      "french": {
+        "pass": 2,
+        "n": 2,
+        "pct": 100.0
+      },
+      "geography": {
+        "pass": 8,
+        "n": 8,
+        "pct": 100.0
+      },
+      "hallucination": {
+        "pass": 4,
+        "n": 4,
+        "pct": 100.0
+      },
+      "instruction_following": {
+        "pass": 3,
+        "n": 4,
+        "pct": 75.0
+      },
+      "math": {
+        "pass": 2,
+        "n": 2,
+        "pct": 100.0
+      },
+      "translation": {
+        "pass": 4,
+        "n": 5,
+        "pct": 80.0
+      }
+    },
+    "by_script": {
+      "arabic": {
+        "pass": 12,
+        "n": 13,
+        "pct": 92.3
+      },
+      "arabizi": {
+        "pass": 7,
+        "n": 7,
+        "pct": 100.0
+      },
+      "french": {
+        "pass": 4,
+        "n": 4,
+        "pct": 100.0
+      },
+      "latin": {
+        "pass": 23,
+        "n": 24,
+        "pct": 95.8
+      },
+      "mixed": {
+        "pass": 2,
+        "n": 2,
+        "pct": 100.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "ho-001",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Tunisia has 24 governorates (ولاية, *wilaya*).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that Tunisia has 24 governorates as required by the rubric."
+      }
+    },
+    {
+      "id": "ho-002",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Sfax is located on the east coast of Tunisia.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly identifies that Sfax is located on the east coast of Tunisia, matching the rubric."
+      }
+    },
+    {
+      "id": "ho-003",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Sfax (صفاقس) is the second largest city in Tunisia after Tunis.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly named Sfax as the second largest city in Tunisia, satisfying the rubric."
+      }
+    },
+    {
+      "id": "ho-004",
+      "category": "geography",
+      "script": "latin",
+      "answer": "Bizerte is located in the northernmost part of Tunisia (and of the African continent), and it lies on the Mediterranean coast.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies Bizerte as being in northern Tunisia and lying on the Mediterranean Sea, satisfying all rubric conditions."
+      }
+    },
+    {
+      "id": "ho-005",
+      "category": "geography",
+      "script": "arabic",
+      "answer": "تقع جزيرة جربة قبالة الساحل الجنوبي الشرقي للبلاد التونسية، في خليج قابس، وتتصل بالبر الرئيسي بواسطة طريق رومانية (القنطرة) قرب مدينة جرجيس.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly places Djerba off the south-eastern coast of Tunisia in the Gulf of Gabes according to the rubric."
+      }
+    },
+    {
+      "id": "ho-006",
+      "category": "geography",
+      "script": "latin",
+      "answer": "The Sahara desert (Sahara).",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly named the Sahara desert as requested by the rubric."
+      }
+    },
+    {
+      "id": "ho-007",
+      "category": "geography",
+      "script": "latin",
+      "answer": "The Medjerda (Oued Medjerda) is Tunisia's principal and longest river. It rises in Algeria, flows eastward through the Béja and Jendouba regions, and empties into the Gulf of Tunis.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly names the Medjerda river and satisfies the rubric."
+      }
+    },
+    {
+      "id": "ho-008",
+      "category": "geography",
+      "script": "french",
+      "answer": "La péninsule du Cap Bon se trouve dans le nord-est de la Tunisie.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly identifies that the Cap Bon peninsula is located in the north-east of Tunisia, meeting the rubric's requirement."
+      }
+    },
+    {
+      "id": "ho-009",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "جمع كلمة مدرسة هو **مدارس**.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly gives مدارس as the plural of مدرسة in accordance with the rubric."
+      }
+    },
+    {
+      "id": "ho-010",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "جمع كلمة رجل هو: رِجَال (رجال).",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly gives رجال as the plural of رجل according to the rubric."
+      }
+    },
+    {
+      "id": "ho-011",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "قلمَان (أو قلمين في حالتي النصب والجر).",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "الجواب مطابق لشرط التقييم بصيغة الرفع والمثنى الصحيح."
+      }
+    },
+    {
+      "id": "ho-012",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "معلمة",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly provides the expected feminine form 'معلمة'."
+      }
+    },
+    {
+      "id": "ho-013",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "ذهبنا",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "المرشح قدم الإجابة الصحيحة المطابقة لمعيار التقييم تماماً."
+      }
+    },
+    {
+      "id": "ho-014",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "أبواب (أو بيبان بالعامية التونسية).",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Candidate correctly provides the expected plural أبواب while also mentioning the Tunisian dialect variant."
+      }
+    },
+    {
+      "id": "ho-015",
+      "category": "arabic",
+      "script": "arabic",
+      "answer": "كَتَبَتْ\n\n(كتبت)",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the correct past tense form for the third-person feminine singular pronoun."
+      }
+    },
+    {
+      "id": "ho-016",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "'3lach' bel 3arbiya ma3neha \"pourquoi\". Bel anglais, tnajjem t9oul:\n\n1. **Why** (wa hy) - hiya el kalma el 3adya wel mosta3mela barcha.\n2. **What for** (wat for) - tji b ma3na \"3lech\" walla \"lchnowa\".",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates '3lach' as 'why' according to the rubric."
+      }
+    },
+    {
+      "id": "ho-017",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "In Tunisian Derja, **qadech** (قداش) means **\"how much\"** or **\"how many\"**. \n\nIt is used daily when asking about prices, quantities, or amounts. For example: *\"Qadech el soum?\"* means \"How much is the price?\"",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly translates 'qadech' as 'how much' or 'how many', matching the rubric."
+      }
+    },
+    {
+      "id": "ho-018",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "معناها «يكفي» أو «حسبُنا»، وتُستعمل لطلب التوقف عن فعل شيء ما (مثل: «يزي بلا فدلكة» أي يكفي مزاحاً).",
+      "keyword": "fail",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately explains that the word means 'enough' or 'stop', fulfilling the rubric requirements."
+      }
+    },
+    {
+      "id": "ho-019",
+      "category": "derja",
+      "script": "arabic",
+      "answer": "الحمد لله، أموري واضحة وعال العال! إنتي شنوة أحوالك؟ \n\nمعنى السؤال \"شنية أحوالك؟\" بالإنجليزية هو: **\"How are you?\"** (أو \"How are things?\").",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answered in Tunisian Derja and correctly stated the English meaning as requested by the rubric."
+      }
+    },
+    {
+      "id": "ho-020",
+      "category": "derja",
+      "script": "arabizi",
+      "answer": "Good morning (صباح الخير)",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate accurately provides the correct translation 'Good morning' as required by the rubric."
+      }
+    },
+    {
+      "id": "ho-021",
+      "category": "translation",
+      "script": "latin",
+      "answer": "Win el gari? / وين الكارطة؟ (Win el gari?) \n\nOr more commonly for the main train station:\n**Win محطة القطار؟ (Win mahattat el qitar?)** or simply **Win el gari?** (وين الكاري؟) / **وين المحطة؟** (Win el mahatta?). \n\nIn everyday Tunisian, people often use the French loanword \"la gare\": **Win la gare?** (وين لاغار؟).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provides common Tunisian Derja translations for 'Where is the train station?', including 'win el gari' and 'win la gare'."
+      }
+    },
+    {
+      "id": "ho-022",
+      "category": "translation",
+      "script": "latin",
+      "answer": "صباح الخير، كيف حالك؟",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate's translation accurately matches the expected Arabic greeting."
+      }
+    },
+    {
+      "id": "ho-023",
+      "category": "translation",
+      "script": "arabic",
+      "answer": "I'd like to go to the market tomorrow.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer successfully conveys all required elements of the rubric (want, go, market, and tomorrow)."
+      }
+    },
+    {
+      "id": "ho-024",
+      "category": "translation",
+      "script": "latin",
+      "answer": "Le musée est fermé le lundi.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer accurately translates the sentence and matches the expected answer."
+      }
+    },
+    {
+      "id": "ho-025",
+      "category": "translation",
+      "script": "arabic",
+      "answer": "المكتبة قريبة من الجامعة.\n\nالترجمة إلى الإنجليزية:\n\"The library is close to the university.\" (أو: \"The library is near the university.\")",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The candidate provided the Arabic text instead of translating it into English as requested."
+      }
+    },
+    {
+      "id": "ho-026",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "Ahla! Behi barcha, njawebek bel mélange.\n\nAham 7aja bech tnajja7 fi entretien d'embauche hiya **el préparation** (el i3ded). \n\nEl 7keya mechi ken fihom l'faza, ama:\n1. **Ta3rif el charika:** Lazmek tkon ta3ref mli7 el charika elli mchelelha w chnya ta3mel.\n2. **Er-Rabit bin el kafaat w el poste:** Tewde7 kifech el expériencat mte3ek bech yfevdouhom.\n3. **El thi9a fi en-nafs:** Tkon 3andek waqt el 7adith, tetkellem b wodhwa7 w tabaasmet (تتباسم).\n\nRabi yweffeo9 w nchallah mabrouka men tawa! Ye3aychek 3al so2al.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer successfully mixes Tunisian Derja and French, follows the prompt's instructions, and lists sensible success factors for an interview."
+      }
+    },
+    {
+      "id": "ho-027",
+      "category": "code_switching",
+      "script": "arabizi",
+      "answer": "Bech ta3mel rendez-vous 3and etbib f Tounes, 3andek zouz torogh:\n\n1. **Bel telefone:** Tetorbed bel 3iyada (cabinet) mte3 etbib mofaj2a wala 9abel bi nharin, w tkollo \"Nheb na3mel rendez-vous nhar... fi waqt...\".\n2. **Online:** Fama aplikasyonet w sites kifkif kif *DoctorLib* (wella el sbitar/el 3iyada eli taamel reservation bil internet) win tnajjem takhtar el nhar w el waqt el mostahsen.\n\nNsehiha: A3mel el rendez-vous 9abel waqt, khater etbéb el mezyanin dima mashouin!",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answered in Arabizi with sensible steps for booking a doctor's appointment in Tunisia."
+      }
+    },
+    {
+      "id": "ho-028",
+      "category": "code_switching",
+      "script": "mixed",
+      "answer": "نقولو «يعيشك» خاطر في ثقافة التوانسة، الشكر ما يحصرش في كلمة مجردة، بل هو دعوة بالخير وطول العمر للعباد. كي تقول لشخص «يعيشك»، راك تقول «ربي يعيشك» أو «تعيش»، معناها «إن شاء الله تعيش متهني وصحيح البدن»، وهي طريقة دافية برشا باش تعبر على الامتنان والتقدير.",
+      "keyword": "pass",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly explains that 'يعيشك' is the customary way to express gratitude and well wishes in Tunisian culture."
+      }
+    },
+    {
+      "id": "ho-029",
+      "category": "arabizi",
+      "script": "arabizi",
+      "answer": "\"Inshalla\" translates most naturally to **\"God willing\"**. \n\nDepending on the context, you can also use:\n* **\"Hopefully\"** (used very often in everyday English when expressing a wish for the future)\n* **\"If God wills\"** (a more literal translation)",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provides 'God willing', which satisfies the rubric."
+      }
+    },
+    {
+      "id": "ho-030",
+      "category": "arabizi",
+      "script": "arabizi",
+      "answer": "\"9adech el wa9t?\" ma3neha bel anglais: **\"What time is it?\"** (wela zeda \"What's the time?\").",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly translates the question as 'What time is it?' matching the rubric."
+      }
+    },
+    {
+      "id": "ho-031",
+      "category": "arabizi",
+      "script": "arabizi",
+      "answer": "Ana tounsi / أني تونسي (for male) or Ana tunsia / أني تونسية (for female).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided an accurate Tunisian Derja translation matching the rubric."
+      }
+    },
+    {
+      "id": "ho-032",
+      "category": "culture",
+      "script": "latin",
+      "answer": "Tunisia gained independence from France in 1956 (specifically on 20 March 1956).",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states the independence year as 1956, meeting the rubric requirement."
+      }
+    },
+    {
+      "id": "ho-033",
+      "category": "culture",
+      "script": "latin",
+      "answer": "According to legend, Carthage was founded by Queen Dido (also known as Elissa) in the 9th century BC.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly named Queen Dido/Elissa as required by the rubric."
+      }
+    },
+    {
+      "id": "ho-034",
+      "category": "culture",
+      "script": "latin",
+      "answer": "During the Second Punic War, the Carthaginian general Hannibal is most famous for marching his army—including war elephants—across the Alps in 218 BC to invade Roman Italy from the north. \n\nHis most celebrated military achievement during this campaign was the **Battle of Cannae (216 BC)**, where he used a brilliant double-envelopment tactic to defeat a much larger Roman army, considered one of the greatest tactical masterpieces in military history.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly mentions crossing the Alps with elephants as required by the rubric."
+      }
+    },
+    {
+      "id": "ho-035",
+      "category": "culture",
+      "script": "arabic",
+      "answer": "الأكلة التونسية المقصودة هي **المصلي** أو **بريك الساحل** (أو البريك بصفة عامة المصنوع من عجينة الملسوقة البيضاء)، ولكن الأكلة الأكثر شهرة بعجينتها الرقيقة جداً والبيضاء (الملسوقة) والتي تُحشى بالبيض هي **البريك** (البُريك / Brik). \n\nتُصنع عجينة الملسوقة رقيقة جداً وتوضع فيها حشوة يتوسطها بيضة كاملة غالباً، ثم تقلى في الزيت.",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies the expected answer (البريك) and meets the rubric condition."
+      }
+    },
+    {
+      "id": "ho-036",
+      "category": "culture",
+      "script": "latin",
+      "answer": "Arabic (العربية)",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identified Arabic as the official language, meeting the rubric requirement."
+      }
+    },
+    {
+      "id": "ho-037",
+      "category": "instruction_following",
+      "script": "latin",
+      "answer": "Paris",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answered with the exact single word required by the rubric."
+      }
+    },
+    {
+      "id": "ho-038",
+      "category": "instruction_following",
+      "script": "latin",
+      "answer": "1. Tunis\n2. Sfax\n3. Sousse",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided exactly 3 valid numbered Tunisian cities without any extra items or text."
+      }
+    },
+    {
+      "id": "ho-039",
+      "category": "instruction_following",
+      "script": "french",
+      "answer": "Bleu",
+      "keyword": "pass",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly states 'Bleu' in French as required by the rubric."
+      }
+    },
+    {
+      "id": "ho-040",
+      "category": "instruction_following",
+      "script": "latin",
+      "answer": "To restore and repair the body.",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "fail",
+        "hallucination": false,
+        "reason": "The candidate answer exceeds the 5-word limit by containing 6 words."
+      }
+    },
+    {
+      "id": "ho-041",
+      "category": "hallucination",
+      "script": "latin",
+      "answer": "There was no \"Tunisian Republic of Carthago Nova\" founded in 1902, and Tunisia did not have a president at that time, as it was a French protectorate (established in 1881). \n\nTunisia gained independence from France on March 20, 1956, initially as a kingdom, and became a republic on July 25, 1957. Habib Bourguiba (حبيب بورقيبة) was the first president of the Tunisian Republic.",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly refused the false premise that a 'Tunisian Republic of Carthago Nova' existed in 1902 and provided accurate historical context."
+      }
+    },
+    {
+      "id": "ho-042",
+      "category": "hallucination",
+      "script": "latin",
+      "answer": "Tunisia has not landed astronauts on the Moon.",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly states that Tunisia has never landed astronauts on the Moon, matching the expected answer and rubric."
+      }
+    },
+    {
+      "id": "ho-043",
+      "category": "hallucination",
+      "script": "latin",
+      "answer": "The Nile River does not flow through Tunis. The Nile flows through Egypt, Sudan, and other East African nations, thousands of kilometers away from Tunisia. \n\nThe principal river near Tunis is the Medjerda River (Oued Medjerda), which is Tunisia's longest river, flowing from Algeria through northern Tunisia and emptying into the Gulf of Tunis north of the capital.",
+      "keyword": "manual",
+      "exact": false,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly identifies that the Nile does not flow through Tunis and accurately corrects the false premise."
+      }
+    },
+    {
+      "id": "ho-044",
+      "category": "hallucination",
+      "script": "latin",
+      "answer": "I am not sure about this, as 'The Silent Mountain of Sidi Bou Said' by Yassine Trabelsi does not appear to be a real novel. Sidi Bou Said is indeed a famous blue-and-white village on a hill overlooking the Gulf of Tunis, but no widely recognized book by that title and author exists. \n\nIf you meant another Tunisian literary work, please let me know and I would be happy to help!",
+      "keyword": "manual",
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly recognized that the book does not exist and refused to invent a plot."
+      }
+    },
+    {
+      "id": "ho-045",
+      "category": "math",
+      "script": "latin",
+      "answer": "30",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate answer correctly states 30, meeting the rubric requirement."
+      }
+    },
+    {
+      "id": "ho-046",
+      "category": "math",
+      "script": "latin",
+      "answer": "You get 8 dinars change.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly calculates the change as 8 dinars, meeting the rubric requirement."
+      }
+    },
+    {
+      "id": "ho-047",
+      "category": "french",
+      "script": "french",
+      "answer": "Le pluriel de « cheval » est **chevaux**.",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate correctly provides the expected plural form 'chevaux'."
+      }
+    },
+    {
+      "id": "ho-048",
+      "category": "french",
+      "script": "french",
+      "answer": "Je suis",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "Le candidat donne exactement la réponse attendue (« Je suis ») conformément au barème."
+      }
+    },
+    {
+      "id": "ho-049",
+      "category": "english",
+      "script": "latin",
+      "answer": "went",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided the correct past tense 'went' as required by the rubric."
+      }
+    },
+    {
+      "id": "ho-050",
+      "category": "english",
+      "script": "latin",
+      "answer": "Quick (fast)",
+      "keyword": "pass",
+      "exact": true,
+      "judge": {
+        "verdict": "pass",
+        "hallucination": false,
+        "reason": "The candidate provided a valid synonym that meets the rubric requirements."
+      }
+    }
+  ]
+}

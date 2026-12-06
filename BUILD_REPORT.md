@@ -101,3 +101,12 @@ Full 50-question run, 0 errors, 2 manual-review (excluded from both scores, same
 - **Live proof:** two-turn exchange through the API with the Gemini provider — turn 1 gave name (Ahmed) and city (Béja) in Derja, turn 2 recalled both correctly in Derja. Demo-provider HTTP proof also recorded (full 4-message history stored; unknown id → 404).
 - New findings filed by the audit during the sprint: AUD-026 (Send silently no-op on fresh start — fixed in the same web commit), AUD-027 (mid-stream client disconnect leaves a dangling user message — open, LOW). Details: `AUDIT_REPORT.md` §8, `AUDIT_LOG.md`.
 - Commits on local `dev`: `688d829` (API), `0c1479c` (tests), `41908da` (web), plus this docs commit. Not pushed, not deployed.
+
+## Update 2026-12-06 — Mission 3: quality + evaluation methodology
+
+- Baseline failure analysis first (benchmark/mission3/BASELINE_ANALYSIS.md): of the 7 baseline keyword fails, 5 were scorer artifacts (answers verifiably correct), 1 genuine gap (Derja "merci" → يعيشك), 1 mixed.
+- Improvements (general capabilities only, no benchmark hardcoding): strengthened system instructions (grounding/false-premise refusal, canonical-first vocabulary, variant forms for short facts, format obedience, plain-form-first grammar), a 24-record curated Tunisian knowledge base with thresholded embed-free retrieval (top-2, silent when irrelevant), language/script routing suffixes incl. Arabic orthography care, generation budget 1024→2048 tokens, temperature 0.4. 16 new regression tests; API suite 48 passed.
+- Evaluation v2 (benchmark/evaluate_v2.py): normalised exact-match, strict rubric LLM judge + hallucination flags, per-category/per-script breakdowns, human-review worklists. evaluate.py keyword scorer untouched.
+- Results (all on Gemini free tier, $0): original benchmark keyword 85.4% → 89.6% (43/48; target 46/48 NOT met on the legacy instrument — remaining 5 fails all verified semantically correct); original v2 judge 50/50; sealed held-out set (frozen by hash before optimisation) judge 96.0% (48/50), human-reviewed 98.0% (49/50), hallucination traps 4/4 refused, 0 hallucination flags. Derja: judge 8/8 (no semantic regression); keyword 6/7 on one run (single-item terse-answer artifact, disclosed in the mission report).
+- Benchmark expanded 50 → 150 questions (keyword run on the 100 new, never-optimised questions: 85.0% — keyword instrument only, not v2-judged).
+- Full report: benchmark/mission3/MISSION3_REPORT.md.
