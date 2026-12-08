@@ -1,12 +1,31 @@
 # MAGO GPT 🇹🇳
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-FastAPI-green?logo=python)](apps/api)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=nextdotjs)](apps/web)
+
 **Intelligence born in Carthage.**
 
 MAGO GPT is Tunisia's own general-purpose AI assistant — named after **Mago**, the Carthaginian scientist and agricultural writer whose 28-volume work was so valued that Rome preserved it after Carthage fell. It is built for exceptional understanding of **Tunisian Derja**, Arabic, French and English, including Arabizi and Arabic/French code-switching.
 
-> Status: **Milestone 1 + 2 MVP — working, tested locally, with a real free model connected.** Runs in demo mode with no API key and no cost. Set `GEMINI_API_KEY` (Google AI Studio **free tier**) to use the live Gemini provider — verified live 2026-12-06, see `BUILD_REPORT.md`.
+## Why MAGO?
 
-## Features (MVP)
+Most multilingual assistants treat Tunisian Derja as a footnote. MAGO is built Derja-first, with its own corpus and its own benchmark — and it reports honest scores, including the bad ones. See [`benchmark/`](benchmark) for the methodology and the full results log.
+
+**Measured results (2026-12-06, Gemini `gemini-3.5-flash-lite`, Google AI Studio free tier):**
+
+| Set | Score |
+|---|---|
+| Original 50 questions, keyword scorer | **89.6%** (43/48 auto-scored) |
+| Expanded 150 questions, keyword scorer | **86.5%** (128/148 auto-scored) |
+| Sealed held-out set, independent judge | **96.0%** |
+| Same sealed set, human-reviewed | **98.0%** |
+
+Weakest area: Tunisian geography — exactly what MAGO Corpus is meant to fix. The demo provider (a canned-response stub, offline) scores 29.2%, as expected; no result in this repo is fabricated.
+
+> Status: **working MVP, tested locally with a real free model connected.** Runs in demo mode with no API key and no cost. Set `GEMINI_API_KEY` (Google AI Studio **free tier**) to use the live Gemini provider — verified live 2026-12-06, see `BUILD_REPORT.md`. **Not deployed publicly yet** — run it locally for now.
+
+## Features
 
 - Modern conversational UI (original MAGO identity: deep dark theme, Tyrian purple + gold)
 - Streaming responses (SSE), markdown + code syntax highlighting
@@ -14,7 +33,7 @@ MAGO GPT is Tunisia's own general-purpose AI assistant — named after **Mago**,
 - Arabic RTL auto-direction, language selector: Auto / Derja / العربية / Français / English
 - Modular AI providers: `demo` (default, offline), `gemini` (Google AI Studio free tier — primary live provider), `huggingface`, `openai_compatible` (incl. a documented Groq free-tier preset in `.env.example`, config-only/untested)
 - MAGO Corpus: seed dataset + cleaning pipeline
-- MAGO Benchmark: 50 seed questions + honest evaluator
+- MAGO Benchmark: 150 questions + honest evaluator (target: 500 manually reviewed questions)
 - Training scaffolding: LoRA/QLoRA config + dry-run script (no model downloads)
 
 ## Stack
@@ -56,7 +75,8 @@ cd ../corpus && python pipeline/clean.py data/seed_examples.jsonl --out /tmp/cle
 1. **Foundation** ✅ — architecture, branding, repo, working demo provider
 2. **Functional MVP** ✅ — chat UI, streaming, history, RTL, Derja system prompt
 3. **MAGO Corpus** 🚧 — dataset investigation, pipeline, documentation (seed done)
-4. **AI customisation** 🚧 — model benchmarking, small LoRA experiments
-5. **Public launch** ⬜ — production deploy, rate limiting, beta testers
+4. **MAGO Benchmark** 🚧 — 150 questions done, target 500 manually reviewed
+5. **AI customisation** 🚧 — model benchmarking, small LoRA experiments
+6. **Public launch** ⬜ — production deploy, rate limiting, beta testers
 
-See `docs/`, `research/model-evaluation.md`, and `BUILD_REPORT.md` for verified results and limitations. No benchmark result in this repo is fabricated — the demo provider's benchmark score is reported honestly and is low, as expected for a canned-response demo.
+See `docs/`, `research/model-evaluation.md`, `AUDIT_REPORT.md`, and `BUILD_REPORT.md` for verified results and limitations. No benchmark result in this repo is fabricated — the demo provider's benchmark score is reported honestly and is low, as expected for a canned-response demo.
