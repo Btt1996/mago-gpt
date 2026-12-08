@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MAGO GPT — Intelligence born in Carthage</title>
-<meta name="description" content="MAGO GPT is Tunisia's multilingual AI assistant — built to truly understand Tunisian Derja, Arabic, French, English and Arabizi. Open source, $0 spent, and honest about what it still gets wrong.">
+<meta name="description" content="MAGO GPT is Tunisia's multilingual AI assistant — built to truly understand Tunisian Derja, Arabic, French, English and Arabizi. Open source, and honest about what it still gets wrong.">
 <meta name="theme-color" content="#101014">
 <meta property="og:title" content="MAGO GPT — Intelligence born in Carthage">
-<meta property="og:description" content="Tunisia's multilingual AI assistant. Open source, $0 spent, honest about what it still gets wrong.">
+<meta property="og:description" content="Tunisia's multilingual AI assistant. Open source, honest about what it still gets wrong.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://btt1996.github.io/mago-gpt/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MAGO GPT","applicationCategory":"AI Assistant","operatingSystem":"Web","author":{"@type":"Person","name":"Ahmed Taboubi","jobTitle":"Independent AI researcher and data scientist","address":{"@type":"PostalAddress","addressLocality":"Béja","addressCountry":"TN"},"sameAs":["https://github.com/Btt1996","https://www.linkedin.com/in/ahmedbtt","https://orcid.org/0009-0003-2129-0983","https://www.patreon.com/c/AhmedTaboubi"]},"codeRepository":"https://github.com/Btt1996/mago-gpt","isAccessibleForFree":true}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MAGO GPT","applicationCategory":"AI Assistant","operatingSystem":"Web","author":{"@type":"Person","name":"Ahmed Taboubi","jobTitle":"Independent AI researcher and data scientist","address":{"@type":"PostalAddress","addressCountry":"TN"},"sameAs":["https://github.com/Btt1996","https://www.linkedin.com/in/ahmedbtt","https://orcid.org/0009-0003-2129-0983","https://www.patreon.com/c/AhmedTaboubi"]},"codeRepository":"https://github.com/Btt1996/mago-gpt","isAccessibleForFree":true}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,17 +27,21 @@ a{color:var(--gold)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
-section{position:relative;padding:96px 0}
-.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;will-change:transform}
+section{position:relative;padding:96px 0;transition:opacity .6s ease,transform .6s ease}
+section.past,.hero.past{opacity:0;transform:translateY(-28px) scale(.985)}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.22;pointer-events:none;will-change:transform}
 /* nav */
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(16,16,20,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,173,98,.15)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(16,16,20,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,173,98,.15);transition:transform .35s ease}
+nav.hide{transform:translateY(-110%)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--iv);text-decoration:none;font:500 16px var(--serif);letter-spacing:.12em}
-.brand svg{width:26px;height:auto}
+.brand{display:flex;align-items:center;gap:10px;color:var(--iv);text-decoration:none;font:500 20px var(--serif);letter-spacing:.12em;transition:font-size .35s ease}
+.brand svg{width:40px;height:auto;transition:width .35s ease}
+nav.scrolled .brand{font-size:16px}
+nav.scrolled .brand svg{width:26px}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:13px}
 nav ul a{color:var(--mute);text-decoration:none}nav ul a:hover{color:var(--gold)}
 /* hero */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;text-align:center;padding:48px 0 72px;overflow:hidden;background:radial-gradient(ellipse at 50% 18%,rgba(84,32,95,.75),rgba(113,31,56,.18) 55%,transparent 75%)}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;text-align:center;padding:48px 0 72px;overflow:hidden;transition:opacity .6s ease,transform .6s ease;background:radial-gradient(ellipse at 50% 18%,rgba(84,32,95,.45),rgba(113,31,56,.12) 55%,transparent 75%)}
 #stars{position:absolute;inset:0;width:100%;height:100%;z-index:0}
 .slot{width:clamp(140px,20vw,200px);aspect-ratio:200/220;margin:0 auto}
 .wm{font:500 clamp(48px,9vw,92px)/1 var(--serif);letter-spacing:.06em;margin-top:6px}
@@ -58,7 +62,7 @@ nav ul a{color:var(--mute);text-decoration:none}nav ul a:hover{color:var(--gold)
 .hero .tag{font:italic 500 24px var(--serif);color:var(--gold);margin:0 0 6px}
 .hint{margin-top:34px;font-size:11px;letter-spacing:.25em;color:var(--mute)}
 /* marquee */
-.mq{overflow:hidden;border-block:1px solid rgba(212,173,98,.2);padding:16px 0;background:rgba(84,32,95,.18);position:relative;z-index:2}
+.mq{overflow:hidden;border-block:1px solid rgba(212,173,98,.2);padding:16px 0;background:rgba(84,32,95,.10);position:relative;z-index:2}
 .mq div{display:flex;width:max-content;animation:mq 32s linear infinite}
 .mq:hover div{animation-play-state:paused}
 .mq span{font:500 22px var(--serif);color:var(--gold);padding-right:34px;white-space:nowrap}
@@ -77,7 +81,7 @@ p{max-width:700px}
 .card p{margin:0;font-size:14px;color:var(--mute)}
 .lang h3{font-size:26px;color:var(--gold)}.lang h3[lang=ar]{font-family:var(--ar)}
 .lang p{font-size:10.5px;letter-spacing:.14em}
-.truth{background:linear-gradient(135deg,var(--tp),#3a1646 70%,var(--ib));border:1px solid rgba(212,173,98,.35);border-radius:18px;padding:clamp(24px,4vw,44px);margin:30px 0}
+.truth{background:linear-gradient(135deg,rgba(84,32,95,.6),rgba(58,22,70,.6) 70%,rgba(113,31,56,.55));border:1px solid rgba(212,173,98,.35);border-radius:18px;padding:clamp(24px,4vw,44px);margin:30px 0}
 .truth h3{font-size:28px;color:var(--gold);margin-bottom:14px}
 .truth p{color:var(--iv)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:30px 0 16px}
@@ -114,14 +118,13 @@ footer a{margin:0 10px}
 .skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--ob);padding:10px 16px;border-radius:0 0 10px 0;font:600 14px var(--sans);z-index:100}
 .skip:focus{left:0}
 #progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:70;pointer-events:none}
-.byline{margin-top:26px;font-size:13px;letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
-.byline b{color:var(--gold);font-weight:600}
+.byline-logo{font:600 11px var(--sans);letter-spacing:.32em;color:var(--gold);text-transform:uppercase;margin:10px 0 0}
 .verdict{display:inline-block;font:600 11px var(--sans);letter-spacing:.18em;color:var(--ob);background:var(--gold);padding:4px 10px;border-radius:99px;margin-bottom:14px}
 .blockers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
 .blockers .card h3{font-size:19px}
 .blockers .card h3 span{color:var(--gold)}
 /* builder */
-.builder{background:linear-gradient(135deg,rgba(84,32,95,.28),rgba(36,88,118,.14))}
+.builder{background:linear-gradient(135deg,rgba(84,32,95,.16),rgba(36,88,118,.08))}
 .builder .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:34px}
 .fact{display:block;text-decoration:none}
 .fact h3{font-size:19px}
@@ -136,18 +139,22 @@ footer a{margin:0 10px}
 .pat-url{margin-top:18px;font-size:13px;letter-spacing:.12em;color:var(--mute)}
 .support-note{margin-top:26px;color:var(--mute);font-size:14px}
 #layer{display:none}
+/* persistent mini logo (shows while the nav bar is hidden) */
+#miniLogo{position:fixed;top:12px;left:12px;width:38px;z-index:65;opacity:0;pointer-events:none;transform:scale(.85);transition:opacity .35s ease,transform .35s ease;filter:drop-shadow(0 0 10px rgba(212,173,98,.5))}
+#miniLogo.show{opacity:1;pointer-events:auto;transform:scale(1)}
+#miniLogo svg{width:100%;height:auto;display:block}
 /* floating layer */
 #layer{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;filter:drop-shadow(0 0 8px rgba(212,173,98,.45))}
 .rv{transition:opacity .8s ease,transform .8s ease}
 .js .rv:not(.in){opacity:0;transform:translateY(26px)}
-@media (max-width:640px){nav ul{gap:12px;font-size:11px}.brand span{display:none}section{padding:72px 0}.tier.hi,.tier.hi:hover{transform:none}}
+@media (max-width:640px){nav ul{gap:12px;font-size:11px}.brand span{display:none}section{padding:72px 0}.tier.hi,.tier.hi:hover{transform:none}#miniLogo{width:32px;top:10px;left:10px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv:not(.in){opacity:1;transform:none}}
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}#layer{display:none!important}</style></noscript>
 </head>
 <body>
 <svg id="layer" aria-hidden="true">
- <g id="bar"><rect x="-54" y="-7" width="108" height="14" rx="2" fill="#D4AD62"/></g>
+ <g id="bar"><rect x="-54" y="-7" width="108" height="14" rx="2" fill="#D4AD62"/><path d="M-14 6.5 L14 6.5 L0 53.5 Z" fill="#D4AD62"/></g>
  <g id="sym" fill="none" stroke="#D4AD62" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0">
   <g class="s"><path d="M5 -9A9 9 0 1 0 5 9A7 7 0 1 1 5 -9Z"/></g>
   <g class="s"><path d="M0 -10L2.6 -2.6L10 0L2.6 2.6L0 10L-2.6 2.6L-10 0L-2.6 -2.6Z"/></g>
@@ -157,13 +164,14 @@ footer a{margin:0 10px}
   <g class="s"><circle r="4"/><path d="M0 -8V-11M0 8V11M-8 0H-11M8 0H11M-5.7 -5.7l-2 -2M5.7 5.7l2 2M5.7 -5.7l2 -2M-5.7 5.7l-2 2"/></g>
   <g class="s"><path d="M-10 4H10L6 9H-6ZM0 -10V4M0 -9L8 2H1"/></g>
  </g>
- <g id="disc"><circle r="16" fill="#D4AD62"/></g>
- <g id="mm"><path id="mp" d="M-54 53L-54 -53L0 3L54 -53L54 53" pathLength="1" fill="none" stroke="#D4AD62" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/></g>
+ <g id="disc"><circle r="15" fill="#D4AD62"/></g>
+ <g id="mm"><path id="mp" d="M-52 -54 L-78 54 L-32 54 L-14 -54 Z M14 -54 L32 54 L78 54 L52 -54 Z M-14 -54 L14 -54 L0 46 Z" fill="#D4AD62"/></g>
 </svg>
 
 <a class="skip" href="#what">Skip to content</a><div id="progress" aria-hidden="true"></div>
+<a id="miniLogo" href="#top" aria-label="MAGO GPT — back to top"><svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="28" r="15" fill="#D4AD62"/><rect x="46" y="58" width="108" height="13" rx="1.5" fill="#D4AD62"/><path d="M86 71 L114 71 L100 118 Z" fill="#D4AD62"/><path d="M48 96 L22 204 L68 204 L86 96 Z M114 96 L132 204 L178 204 L152 96 Z M86 96 L114 96 L100 196 Z" fill="#D4AD62"/></svg></a>
 <nav><div class="wrap">
- <a class="brand" href="#top" aria-label="MAGO GPT home"><svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="30" r="16" fill="#D4AD62"/><rect x="46" y="60" width="108" height="14" rx="2" fill="#D4AD62"/><path d="M46 202L46 96L100 152L154 96L154 202" fill="none" stroke="#D4AD62" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/></svg><span>MAGO GPT</span></a>
+ <a class="brand" href="#top" aria-label="MAGO GPT home"><svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="28" r="15" fill="#D4AD62"/><rect x="46" y="58" width="108" height="13" rx="1.5" fill="#D4AD62"/><path d="M86 71 L114 71 L100 118 Z" fill="#D4AD62"/><path d="M48 96 L22 204 L68 204 L86 96 Z M114 96 L132 204 L178 204 L152 96 Z M86 96 L114 96 L100 196 Z" fill="#D4AD62"/></svg><span>MAGO GPT</span></a>
  <ul><li><a href="#what">What it is</a></li><li><a href="#status">Status</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="#builder">Builder</a></li><li><a href="#support">Support</a></li></ul>
 </div></nav>
 
@@ -172,16 +180,16 @@ footer a{margin:0 10px}
  <div class="glow" data-px=".12" style="width:420px;height:420px;background:var(--tp);left:-120px;top:10%"></div>
  <div class="glow" data-px="-.1" style="width:380px;height:380px;background:var(--ib);right:-120px;top:40%"></div>
  <div class="wrap">
-  <div class="slot" id="slot" role="img" aria-label="MAGO GPT logo: the Tanit sign fused with the letter M"><svg id="heroMark" viewBox="0 0 200 220" aria-hidden="true" style="width:100%;height:auto;display:block"><circle cx="100" cy="30" r="16" fill="#D4AD62"/><rect x="46" y="60" width="108" height="14" rx="2" fill="#D4AD62"/><path d="M46 202L46 96L100 152L154 96L154 202" fill="none" stroke="#D4AD62" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="slot" id="slot" role="img" aria-label="MAGO GPT logo: the Tanit sign fused with the letter M"><svg id="heroMark" viewBox="0 0 200 220" aria-hidden="true" style="width:100%;height:auto;display:block"><circle cx="100" cy="28" r="15" fill="#D4AD62"/><rect x="46" y="58" width="108" height="13" rx="1.5" fill="#D4AD62"/><path d="M86 71 L114 71 L100 118 Z" fill="#D4AD62"/><path d="M48 96 L22 204 L68 204 L86 96 Z M114 96 L132 204 L178 204 L152 96 Z M86 96 L114 96 L100 196 Z" fill="#D4AD62"/></svg></div>
   <div class="wm">MAGO<small>GPT</small></div>
+  <p class="byline-logo">by Ahmed Taboubi</p>
   <h1>More than an AI.<br><em>A Tunisian mind for a smarter world.</em></h1>
-  <p class="lede">MAGO GPT is Tunisia’s multilingual AI assistant — built to truly understand Tunisian Derja, the language millions speak every day and almost no AI understands. Open source, built for $0, and honest about what it still gets wrong.</p>
-  <div class="btns"><a class="btn g" href="https://www.patreon.com/c/AhmedTaboubi">Support on Patreon</a><a class="btn ghost" href="https://github.com/Btt1996/mago-gpt">View the code on GitHub</a></div>
-  <ul class="pills"><li>OPEN SOURCE</li><li>$0 SPENT</li><li>500-QUESTION BENCHMARK</li><li>NOT YET PRODUCTION-READY</li></ul>
+  <p class="lede">MAGO GPT is Tunisia’s multilingual AI assistant — built to truly understand Tunisian Derja, the language millions speak every day and almost no AI understands. Open source, and honest about what it still gets wrong.</p>
+  <div class="btns"><a class="btn g" href="https://www.patreon.com/c/ahmedtaboubi/membership">Support on Patreon</a><a class="btn ghost" href="https://github.com/Btt1996/mago-gpt">View the code on GitHub</a></div>
+  <ul class="pills"><li>OPEN SOURCE</li><li>500-QUESTION BENCHMARK</li><li>NOT YET PRODUCTION-READY</li></ul>
   <p class="tag" style="margin-inline:auto">Heritage. Innovation. Tunisia.</p>
   <div class="cap">Intelligence born in Carthage</div>
-  <p class="byline">Built by <b>Ahmed Taboubi</b> · Béja, Tunisia</p>
-  <div class="hint">SCROLL ↓</div>
+    <div class="hint">SCROLL ↓</div>
  </div>
 </header>
 
@@ -202,7 +210,7 @@ footer a{margin:0 10px}
  <div class="grid g4">
   <div class="card rv"><h3>A knowledge base, not just a chatbot</h3><p>625 verified records, retrieved at answer time, so answers are grounded in something checkable.</p></div>
   <div class="card rv"><h3>Measured, not marketed</h3><p>Every claim comes from a benchmark or an independent audit. Failures are reported, including on this page.</p></div>
-  <div class="card rv"><h3>Free by design</h3><p>Free tiers and open models. $0 total spend, no paid APIs, no subscriptions, no GPU bills.</p></div>
+  <div class="card rv"><h3>Open by design</h3><p>Built on open models, so anyone can run it, read the code, and check the work.</p></div>
   <div class="card rv"><h3>Open source</h3><p>Code, benchmark and audit trail are public on GitHub. Anyone can reproduce the scores and challenge them.</p></div>
  </div>
 </div></section>
@@ -219,7 +227,6 @@ footer a{margin:0 10px}
  <div class="stats">
   <div class="stat rv"><strong><span class="cnt" data-to="13">13</span> / 13</strong><span>fabricated expressions invented</span></div>
   <div class="stat rv"><strong><span class="cnt" data-to="96" data-end="96–98">96–98</span>%*</strong><span>sealed held-out benchmark</span></div>
-  <div class="stat rv"><strong><span class="cnt" data-to="0">0</span></strong><span>training runs · $0 spent</span></div>
  </div>
  <p class="fn rv">* Sealed, team-reviewed held-out benchmark (judge 96.0–96.7%, human-reviewed 98.0%). Not yet validated by a native-speaker panel — that validation is part of the roadmap below.</p>
  <p class="rv">On familiar ground the system is strong: attested Derja is answered near-perfectly, the benchmark covers 500 questions, retrieval and safety checks reproduce independently, and a cross-family judge agreed with the main judge 96.1% of the time. The failure is specific and measurable — which is exactly what makes it fixable.</p>
@@ -241,7 +248,7 @@ footer a{margin:0 10px}
 
 <section id="builder" class="builder"><div class="wrap">
  <div class="n rv">04</div><h2 class="rv">Built by one person, in the open.</h2>
- <p class="rv">MAGO GPT is built by <strong>Ahmed Taboubi</strong>, an independent AI researcher and data scientist in Béja, Tunisia, studying Intelligent Technologies at ENIT. He builds open-source AI in the open — research, tools, videos.</p>
+ <p class="rv">MAGO GPT is built by <strong>Ahmed Taboubi</strong>, an independent AI researcher and data scientist in Tunisia, studying Intelligent Technologies at ENIT. He builds open-source AI in the open — research, tools, videos.</p>
  <p class="rv">His research includes “The Evolution Theory of Learning” (arXiv:2306.09961). MAGO GPT is the project this site is about: Tunisian Derja, measured honestly, audited independently, and not launched before it earns trust.</p>
  <div class="facts">
   <a class="card fact rv" href="https://orcid.org/0009-0003-2129-0983"><span class="k">ORCID</span><h3>0009-0003-2129-0983</h3><p>Researcher record</p></a>
@@ -253,14 +260,14 @@ footer a{margin:0 10px}
 
 <section id="support"><div class="wrap">
  <div class="n rv">05</div><h2 class="rv">Support the work</h2>
- <p class="rv">MAGO is built by one independent researcher in Béja, Tunisia, on free tiers and spare time. Your support keeps it free, open source, and honest — it pays for the time to audit properly instead of shipping fast and hoping.</p>
+ <p class="rv">MAGO is built by one independent researcher in Tunisia, on spare time. Your support keeps it free, open source, and honest — it pays for the time to audit properly instead of shipping fast and hoping.</p>
  <p class="pat-tag rv">Building open-source AI in the open — research, tools, videos.</p>
  <div class="tiers">
-  <div class="card tier rv"><h3>Coffee Supporter</h3><div class="pr">$3<small> /month</small></div><p>Keep the builder caffeinated. Every contribution is listed in the project record.</p><a class="tier-btn" href="https://www.patreon.com/c/AhmedTaboubi">Join at $3 / month</a></div>
-  <div class="card tier hi rv"><h3>Supporter</h3><div class="pr">$10<small> /month</small></div><p>Fund the audit work — independent testing, native-speaker review, legal checks.</p><a class="tier-btn" href="https://www.patreon.com/c/AhmedTaboubi">Join at $10 / month</a></div>
-  <div class="card tier rv"><h3>Project Sponsor</h3><div class="pr">$25<small> /month</small></div><p>Back the road to public launch. Sponsors are credited on the site and in releases.</p><a class="tier-btn" href="https://www.patreon.com/c/AhmedTaboubi">Join at $25 / month</a></div>
+  <div class="card tier rv"><h3>Coffee Supporter</h3><div class="pr">$3<small> /month</small></div><p>Keep the builder caffeinated. Every contribution is listed in the project record.</p><a class="tier-btn" href="https://www.patreon.com/checkout/AhmedTaboubi?rid=30250169">Join at $3 / month</a></div>
+  <div class="card tier hi rv"><h3>Supporter</h3><div class="pr">$10<small> /month</small></div><p>Fund the audit work — independent testing, native-speaker review, legal checks.</p><a class="tier-btn" href="https://www.patreon.com/checkout/AhmedTaboubi?rid=30250174">Join at $10 / month</a></div>
+  <div class="card tier rv"><h3>Project Sponsor</h3><div class="pr">$25<small> /month</small></div><p>Back the road to public launch. Sponsors are credited on the site and in releases.</p><a class="tier-btn" href="https://www.patreon.com/checkout/AhmedTaboubi?rid=30250181">Join at $25 / month</a></div>
  </div>
- <a class="btn g big" href="https://www.patreon.com/c/AhmedTaboubi">Become a patron</a>
+ <a class="btn g big" href="https://www.patreon.com/c/ahmedtaboubi/membership">Become a patron</a>
  <p class="pat-url rv">patreon.com/c/AhmedTaboubi</p>
  <p class="support-note rv">Your support pays for audit time — independent testing, native-speaker review, legal checks — and the road to public launch.</p>
  <p class="rv" style="margin-top:28px;color:var(--mute);font-size:14px">Prefer code to cash? The repo is open — issues, benchmark questions and Derja expertise are all welcome at <a href="https://github.com/Btt1996/mago-gpt">github.com/Btt1996/mago-gpt</a>.</p>
@@ -268,7 +275,7 @@ footer a{margin:0 10px}
 </main>
 
 <footer><div class="wrap">
- <p style="margin:0 auto 14px">MAGO GPT — Intelligence born in Carthage. Built by Ahmed Taboubi, Béja, Tunisia. Made in Tunisia <span class="heart">❤️</span></p>
+ <p style="margin:0 auto 14px">MAGO GPT — Intelligence born in Carthage. Built by Ahmed Taboubi, Tunisia. Made in Tunisia <span class="heart">❤️</span></p>
  <a href="https://github.com/Btt1996/mago-gpt">GitHub</a><a href="https://www.patreon.com/c/AhmedTaboubi">Patreon</a><a href="https://orcid.org/0009-0003-2129-0983">ORCID</a><a href="https://www.linkedin.com/in/ahmedbtt">LinkedIn</a><a href="https://btt1996.github.io">Portfolio</a><a href="#builder">About Ahmed</a>
 </div></footer>
 
@@ -299,7 +306,7 @@ function drawStars(t){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle='#D4AD62
 st.forEach(function(s){cx.globalAlpha=.15+.55*(.5+.5*Math.sin(t*s.s+s.p));cx.beginPath();cx.arc(s.x*cv.width,s.y*cv.height,s.r,0,6.283);cx.fill()});cx.globalAlpha=1}
 /* floating layer */
 var disc=$('disc'),mm=$('mm'),bar=$('bar'),sym=$('sym'),mp=$('mp'),slot=$('slot'),hero=$('top'),
-S=[].slice.call(sym.querySelectorAll('.s')),cur=0,lastY=0,vel=0,t00=performance.now(),
+S=[].slice.call(sym.querySelectorAll('.s')),cur=0,lastY=0,prevY=0,vel=0,t00=performance.now(),
 orb=[[0,70,.00031,0],[1,100,-.00023,1.2],[0,105,.00019,2.4],[1,64,-.00036,3.5],[0,92,-.00027,4.6],[1,100,.00021,5.4],[0,60,.00033,.9]];
 var glows=[].slice.call(document.querySelectorAll('.glow'));
 function ease(q){return 1-Math.pow(1-q,3)}
@@ -311,13 +318,13 @@ function frame(now){
  var d=tgt-cur;cur=Math.abs(d)<.0008?tgt:cur+d*.14;
  var e=RM?(y>hero.offsetHeight*.4?1:0):ease(cur);
  vel+=((y-lastY)-vel)*.15;lastY=y;
- var ts=m?.55:.85,hw=ts*60,xl=hw+24,xr=vw-hw-24,t=now-t00,
+ var ts=m?.55:.85,hw=ts*78,xl=hw+24,xr=vw-hw-24,t=now-t00,
  intro=RM?1:Math.min(t/1800,1),
  i1=Math.min(intro/.55,1),i2=Math.max(Math.min((intro-.35)/.35,1),0),i3=Math.max(Math.min((intro-.6)/.4,1),0),
  pop=i3<1?1+.35*Math.sin(i3*Math.PI):1;
  var gd=(1-e)*(.82+.18*Math.sin(t/900));/* hero glow breathing handled by opacity */
  /* disc */
- var hx=ox+100*sc,hy=oy+30*sc,tx=xl,ty=vh*.28,
+ var hx=ox+100*sc,hy=oy+28*sc,tx=xl,ty=vh*.28,
  dx=hx+(tx-hx)*e-Math.sin(Math.PI*e)*70+Math.sin(t*.0006)*14*e,
  dy=hy+(ty-hy)*e-Math.sin(Math.PI*e)*90+(Math.cos(t*.0008)*18+vel*.4)*e,
  ds=(sc+(ts-sc)*e)*pop*(i3>0?1:0),
@@ -329,17 +336,24 @@ function frame(now){
  my=my0+(mty-my0)*e+Math.sin(Math.PI*e)*70+(Math.sin(t*.0009)*18-vel*.4)*e,
  ms=sc+(ts-sc)*e,mr=e*(110+y*.07);
  mm.setAttribute('transform','translate('+mx+' '+my+') rotate('+mr+') scale('+ms+')');
- mp.style.strokeDasharray='1';mp.style.strokeDashoffset=1-i1;
+ 
  /* bar */
- bar.setAttribute('transform','translate('+(ox+100*sc)+' '+(oy+67*sc)+') scale('+(sc*i2*(1+e*1.4))+' '+(sc*i2*(1-e*.9))+')');
+ bar.setAttribute('transform','translate('+(ox+100*sc)+' '+(oy+64*sc)+') scale('+(sc*i2*(1+e*1.4))+' '+(sc*i2*(1-e*.9))+')');
  bar.style.opacity=1-e;
- var op=1-.55*e;disc.style.opacity=op;mm.style.opacity=op;
+ var op=1-.55*e;disc.style.opacity=op;mm.style.opacity=op*(i1>=1?1:Math.max(i1,0));
  /* symbols */
  sym.style.opacity=e*.55;
  if(e>0.01)S.forEach(function(s,k){var o=orb[k],ax=o[0]?mx:dx,ay=o[0]?my:dy,rad=o[1]*(m?.55:1),a=t*o[2]+o[3];
   s.setAttribute('transform','translate('+(ax+Math.cos(a)*rad)+' '+(ay+Math.sin(a)*rad*.8)+') rotate('+(a*20)+') scale('+(m?.8:1.1)+')')});
  /* glow orbs parallax */
  glows.forEach(function(g){g.style.transform='translateY('+(y*g.dataset.px)+'px)'});
+ /* nav: hide on scroll down, show on scroll up; mini logo persists while nav is hidden */
+ var nav=document.querySelector('nav');
+ if(!RM){nav.classList.toggle('scrolled',y>40);if(y>prevY&&y>140){nav.classList.add('hide')}else if(y<prevY){nav.classList.remove('hide')}}
+ document.getElementById('miniLogo').classList.toggle('show',!RM&&nav.classList.contains('hide'));
+ prevY=y;
+ /* sections already scrolled past vanish; they return when scrolling back up */
+ if(!RM){document.querySelectorAll('main section,header.hero').forEach(function(s){var r=s.getBoundingClientRect();s.classList.toggle('past',r.bottom<120)})}
  /* progress bar */
  var doc=document.documentElement,ph=doc.scrollHeight-vh;
  document.getElementById('progress').style.width=(ph>0?(y/ph*100):0)+'%';
