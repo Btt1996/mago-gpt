@@ -1,3 +1,5 @@
+![MAGO GPT — Intelligence born in Carthage](docs/images/mago-brand-hero.jpg)
+
 # MAGO GPT 🇹🇳
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -7,6 +9,15 @@
 **Intelligence born in Carthage.**
 
 MAGO GPT is Tunisia's own general-purpose AI assistant — named after **Mago**, the Carthaginian scientist and agricultural writer whose 28-volume work was so valued that Rome preserved it after Carthage fell. It is built for exceptional understanding of **Tunisian Derja**, Arabic, French and English, including Arabizi and Arabic/French code-switching.
+## What it looks like
+
+![MAGO GPT features](docs/images/mago-features.jpg)
+
+*MAGO GPT speaks Tunisian Derja, Arabic, French and English, with RTL support, live conversation, a choice of AI provider, research-backed answers and conversation history.*
+
+![MAGO GPT features, alternate board](docs/images/mago-features-alt.jpg)
+
+*The same features board in the purple-and-gold MAGO theme.*
 
 ## Why MAGO?
 
